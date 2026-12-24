@@ -258,3 +258,6 @@ wait in line ; hacer fila ;
 watch tv ; ver tele ;
 watch out for ; tener cuidado ; con
 manage to ; lograr ; to
+look good on ; quedar bien@ ; a
+look great on ; quedar muy bien@ ; a
+look nice on ; quedar bien@ ; a

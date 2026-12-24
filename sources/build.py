@@ -227,6 +227,9 @@ for w, a in {'right before': 'PREP:before', 'right after': 'PREP:after'}.items()
 form('for cheap', 'ADV', lit('ADV:for cheap', ' barato')); sets['ADV'] += ['ADV:justo', 'ADV:for cheap']; lit('t:alcentro', ' al centro'); sets['LIT'].append('t:alcentro'); add_verb('h:relajar!', 'relajar', 'r'); add_verb('h:encontrar!', 'encontrar', 'r')
 for f, a, b in VF['relax']: FORMS[f] = [x for x in FORMS[f] if x[0] != 'V']; form(f, 'V', *verb_cluster('h:relajar!', a, b))
 for w in ("happy thanksgiving",): form(w, 'INTJ', lit('INTJ:' + w, ' feliz Día de Acción de Gracias')); sets['INTJ'].append('INTJ:' + w)
+sets['V_d'] += [x for x in ('v:lie', 'v:happen', 'v:read', 'v:belong', 'v:sing', 'v:sell', 'v:present') if x in VERBS and x not in sets['V_d']]
+if 'h:renunciar' not in VERBS: add_verb('h:renunciar', 'renunciar')
+FORMS.pop('what happened')
 # casual spellings: gonna, wanna, gotta, dont, im
 contract('gonna', verb_cluster('v:go', 'G', '-'), 'to'); contract('wanna', verb_cluster('v:want', 'B', 'P'), 'to')
 for w in ('gotta', 'got to', 'have got to', "'ve got to"): contract(w, verb_cluster(hv, 'B', 'P'), 'c:que')
