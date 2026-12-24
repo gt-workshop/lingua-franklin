@@ -1,0 +1,161 @@
+id	kind	english	spanish
+h001	statement-present	I live near the old train station.	Vivo cerca de la antigua estación de tren. | Vivo cerca de la vieja estación de tren.
+h002	statement-present	My brother works at a hospital.	Mi hermano trabaja en un hospital.
+h003	statement-present	We eat breakfast at seven.	Desayunamos a las siete. | Nosotros desayunamos a las siete.
+h004	statement-present	The children are playing in the park.	Los niños están jugando en el parque. | Los niños juegan en el parque.
+h005	statement-present	She drinks coffee every morning.	Ella toma café todas las mañanas. | Toma café todas las mañanas. | Ella bebe café todas las mañanas.
+h006	statement-present	It is raining again.	Está lloviendo otra vez. | Está lloviendo de nuevo. | Otra vez está lloviendo.
+h007	statement-present	You speak English very well.	Hablas inglés muy bien. | Hablas muy bien inglés. | Tú hablas inglés muy bien.
+h008	statement-present	My parents are at home right now.	Mis padres están en casa ahora mismo. | Mis papás están en casa en este momento. | Mis padres están en casa en este momento.
+h009	statement-present	The store opens at nine o'clock.	La tienda abre a las nueve. | La tienda abre a las nueve en punto.
+h010	statement-present	I am waiting for my friend outside.	Estoy esperando a mi amigo afuera. | Estoy esperando a mi amiga afuera.
+h011	statement-present	There is a cat on the roof.	Hay un gato en el techo. | Hay un gato en el tejado. | Hay un gato sobre el techo.
+h012	statement-present	Carlos plays the guitar on weekends.	Carlos toca la guitarra los fines de semana.
+h013	statement-present	They are watching a movie.	Están viendo una película. | Ellos están viendo una película. | Están mirando una película.
+h014	statement-present	He knows my sister from school.	Él conoce a mi hermana de la escuela. | Conoce a mi hermana de la escuela.
+h015	statement-present	Dinner is almost ready.	La cena está casi lista. | La cena ya casi está lista.
+h016	statement-present	I have two dogs and a bird.	Tengo dos perros y un pájaro.
+h017	statement-past	I forgot to buy bread.	Olvidé comprar pan. | Se me olvidó comprar pan. | Me olvidé de comprar pan.
+h018	statement-past	We went to the beach last summer.	Fuimos a la playa el verano pasado. | El verano pasado fuimos a la playa.
+h019	statement-past	She called me three times.	Me llamó tres veces. | Ella me llamó tres veces.
+h020	statement-past	The bus arrived late.	El autobús llegó tarde. | El bus llegó tarde.
+h021	statement-past	My grandmother made soup for everyone.	Mi abuela hizo sopa para todos. | Mi abuela preparó sopa para todos.
+h022	statement-past	They bought a new car.	Compraron un carro nuevo. | Compraron un auto nuevo. | Ellos compraron un coche nuevo.
+h023	statement-past	I was sleeping when you knocked.	Estaba durmiendo cuando tocaste la puerta. | Yo estaba durmiendo cuando tocaste la puerta. | Estaba durmiendo cuando tocaste.
+h024	statement-past	He broke his arm playing soccer.	Se rompió el brazo jugando fútbol. | Él se rompió el brazo jugando al fútbol. | Se quebró el brazo jugando fútbol.
+h025	statement-past	You left your jacket here.	Dejaste tu chaqueta aquí. | Dejaste aquí tu chaqueta. | Dejaste tu chamarra aquí.
+h026	statement-past	It snowed all night.	Nevó toda la noche.
+h027	statement-past	When I was little, I had a horse.	Cuando era pequeño, tenía un caballo. | Cuando era pequeña, tenía un caballo. | Cuando era niño, tenía un caballo.
+h028	statement-past	Maria wrote a letter to her uncle.	María le escribió una carta a su tío. | María escribió una carta a su tío.
+h029	statement-past	We have already eaten.	Ya comimos. | Ya hemos comido. | Nosotros ya comimos.
+h030	statement-past	The teacher explained the lesson twice.	La maestra explicó la lección dos veces. | El maestro explicó la lección dos veces. | El profesor explicó la lección dos veces.
+h031	statement-past	Someone stole my bicycle this morning.	Alguien me robó la bicicleta esta mañana. | Alguien robó mi bicicleta esta mañana. | Esta mañana me robaron la bicicleta.
+h032	statement-past	I read that book last year.	Leí ese libro el año pasado. | El año pasado leí ese libro.
+h033	statement-future	I will call you tomorrow.	Te llamaré mañana. | Te voy a llamar mañana. | Mañana te llamo.
+h034	statement-future	We are going to visit my aunt on Sunday.	Vamos a visitar a mi tía el domingo. | El domingo vamos a visitar a mi tía.
+h035	statement-future	She is going to be a doctor.	Ella va a ser doctora. | Va a ser doctora. | Ella va a ser médica.
+h036	statement-future	The plane will leave in twenty minutes.	El avión saldrá en veinte minutos. | El avión va a salir en veinte minutos. | El avión sale en veinte minutos.
+h037	statement-future	They will be here soon.	Estarán aquí pronto. | Van a estar aquí pronto. | Ellos estarán aquí pronto.
+h038	statement-future	It will be hot this weekend.	Hará calor este fin de semana. | Va a hacer calor este fin de semana. | Este fin de semana va a hacer calor.
+h039	statement-future	I'm going to learn to drive.	Voy a aprender a manejar. | Voy a aprender a conducir.
+h040	statement-future	He will help us with the boxes.	Él nos ayudará con las cajas. | Nos ayudará con las cajas. | Él nos va a ayudar con las cajas.
+h041	statement-future	You will understand when you are older.	Lo entenderás cuando seas mayor. | Entenderás cuando seas mayor. | Vas a entender cuando seas mayor.
+h042	statement-future	My cousin is getting married in June.	Mi primo se casa en junio. | Mi prima se casa en junio. | Mi primo se va a casar en junio.
+h043	statement-future	We'll wait for you at the corner.	Te esperaremos en la esquina. | Te esperamos en la esquina. | Te vamos a esperar en la esquina.
+h044	statement-future	The party will start at eight.	La fiesta empezará a las ocho. | La fiesta va a empezar a las ocho. | La fiesta comenzará a las ocho.
+h045	statement-future	I will bring the dessert.	Yo llevo el postre. | Llevaré el postre. | Voy a traer el postre.
+h046	statement-future	Someday I will live by the sea.	Algún día viviré junto al mar. | Algún día voy a vivir junto al mar. | Algún día viviré cerca del mar.
+h047	statement-future	David will arrive on Tuesday night.	David llegará el martes por la noche. | David va a llegar el martes en la noche. | David llega el martes por la noche.
+h048	statement-future	This medicine will make you feel better.	Esta medicina te hará sentir mejor. | Esta medicina te va a hacer sentir mejor. | Con esta medicina te sentirás mejor.
+h049	question-yesno	Do you have any brothers or sisters?	¿Tienes hermanos? | ¿Tienes hermanos o hermanas?
+h050	question-yesno	Can you help me, please?	¿Me puedes ayudar, por favor? | ¿Puedes ayudarme, por favor? | ¿Me ayudas, por favor?
+h051	question-yesno	Is your mother a teacher?	¿Tu mamá es maestra? | ¿Tu madre es maestra? | ¿Tu madre es profesora?
+h052	question-yesno	Did you see the news last night?	¿Viste las noticias anoche? | ¿Anoche viste las noticias?
+h053	question-yesno	Are you coming with us?	¿Vienes con nosotros? | ¿Vas a venir con nosotros?
+h054	question-yesno	Does this bus go downtown?	¿Este autobús va al centro? | ¿Este bus va al centro?
+h055	question-yesno	Have you ever been to Mexico?	¿Has estado alguna vez en México? | ¿Alguna vez has estado en México? | ¿Has ido alguna vez a México?
+h056	question-yesno	Is it far from here?	¿Está lejos de aquí? | ¿Queda lejos de aquí?
+h057	question-yesno	Do they know the answer?	¿Saben la respuesta? | ¿Ellos saben la respuesta?
+h058	question-yesno	Can I sit here?	¿Puedo sentarme aquí? | ¿Me puedo sentar aquí?
+h059	question-yesno	Will you be home tonight?	¿Vas a estar en casa esta noche? | ¿Estarás en casa esta noche?
+h060	question-yesno	Did he say anything about me?	¿Dijo algo de mí? | ¿Dijo algo sobre mí? | ¿Él dijo algo de mí?
+h061	question-yesno	Are the windows closed?	¿Están cerradas las ventanas? | ¿Las ventanas están cerradas?
+h062	question-yesno	Would you like something to drink?	¿Quieres algo de tomar? | ¿Te gustaría tomar algo? | ¿Quieres algo de beber?
+h063	question-yesno	Is there a problem?	¿Hay algún problema? | ¿Hay un problema?
+h064	question-yesno	Should I take an umbrella?	¿Debería llevar un paraguas? | ¿Debo llevar un paraguas? | ¿Debería llevar paraguas?
+h065	question-wh	Where is the bathroom?	¿Dónde está el baño? | ¿Dónde queda el baño?
+h066	question-wh	What time is it?	¿Qué hora es? | ¿Qué horas son?
+h067	question-wh	How old is your son?	¿Cuántos años tiene tu hijo? | ¿Qué edad tiene tu hijo?
+h068	question-wh	Why are you crying?	¿Por qué estás llorando? | ¿Por qué lloras?
+h069	question-wh	Who took this picture?	¿Quién tomó esta foto?
+h070	question-wh	When does school start?	¿Cuándo empiezan las clases? | ¿Cuándo comienzan las clases? | ¿Cuándo empieza la escuela?
+h071	question-wh	How do you spell your name?	¿Cómo se escribe tu nombre? | ¿Cómo se deletrea tu nombre?
+h072	question-wh	What did you do last weekend?	¿Qué hiciste el fin de semana pasado? | ¿Qué hiciste el fin de semana?
+h073	question-wh	Which one do you prefer?	¿Cuál prefieres?
+h074	question-wh	How many people are coming?	¿Cuántas personas vienen? | ¿Cuánta gente viene? | ¿Cuántas personas van a venir?
+h075	question-wh	Where did you learn Spanish?	¿Dónde aprendiste español? | ¿Dónde aprendiste a hablar español?
+h076	question-wh	What does this word mean?	¿Qué significa esta palabra? | ¿Qué quiere decir esta palabra?
+h077	question-wh	Who are you talking to?	¿Con quién estás hablando? | ¿Con quién hablas?
+h078	question-wh	What is the weather like today?	¿Cómo está el clima hoy? | ¿Qué tiempo hace hoy? | ¿Cómo está el tiempo hoy?
+h079	question-wh	How was your trip?	¿Cómo estuvo tu viaje? | ¿Cómo te fue en el viaje? | ¿Qué tal tu viaje?
+h080	question-wh	Whose shoes are these?	¿De quién son estos zapatos?
+h081	command	Close the door, please.	Cierra la puerta, por favor.
+h082	command	Don't touch that!	¡No toques eso!
+h083	command	Come here for a second.	Ven aquí un segundo. | Ven acá un segundo. | Ven aquí un momento.
+h084	command	Turn left at the traffic light.	Dobla a la izquierda en el semáforo. | Gira a la izquierda en el semáforo. | Da vuelta a la izquierda en el semáforo.
+h085	command	Send me the address.	Mándame la dirección. | Envíame la dirección.
+h086	command	Let's eat outside.	Comamos afuera. | Vamos a comer afuera.
+h087	command	Wash your hands before dinner.	Lávate las manos antes de cenar. | Lávate las manos antes de la cena.
+h088	command	Give this to your dad.	Dale esto a tu papá. | Dale esto a tu padre.
+h089	command	Be careful with the stairs.	Ten cuidado con las escaleras. | Cuidado con las escaleras.
+h090	command	Put the milk in the fridge.	Pon la leche en el refrigerador. | Pon la leche en la nevera. | Mete la leche en el refrigerador.
+h091	command	Wait for me at the entrance.	Espérame en la entrada.
+h092	command	Tell Ana I said hello.	Salúdame a Ana. | Dile a Ana que le mando saludos. | Saluda a Ana de mi parte.
+h093	command	Try the chicken, it's delicious.	Prueba el pollo, está delicioso. | Prueba el pollo, está riquísimo.
+h094	command	Turn off the lights before you leave.	Apaga las luces antes de salir. | Apaga las luces antes de irte.
+h095	command	Speak more slowly, please.	Habla más despacio, por favor. | Habla más lento, por favor.
+h096	command	Write your name on this paper.	Escribe tu nombre en este papel. | Escribe tu nombre en esta hoja.
+h097	negative	I don't understand the question.	No entiendo la pregunta. | No comprendo la pregunta.
+h098	negative	Sofia never answers her phone.	Sofía nunca contesta el teléfono. | Sofía nunca contesta su teléfono.
+h099	negative	We don't have enough time.	No tenemos suficiente tiempo. | No tenemos tiempo suficiente.
+h100	negative	Nobody told me about the meeting.	Nadie me avisó de la reunión. | Nadie me dijo nada de la reunión. | Nadie me habló de la reunión.
+h101	negative	He isn't working today.	Él no trabaja hoy. | Hoy no trabaja. | Él no está trabajando hoy.
+h102	negative	There is nothing in the box.	No hay nada en la caja.
+h103	negative	I can't find my glasses.	No encuentro mis lentes. | No puedo encontrar mis lentes. | No encuentro mis anteojos.
+h104	negative	They didn't come to class yesterday.	No vinieron a clase ayer. | Ellos no vinieron a clase ayer. | Ayer no vinieron a clase.
+h105	negative	My phone doesn't work anymore.	Mi teléfono ya no funciona. | Mi celular ya no funciona.
+h106	negative	You shouldn't eat so much sugar.	No deberías comer tanta azúcar. | No debes comer tanta azúcar.
+h107	negative	I haven't finished my homework yet.	Todavía no he terminado mi tarea. | Aún no he terminado mi tarea. | Todavía no termino la tarea.
+h108	negative	Nothing happened after that.	No pasó nada después de eso. | Después de eso no pasó nada. | Nada pasó después de eso.
+h109	negative	This isn't my suitcase.	Esta no es mi maleta.
+h110	negative	We won't be late.	No vamos a llegar tarde. | No llegaremos tarde.
+h111	negative	I have never eaten octopus.	Nunca he comido pulpo.
+h112	negative	My father doesn't smoke or drink.	Mi papá no fuma ni toma. | Mi padre no fuma ni bebe. | Mi padre no fuma ni toma.
+h113	description	The house has a red door.	La casa tiene una puerta roja. | La casa tiene la puerta roja.
+h114	description	My sister's hair is long and curly.	Mi hermana tiene el pelo largo y rizado. | El pelo de mi hermana es largo y rizado. | El cabello de mi hermana es largo y rizado.
+h115	description	It's a small but comfortable room.	Es un cuarto pequeño pero cómodo. | Es una habitación pequeña pero cómoda.
+h116	description	Their garden is full of flowers.	Su jardín está lleno de flores. | El jardín de ellos está lleno de flores.
+h117	description	The water is too cold.	El agua está demasiado fría.
+h118	description	Our neighbors are friendly and quiet.	Nuestros vecinos son amables y tranquilos. | Nuestros vecinos son amigables y tranquilos.
+h119	description	This is the best restaurant in town.	Este es el mejor restaurante de la ciudad. | Este es el mejor restaurante del pueblo.
+h120	description	His new boss is very strict.	Su nuevo jefe es muy estricto. | Su nueva jefa es muy estricta. | Su jefe nuevo es muy estricto.
+h121	description	The blue shirt is cheaper than the green one.	La camisa azul es más barata que la verde.
+h122	description	Laura's apartment is on the third floor.	El apartamento de Laura está en el tercer piso. | El departamento de Laura está en el tercer piso.
+h123	description	You have beautiful eyes.	Tienes unos ojos hermosos. | Tienes ojos hermosos. | Tienes unos ojos muy bonitos.
+h124	description	The streets are narrow and dark.	Las calles son estrechas y oscuras. | Las calles son angostas y oscuras.
+h125	description	My grandfather is eighty years old.	Mi abuelo tiene ochenta años.
+h126	description	That was a very long movie.	Esa fue una película muy larga. | Fue una película muy larga.
+h127	description	The soup tastes a little salty.	La sopa está un poco salada. | La sopa sabe un poco salada.
+h128	description	Your kitchen is as big as mine.	Tu cocina es tan grande como la mía.
+h129	feelings-and-likes	I like dancing with my friends.	Me gusta bailar con mis amigos. | Me gusta bailar con mis amigas.
+h130	feelings-and-likes	She is afraid of spiders.	Les tiene miedo a las arañas. | Ella les tiene miedo a las arañas. | Le dan miedo las arañas.
+h131	feelings-and-likes	I miss you so much.	Te extraño mucho. | Te extraño muchísimo. | Te extraño tanto.
+h132	feelings-and-likes	We are very tired today.	Estamos muy cansados hoy. | Hoy estamos muy cansados. | Hoy estamos muy cansadas.
+h133	feelings-and-likes	My son loves strawberry ice cream.	A mi hijo le encanta el helado de fresa. | A mi hijo le encanta el helado de frutilla.
+h134	feelings-and-likes	Are you angry with me?	¿Estás enojado conmigo? | ¿Estás enojada conmigo? | ¿Estás molesto conmigo?
+h135	feelings-and-likes	He hates getting up early.	Odia levantarse temprano. | Él odia levantarse temprano. | Detesta levantarse temprano.
+h136	feelings-and-likes	I'm happy to see you.	Me alegra verte. | Me alegro de verte. | Estoy feliz de verte.
+h137	feelings-and-likes	They were worried about the exam.	Estaban preocupados por el examen. | Ellos estaban preocupados por el examen. | Estaban preocupadas por el examen.
+h138	feelings-and-likes	My feet hurt.	Me duelen los pies.
+h139	feelings-and-likes	What kind of music do you like?	¿Qué tipo de música te gusta? | ¿Qué clase de música te gusta?
+h140	feelings-and-likes	I feel much better now.	Ahora me siento mucho mejor. | Me siento mucho mejor ahora. | Ya me siento mucho mejor.
+h141	feelings-and-likes	Pedro is in love with his neighbor.	Pedro está enamorado de su vecina. | Pedro está enamorado de su vecino.
+h142	feelings-and-likes	Don't be sad, everything will be fine.	No estés triste, todo va a estar bien. | No estés triste, todo estará bien. | No estés triste, todo va a salir bien.
+h143	feelings-and-likes	We really enjoyed the concert.	Disfrutamos mucho el concierto. | Nos gustó mucho el concierto. | Disfrutamos mucho del concierto.
+h144	feelings-and-likes	I'm hungry and a little bored.	Tengo hambre y estoy un poco aburrido. | Tengo hambre y estoy un poco aburrida.
+h145	travel-and-shopping	How much does this hat cost?	¿Cuánto cuesta este sombrero? | ¿Cuánto vale este sombrero?
+h146	travel-and-shopping	I'd like a table for two.	Quisiera una mesa para dos. | Me gustaría una mesa para dos.
+h147	travel-and-shopping	Where can I buy a ticket?	¿Dónde puedo comprar un boleto? | ¿Dónde puedo comprar un pasaje? | ¿Dónde puedo comprar una entrada?
+h148	travel-and-shopping	We have a reservation under the name Gómez.	Tenemos una reservación a nombre de Gómez. | Tenemos una reserva a nombre de Gómez.
+h149	travel-and-shopping	Can I pay with a credit card?	¿Puedo pagar con tarjeta de crédito? | ¿Se puede pagar con tarjeta de crédito?
+h150	travel-and-shopping	The check, please.	La cuenta, por favor.
+h151	travel-and-shopping	My flight to Lima was canceled.	Cancelaron mi vuelo a Lima. | Mi vuelo a Lima fue cancelado. | Se canceló mi vuelo a Lima.
+h152	travel-and-shopping	Do you have this in a larger size?	¿Tienes esto en una talla más grande? | ¿Lo tienes en una talla más grande? | ¿Tienes este en una talla más grande?
+h153	travel-and-shopping	I'm just looking, thank you.	Solo estoy mirando, gracias. | Solo estoy viendo, gracias.
+h154	travel-and-shopping	We need a taxi to the airport.	Necesitamos un taxi al aeropuerto. | Necesitamos un taxi para ir al aeropuerto. | Necesitamos un taxi para el aeropuerto.
+h155	travel-and-shopping	The hotel includes breakfast and parking.	El hotel incluye desayuno y estacionamiento. | El hotel incluye el desayuno y el estacionamiento.
+h156	travel-and-shopping	I lost my passport on the subway.	Perdí mi pasaporte en el metro. | Perdí el pasaporte en el metro.
+h157	travel-and-shopping	She spent all her money on souvenirs.	Gastó todo su dinero en recuerdos. | Ella gastó todo su dinero en recuerdos. | Se gastó todo el dinero en recuerdos.
+h158	travel-and-shopping	Excuse me, which way is the museum?	Disculpa, ¿por dónde queda el museo? | Disculpa, ¿por dónde está el museo? | Perdón, ¿por dónde queda el museo?
+h159	travel-and-shopping	These shoes are too tight for me.	Estos zapatos me quedan demasiado apretados. | Estos zapatos me quedan muy apretados. | Estos zapatos me aprietan demasiado.
+h160	travel-and-shopping	Keep the change.	Quédate con el cambio. | Quédate con el vuelto.
