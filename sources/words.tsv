@@ -1,0 +1,5846 @@
+NUM	twenty	veinte	
+NUM	twenty-one	veintiuno	
+NUM	twenty one	veintiuno	
+NUM	twenty-two	veintidós	
+NUM	twenty two	veintidós	
+NUM	twenty-three	veintitrés	
+NUM	twenty three	veintitrés	
+NUM	twenty-four	veinticuatro	
+NUM	twenty four	veinticuatro	
+NUM	twenty-five	veinticinco	
+NUM	twenty five	veinticinco	
+NUM	twenty-six	veintiséis	
+NUM	twenty six	veintiséis	
+NUM	twenty-seven	veintisiete	
+NUM	twenty seven	veintisiete	
+NUM	twenty-eight	veintiocho	
+NUM	twenty eight	veintiocho	
+NUM	twenty-nine	veintinueve	
+NUM	twenty nine	veintinueve	
+NUM	thirty	treinta	
+NUM	thirty-one	treinta y uno	
+NUM	thirty one	treinta y uno	
+NUM	thirty-two	treinta y dos	
+NUM	thirty two	treinta y dos	
+NUM	thirty-three	treinta y tres	
+NUM	thirty three	treinta y tres	
+NUM	thirty-four	treinta y cuatro	
+NUM	thirty four	treinta y cuatro	
+NUM	thirty-five	treinta y cinco	
+NUM	thirty five	treinta y cinco	
+NUM	thirty-six	treinta y seis	
+NUM	thirty six	treinta y seis	
+NUM	thirty-seven	treinta y siete	
+NUM	thirty seven	treinta y siete	
+NUM	thirty-eight	treinta y ocho	
+NUM	thirty eight	treinta y ocho	
+NUM	thirty-nine	treinta y nueve	
+NUM	thirty nine	treinta y nueve	
+NUM	forty	cuarenta	
+NUM	forty-one	cuarenta y uno	
+NUM	forty one	cuarenta y uno	
+NUM	forty-two	cuarenta y dos	
+NUM	forty two	cuarenta y dos	
+NUM	forty-three	cuarenta y tres	
+NUM	forty three	cuarenta y tres	
+NUM	forty-four	cuarenta y cuatro	
+NUM	forty four	cuarenta y cuatro	
+NUM	forty-five	cuarenta y cinco	
+NUM	forty five	cuarenta y cinco	
+NUM	forty-six	cuarenta y seis	
+NUM	forty six	cuarenta y seis	
+NUM	forty-seven	cuarenta y siete	
+NUM	forty seven	cuarenta y siete	
+NUM	forty-eight	cuarenta y ocho	
+NUM	forty eight	cuarenta y ocho	
+NUM	forty-nine	cuarenta y nueve	
+NUM	forty nine	cuarenta y nueve	
+NUM	fifty	cincuenta	
+NUM	fifty-one	cincuenta y uno	
+NUM	fifty one	cincuenta y uno	
+NUM	fifty-two	cincuenta y dos	
+NUM	fifty two	cincuenta y dos	
+NUM	fifty-three	cincuenta y tres	
+NUM	fifty three	cincuenta y tres	
+NUM	fifty-four	cincuenta y cuatro	
+NUM	fifty four	cincuenta y cuatro	
+NUM	fifty-five	cincuenta y cinco	
+NUM	fifty five	cincuenta y cinco	
+NUM	fifty-six	cincuenta y seis	
+NUM	fifty six	cincuenta y seis	
+NUM	fifty-seven	cincuenta y siete	
+NUM	fifty seven	cincuenta y siete	
+NUM	fifty-eight	cincuenta y ocho	
+NUM	fifty eight	cincuenta y ocho	
+NUM	fifty-nine	cincuenta y nueve	
+NUM	fifty nine	cincuenta y nueve	
+NUM	sixty	sesenta	
+NUM	sixty-one	sesenta y uno	
+NUM	sixty one	sesenta y uno	
+NUM	sixty-two	sesenta y dos	
+NUM	sixty two	sesenta y dos	
+NUM	sixty-three	sesenta y tres	
+NUM	sixty three	sesenta y tres	
+NUM	sixty-four	sesenta y cuatro	
+NUM	sixty four	sesenta y cuatro	
+NUM	sixty-five	sesenta y cinco	
+NUM	sixty five	sesenta y cinco	
+NUM	sixty-six	sesenta y seis	
+NUM	sixty six	sesenta y seis	
+NUM	sixty-seven	sesenta y siete	
+NUM	sixty seven	sesenta y siete	
+NUM	sixty-eight	sesenta y ocho	
+NUM	sixty eight	sesenta y ocho	
+NUM	sixty-nine	sesenta y nueve	
+NUM	sixty nine	sesenta y nueve	
+NUM	seventy	setenta	
+NUM	seventy-one	setenta y uno	
+NUM	seventy one	setenta y uno	
+NUM	seventy-two	setenta y dos	
+NUM	seventy two	setenta y dos	
+NUM	seventy-three	setenta y tres	
+NUM	seventy three	setenta y tres	
+NUM	seventy-four	setenta y cuatro	
+NUM	seventy four	setenta y cuatro	
+NUM	seventy-five	setenta y cinco	
+NUM	seventy five	setenta y cinco	
+NUM	seventy-six	setenta y seis	
+NUM	seventy six	setenta y seis	
+NUM	seventy-seven	setenta y siete	
+NUM	seventy seven	setenta y siete	
+NUM	seventy-eight	setenta y ocho	
+NUM	seventy eight	setenta y ocho	
+NUM	seventy-nine	setenta y nueve	
+NUM	seventy nine	setenta y nueve	
+NUM	eighty	ochenta	
+NUM	eighty-one	ochenta y uno	
+NUM	eighty one	ochenta y uno	
+NUM	eighty-two	ochenta y dos	
+NUM	eighty two	ochenta y dos	
+NUM	eighty-three	ochenta y tres	
+NUM	eighty three	ochenta y tres	
+NUM	eighty-four	ochenta y cuatro	
+NUM	eighty four	ochenta y cuatro	
+NUM	eighty-five	ochenta y cinco	
+NUM	eighty five	ochenta y cinco	
+NUM	eighty-six	ochenta y seis	
+NUM	eighty six	ochenta y seis	
+NUM	eighty-seven	ochenta y siete	
+NUM	eighty seven	ochenta y siete	
+NUM	eighty-eight	ochenta y ocho	
+NUM	eighty eight	ochenta y ocho	
+NUM	eighty-nine	ochenta y nueve	
+NUM	eighty nine	ochenta y nueve	
+NUM	ninety	noventa	
+NUM	ninety-one	noventa y uno	
+NUM	ninety one	noventa y uno	
+NUM	ninety-two	noventa y dos	
+NUM	ninety two	noventa y dos	
+NUM	ninety-three	noventa y tres	
+NUM	ninety three	noventa y tres	
+NUM	ninety-four	noventa y cuatro	
+NUM	ninety four	noventa y cuatro	
+NUM	ninety-five	noventa y cinco	
+NUM	ninety five	noventa y cinco	
+NUM	ninety-six	noventa y seis	
+NUM	ninety six	noventa y seis	
+NUM	ninety-seven	noventa y siete	
+NUM	ninety seven	noventa y siete	
+NUM	ninety-eight	noventa y ocho	
+NUM	ninety eight	noventa y ocho	
+NUM	ninety-nine	noventa y nueve	
+NUM	ninety nine	noventa y nueve	
+NUM	zero	cero	
+NUM	two hundred	doscientos	
+NUM	three hundred	trescientos	
+NUM	four hundred	cuatrocientos	
+NUM	five hundred	quinientos	
+NUM	six hundred	seiscientos	
+NUM	seven hundred	setecientos	
+NUM	eight hundred	ochocientos	
+NUM	nine hundred	novecientos	
+NUM	one thousand	mil	
+NUM	two thousand	dos mil	
+NUM	three thousand	tres mil	
+NUM	five thousand	cinco mil	
+NUM	ten thousand	diez mil	
+N	parking	estacionamiento	m u
+N	octopus	pulpo	m
+LOC	in town	en la ciudad	
+LOC	under the name	a nombre de	
+ADV	by the way	por cierto	
+N	cone	cono	m
+N	pole	poste	m
+N	ass	culo	m b
+N	spec	especificación	f
+N	power	poder	m
+V	develop developed developed	desarrollar	
+N	cent	centavo	m
+A	direct	directo	
+V	direct directed directed	dirigir	
+V	invest invested invested	invertir	
+N	attack	ataque	m
+V	attack attacked attacked	atacar	
+A	current	actual	
+N	current	corriente	f
+N	prom	baile de graduación	m
+PREP	within	dentro de	
+N	sex	sexo	m u
+N	intern	pasante	m h j
+PREP	among	entre	
+N	base	base	f
+V	base based based	basar	
+N	campaign	campaña	f
+A	political	político	
+N	community	comunidad	f
+N	object	objeto	m
+ADV	however	sin embargo	
+A	specific	específico	
+V	deter deterred deterred	disuadir	+
+N	attempt	intento	m
+V	attempt attempted attempted	intentar	
+N	pub	bar	m
+N	lab	laboratorio	m
+N	period	período	m
+V	matter mattered mattered	importar	d w
+N	matter	asunto	m
+N	security	seguridad	f u
+N	mass	masa	f
+N	threat	amenaza	f
+A	significant	significativo	
+PREP	upon	sobre	
+A	military	militar	
+N	military	ejército	m u
+N	method	método	m
+N	development	desarrollo	m
+N	drug	droga	f
+N	material	material	m
+A	personal	personal	
+N	web	web	f
+A	original	original	
+N	ability	habilidad	f
+A	federal	federal	
+A	exact	exacto	
+A	potential	potencial	
+N	potential	potencial	m u
+PREP	except	excepto	
+N	environment	medio ambiente	m
+V	select selected selected	seleccionar	
+V	involve involved involved	involucrar	
+A	involved	involucrado	e
+A	various	vario	b
+NUM	billion	mil millones	
+A	economic	económico	
+N	economics	economía	f u
+ADV	currently	actualmente	
+N	lack	falta	f u
+V	lack lacked lacked	faltar	w
+N	victim	víctima	f h
+N	command	orden	f
+V	command commanded commanded	ordenar	
+A	prior	previo	
+ADV	completely	completamente	
+A	regular	normal	
+A	extreme	extremo	
+N	nation	nación	f
+N	sort	tipo	m
+V	sort sorted sorted	ordenar	
+A	medical	médico	
+N	battle	batalla	f
+N	display	pantalla	f
+V	display displayed displayed	mostrar	
+N	stuff	cosas	f p u
+A	stuffed	lleno	e
+N	load	carga	f
+V	load loaded loaded	cargar	
+N	note	nota	f
+V	note noted noted	notar	c
+A	related	relacionado	e
+N	limit	límite	m
+V	limit limited limited	limitar	
+A	limited	limitado	
+PREP	beyond	más allá de	
+N	scene	escena	f
+N	knowledge	conocimiento	m u
+N	majority	mayoría	f
+N	counter	mostrador	m
+N	weapon	arma	f a
+V	lay laid laid	poner	
+N	quarter	cuarto	m
+N	pattern	patrón	m
+ADV	fully	completamente	
+N	rat	rata	f
+N	rate	tasa	f
+A	false	falso	
+N	organization	organización	f
+N	aim	objetivo	m
+V	aim aimed aimed	apuntar	
+N	chief	jefe	m h j
+N	error	error	m
+N	behavior	comportamiento	m
+N	birth	nacimiento	m
+A	basic	básico	
+V	beg begged begged	suplicar	d +
+N	resource	recurso	m
+A	minor	menor	
+ADV	eventually	al final	
+N	script	guion	m
+V	restrict restricted restricted	restringir	
+A	restricted	restringido	
+V	allege alleged alleged	alegar	c
+A	alleged	presunto	b
+A	default	predeterminado	
+PREP	onto	sobre	
+N	criminal	criminal	m h
+A	criminal	criminal	
+N	unit	unidad	f
+V	edit edited edited	editar	
+N	agreement	acuerdo	m
+A	successful	exitoso	
+N	employee	empleado	m h j
+N	intelligence	inteligencia	f u
+V	gain gained gained	ganar	
+N	gain	ganancia	f
+N	episode	episodio	m
+A	brief	breve	
+N	draft	borrador	m
+V	draft drafted drafted	redactar	
+N	instance	ejemplo	m
+N	direction	dirección	f
+N	theory	teoría	f
+V	reveal revealed revealed	revelar	
+V	achieve achieved achieved	lograr	
+A	negative	negativo	
+A	born	nacido	
+N	league	liga	f
+N	skill	habilidad	f
+A	skilled	hábil	
+N	thread	hilo	m
+N	context	contexto	m
+N	core	núcleo	m
+N	district	distrito	m
+A	sudden	repentino	
+N	labor	trabajo	m u
+N	aspect	aspecto	m
+N	task	tarea	f
+N	investment	inversión	f
+V	express expressed expressed	expresar	
+N	reference	referencia	f
+V	reject rejected rejected	rechazar	
+ADV	truly	verdaderamente	
+N	purchase	compra	f
+V	purchase purchased purchased	comprar	
+V	instruct instructed instructed	indicar	d
+N	album	álbum	m
+V	switch switched switched	cambiar	
+N	switch	interruptor	m
+INTJ	fuck	mierda	
+V	fuck fucked fucked	joder	
+N	construction	construcción	f u
+V	proceed proceeded proceeded	proceder	m
+N	wealth	riqueza	f u
+V	identify identified identified	identificar	
+N	bomb	bomba	f
+V	bomb bombed bombed	bombardear	
+A	rough	duro	
+N	fuel	combustible	m u
+N	generation	generación	f
+N	minimum	mínimo	m
+A	minimum	mínimo	
+N	conflict	conflicto	m
+ADV	relatively	relativamente	
+V	accuse accused accused	acusar	
+N	audience	público	m
+N	enforcement	aplicación	f u
+N	maximum	máximo	m
+A	maximum	máximo	
+N	army	ejército	m
+V	define defined defined	definir	
+N	crew	equipo	m
+A	apart	separado	e
+N	survey	encuesta	f
+A	fourth	cuarto	b
+PREP	plus	más	
+N	motor	motor	m
+A	gay	gay	
+V	construct constructed constructed	construir	
+A	secure	seguro	
+V	secure secured secured	asegurar	
+V	consult consulted consulted	consultar	
+ADV	specifically	específicamente	
+N	edge	borde	m
+N	award	premio	m
+V	award awarded awarded	otorgar	d
+N	format	formato	m
+A	tough	duro	
+A	offensive	ofensivo	
+V	prove proved proven	demostrar	c
+A	pure	puro	
+A	domestic	doméstico	
+N	supporter	partidario	m h
+V	dial dialed dialed	marcar	
+N	height	altura	f
+N	prospect	perspectiva	f
+V	deploy deployed deployed	desplegar	
+N	distribution	distribución	f
+N	panel	panel	m
+A	defensive	a_la_defensiva	e
+N	tweet	tuit	m
+V	tweet tweeted tweeted	tuitear	
+N	storage	almacenamiento	m u
+A	ancient	antiguo	
+N	label	etiqueta	f
+V	label labeled labeled	etiquetar	
+N	symbol	símbolo	m
+N	deck	baraja	f
+N	kit	kit	m
+N	session	sesión	f
+N	immigration	inmigración	f u
+N	tune	melodía	f
+N	extent	medida	f
+N	retail	venta minorista	f u
+N	resolution	resolución	f
+N	chain	cadena	f
+N	shock	shock	m
+V	shock shocked shocked	impactar	
+A	shocked	impactado	e
+A	shocking	impactante	
+A	numerous	numeroso	b
+V	gather gathered gathered	reunir	
+N	browser	navegador	m
+N	bull	toro	m
+N	wire	cable	m
+V	observe observed observed	observar	
+N	struggle	lucha	f
+V	struggle struggled struggled	luchar	
+A	confident	seguro	e
+N	carbon	carbono	m u
+N	proof	pruebas	f p u
+N	exception	excepción	f
+N	household	hogar	m
+A	usual	habitual	
+N	institution	institución	f
+A	upper	superior	
+A	historical	histórico	
+ADV	widely	ampliamente	
+ADV	frequently	con frecuencia	
+N	importance	importancia	f u
+N	assistance	ayuda	f u
+N	facility	instalación	f
+A	native	nativo	
+V	punish punished punished	castigar	
+N	hardware	hardware	m u
+N	remark	comentario	m
+V	renew renewed renewed	renovar	
+A	efficient	eficiente	
+ADV	anyway	de todos modos	
+ADV	anyways	de todos modos	
+N	fashion	moda	f u
+V	suffer suffered suffered	sufrir	
+N	crash	choque	m
+V	crash crashed crashed	chocar	
+N	profile	perfil	m
+N	pitch	lanzamiento	m
+V	pitch pitched pitched	lanzar	
+A	immediate	inmediato	
+N	expansion	expansión	f
+N	regime	régimen	m
+N	array	variedad	f
+N	creature	criatura	f
+N	comparison	comparación	f
+V	confront confronted confronted	enfrentar	
+N	tech	tecnología	f u
+A	liberal	liberal	
+N	liberal	liberal	m h j
+A	ideal	ideal	
+ADV	roughly	aproximadamente	
+N	pipe	tubo	m
+N	bat	murciélago	m
+N	penalty	penalización	f
+N	tab	pestaña	f
+N	west	oeste	m u
+N	vent	rejilla de ventilación	f
+V	vent vented vented	desahogar	r
+ADV	reportedly	al parecer	
+N	theme	tema	m
+N	protein	proteína	f u
+N	approval	aprobación	f u
+ADV	constantly	constantemente	
+N	profession	profesión	f
+A	industrial	industrial	
+N	technique	técnica	f
+N	trigger	gatillo	m
+V	trigger triggered triggered	provocar	
+N	bench	banca	f
+N	profit	ganancia	f
+N	reporter	reportero	m h j
+A	extensive	extenso	
+N	layer	capa	f
+ADV	regardless	independientemente	
+N	gang	pandilla	f
+N	instruction	instrucción	f
+V	counsel counseled counseled	aconsejar	
+N	counseling	terapia	f u
+N	tournament	torneo	m
+N	possession	posesión	f
+N	sin	pecado	m
+N	bath	baño	m
+V	survive survived survived	sobrevivir	
+N	quarterback	mariscal de campo	m h j
+N	commitment	compromiso	m
+ADV	allegedly	presuntamente	
+V	extract extracted extracted	extraer	
+N	estate	propiedad	f
+V	stun stunned stunned	aturdir	+
+A	stunning	impresionante	
+A	stunned	atónito	e
+N	hook	gancho	m
+A	hooked	enganchado	e
+N	studio	estudio	m
+N	loan	préstamo	m
+V	sustain sustained sustained	sostener	
+ADV	forever	para siempre	
+A	valuable	valioso	
+V	blame blamed blamed	culpar	
+N	blame	culpa	f u
+V	hack hacked hacked	hackear	
+N	hack	truco	m
+N	legend	leyenda	f
+V	adopt adopted adopted	adoptar	
+N	complaint	queja	f
+V	complicate complicated complicated	complicar	
+A	complicated	complicado	
+V	participate participated participated	participar	
+N	provision	provisión	f
+N	pic	foto	f
+N	edition	edición	f
+NAME	mac	Mac	
+A	southern	del_sur	
+A	controversial	polémico	
+N	configuration	configuración	f
+N	photograph	fotografía	f
+V	photograph photographed photographed	fotografiar	
+A	inner	interior	
+A	unusual	inusual	
+N	priority	prioridad	f
+N	foundation	base	f
+A	genetic	genético	
+N	genetics	genética	f u
+N	patch	parche	m
+V	render rendered rendered	renderizar	
+A	spiritual	espiritual	
+A	exclusive	exclusivo	
+ADV	equally	igualmente	
+N	console	consola	f
+V	contribute contributed contributed	contribuir	
+N	franchise	franquicia	f
+N	congress	congreso	m u
+N	reply	respuesta	f
+V	reply replied replied	responder	d
+ADV	officially	oficialmente	
+N	electricity	electricidad	f u
+ADV	naturally	naturalmente	
+A	formal	formal	
+N	encounter	encuentro	m
+V	encounter encountered encountered	encontrar	
+ADV	commonly	comúnmente	
+N	vessel	barco	m
+A	ordinary	común	
+N	depression	depresión	f u
+N	scenario	escenario	m
+N	pump	bomba	f
+V	pump pumped pumped	bombear	
+A	pumped	emocionado	e
+A	dynamic	dinámico	
+N	dynamic	dinámica	f
+V	submit submitted submitted	enviar	+
+ADV	shortly	en breve	
+N	jury	jurado	m
+N	barrel	barril	m
+N	loop	bucle	m
+A	fiscal	fiscal	
+N	elite	élite	f
+A	elite	de_élite	
+N	peak	pico	m
+V	convict convicted convicted	condenar	
+N	minority	minoría	f
+N	logic	lógica	f u
+N	fool	tonto	m h
+V	fool fooled fooled	engañar	
+A	prominent	destacado	
+N	monster	monstruo	m
+N	corruption	corrupción	f u
+N	maintenance	mantenimiento	m u
+N	literature	literatura	f u
+N	expense	gasto	m
+A	thorough	minucioso	
+N	disaster	desastre	m
+N	registration	registro	m
+N	awareness	conciencia	f u
+N	robot	robot	m
+V	distribute distributed distributed	distribuir	
+V	interact interacted interacted	interactuar	
+N	settlement	acuerdo	m
+CONJ	whereas	mientras que	
+N	folder	carpeta	f
+N	cannabis	cannabis	m u
+N	stage	escenario	m
+N	silence	silencio	m u
+V	silence silenced silenced	silenciar	
+N	flavor	sabor	m
+V	reverse reversed reversed	revertir	
+N	reverse	reversa	f u
+N	mayor	alcalde	m h j
+N	footage	grabación	f u
+N	fabric	tela	f
+N	execution	ejecución	f
+V	overwhelm overwhelmed overwhelmed	abrumar	
+A	overwhelming	abrumador	
+A	overwhelmed	abrumado	e
+N	entertainment	entretenimiento	m u
+N	stats	estadísticas	f p
+N	gene	gen	m
+A	racist	racista	
+N	racist	racista	m h
+N	proportion	proporción	f
+N	convention	convención	f
+N	angle	ángulo	m
+N	bin	contenedor	m
+N	podcast	podcast	m
+A	mini	mini_	
+N	emotion	emoción	f
+V	suspend suspended suspended	suspender	
+N	criterion	criterio	m
+V	rescue rescued rescued	rescatar	
+N	rescue	rescate	m
+N	mood	humor	m
+V	disable disabled disabled	desactivar	
+A	disabled	discapacitado	
+V	decrease decreased decreased	disminuir	
+N	decrease	disminución	f
+N	conspiracy	conspiración	f
+A	dramatic	dramático	
+N	rating	calificación	f
+N	stability	estabilidad	f u
+N	stake	apuesta	f
+N	shame	lástima	f
+A	innocent	inocente	
+N	buck	dólar	m
+V	settle settled settled	resolver	
+A	gentle	suave	
+N	lens	lente	m
+N	intake	consumo	m
+PREP	amid	en medio de	
+V	convert converted converted	convertir	
+A	progressive	progresista	
+N	partnership	asociación	f
+N	alarm	alarma	f
+A	alarming	alarmante	
+N	weakness	debilidad	f
+A	organic	orgánico	
+V	calculate calculated calculated	calcular	
+N	drama	drama	m
+A	musical	musical	
+N	musical	musical	m
+N	representation	representación	f
+N	follower	seguidor	m h
+N	bureau	oficina	f
+N	inflation	inflación	f u
+N	celeb	famoso	m h
+A	transgender	trans_	
+N	clip	clip	m
+V	pursue pursued pursued	perseguir	
+N	unemployment	desempleo	m u
+N	certificate	certificado	m
+N	mystery	misterio	m
+A	chronic	crónico	
+N	retirement	jubilación	f u
+A	bold	audaz	
+N	interpretation	interpretación	f
+N	custody	custodia	f u
+A	legislative	legislativo	
+A	golden	dorado	
+N	lifetime	vida	f
+A	magical	mágico	
+A	everyday	cotidiano	
+A	minimal	mínimo	
+N	implication	implicación	f
+N	spectrum	espectro	m
+V	hunt hunted hunted	cazar	
+N	hunt	cacería	f
+ADV	importantly	importante	
+N	charity	caridad	f
+N	innovation	innovación	f
+A	suitable	adecuado	
+N	ballot	boleta	f
+V	imprison imprisoned imprisoned	encarcelar	
+V	restore restored restored	restaurar	
+N	perception	percepción	f
+N	flesh	carne	f u
+N	token	ficha	f
+N	counterpart	contraparte	f
+N	conversion	conversión	f
+A	automatic	automático	
+V	orient oriented oriented	orientar	
+N	threshold	umbral	m
+V	amend amended amended	enmendar	
+V	endorse endorsed endorsed	respaldar	
+V	flee fled fled	huir	
+ADV	hopefully	con suerte	
+N	availability	disponibilidad	f u
+ADV	safely	de forma segura	
+N	pipeline	oleoducto	m
+N	popularity	popularidad	f u
+N	grace	gracia	f u
+N	backup	respaldo	m
+A	meaningful	significativo	
+N	chip	papita	f
+A	anonymous	anónimo	
+N	urge	impulso	m
+V	urge urged urged	instar	m
+V	spray sprayed sprayed	rociar	
+N	spray	spray	m
+V	offset offset offset	compensar	+
+A	congressional	del_congreso	
+A	vertical	vertical	
+N	smartphone	celular	m
+ADV	openly	abiertamente	
+ADV	explicitly	explícitamente	
+V	distract distracted distracted	distraer	
+A	distracted	distraído	e
+A	subtle	sutil	
+A	contemporary	contemporáneo	
+N	preparation	preparación	f
+N	compliance	cumplimiento	m u
+A	harsh	duro	
+N	killer	asesino	m h
+N	radiation	radiación	f u
+N	disk	disco	m
+N	powder	polvo	m u
+N	carrier	operador	m
+N	ministry	ministerio	m
+A	profound	profundo	
+V	seize seized seized	confiscar	
+ADV	dramatically	drásticamente	
+ADV	nowhere	en ningún lado	
+N	significance	importancia	f u
+N	density	densidad	f
+N	genre	género	m
+N	curve	curva	f
+V	toss tossed tossed	tirar	
+N	drone	dron	m
+V	float floated floated	flotar	
+A	solo	solo	e
+N	solo	solo	m
+A	occasional	ocasional	
+N	excuse	excusa	f
+V	excuse excused excused	disculpar	
+V	prohibit prohibited prohibited	prohibir	
+N	spokeswoman	vocera	f h j
+N	bail	fianza	f u
+N	rookie	novato	m h j
+V	criticize criticized criticized	criticar	
+N	liberty	libertad	f
+V	retain retained retained	retener	
+A	brutal	brutal	
+A	notable	notable	
+N	examination	examen	m
+ADV	similarly	de manera similar	
+N	deadline	fecha límite	f
+N	gig	concierto	m
+N	adviser	asesor	m h j
+V	embrace embraced embraced	abrazar	
+N	prosecution	fiscalía	f
+N	resort	resort	m
+N	processor	procesador	m
+N	rebel	rebelde	m h
+N	sensor	sensor	m
+N	bass	bajo	m i
+N	peer	compañero	m h
+N	preference	preferencia	f
+N	fright	susto	m
+N	inequality	desigualdad	f
+N	faculty	profesorado	m u
+N	laser	láser	m
+N	discipline	disciplina	f
+A	disciplined	disciplinado	
+N	jurisdiction	jurisdicción	f
+A	continuous	continuo	
+A	productive	productivo	
+NUM	trillion	billón	
+A	awkward	incómodo	
+A	partial	parcial	
+N	leak	fuga	f
+V	leak leaked leaked	filtrar	
+N	luxury	lujo	m
+A	luxury	de_lujo	
+A	endless	interminable	
+N	proceeding	procedimiento	m
+N	doctrine	doctrina	f
+N	newsletter	boletín	m
+V	compose composed composed	componer	
+N	admin	administrador	m h j
+V	grasp grasped grasped	comprender	
+N	venture	emprendimiento	m
+A	structural	estructural	
+N	boundary	límite	m
+V	differ differed differed	diferir	
+A	insane	loco	e
+N	insult	insulto	m
+V	insult insulted insulted	insultar	
+A	insulting	insultante	
+ADV	altogether	por completo	
+V	motivate motivated motivated	motivar	
+A	motivated	motivado	e
+N	complexity	complejidad	f
+V	devote devoted devoted	dedicar	
+N	tar	alquitrán	m u
+A	vague	vago	
+ADV	poorly	mal	
+A	municipal	municipal	
+N	battlefield	campo de batalla	m
+ADV	supposedly	supuestamente	
+V	consume consumed consumed	consumir	
+N	pension	pensión	f
+N	tragedy	tragedia	f
+N	toll	peaje	m
+N	divorce	divorcio	m
+V	divorce divorced divorced	divorciar	r
+A	divorced	divorciado	e
+A	sacred	sagrado	
+N	demonstration	demostración	f
+ADV	nationwide	en todo el país	
+N	mortgage	hipoteca	f
+N	breach	brecha	f
+A	absent	ausente	e
+V	nod nodded nodded	asentir	+
+N	node	nodo	m
+ADV	substantially	sustancialmente	
+V	slip slipped slipped	resbalar	r +
+N	crop	cultivo	m
+V	crop cropped cropped	recortar	+
+ADV	annually	anualmente	
+ADV	separately	por separado	
+V	convey conveyed conveyed	transmitir	
+N	transparency	transparencia	f u
+V	assure assured assured	asegurar	d c
+N	admission	admisión	f
+A	immense	inmenso	
+A	comparable	comparable	
+N	cure	cura	f
+V	cure cured cured	curar	
+A	pale	pálido	e
+N	strain	tensión	f
+V	dwell dwelled dwelled	habitar	
+N	treasure	tesoro	m
+A	magnetic	magnético	
+N	unity	unidad	f u
+A	beloved	querido	b
+ADV	purely	puramente	
+N	prevention	prevención	f u
+N	accusation	acusación	f
+A	agricultural	agrícola	
+V	debug debugged debugged	depurar	+
+N	shooter	tirador	m h
+N	median	mediana	f
+A	feminist	feminista	
+N	feminist	feminista	m h j
+A	interactive	interactivo	
+A	acute	agudo	
+N	liver	hígado	m b
+N	rage	rabia	f u
+N	denial	negación	f u
+N	buyer	comprador	m h
+N	notification	notificación	f
+ADV	technically	técnicamente	
+N	fare	tarifa	f
+N	interference	interferencia	f u
+CONJ	wherever	donde	
+ADV	practically	prácticamente	
+ADV	sooner	antes	
+N	subscription	suscripción	f
+A	secular	secular	
+N	mandate	mandato	m
+N	thrust	empuje	m
+V	enroll enrolled enrolled	inscribir	r
+N	jihad	yihad	f u
+ADV	notably	notablemente	
+N	satisfaction	satisfacción	f u
+ADV	accidentally	sin querer	
+A	ambitious	ambicioso	
+ADV	ultra	ultra	
+N	ambassador	embajador	m h j
+N	baseline	punto de referencia	m
+N	combo	combo	m
+V	detain detained detained	detener	
+N	lighter	encendedor	m
+N	inclusion	inclusión	f u
+V	arrange arranged arranged	organizar	
+N	likelihood	probabilidad	f
+N	pause	pausa	f
+V	pause paused paused	pausar	
+V	condemn condemned condemned	condenar	
+N	macro	macro	f
+ADV	permanently	permanentemente	
+A	triple	triple	
+N	gamer	jugador	m h j
+V	animate animated animated	animar	
+A	animated	animado	
+N	suspicion	sospecha	f
+N	mutation	mutación	f
+ADV	gently	suavemente	
+N	compassion	compasión	f u
+N	dimension	dimensión	f
+N	attacker	atacante	m h
+N	spite	despecho	m u
+N	diamond	diamante	m
+N	rod	varilla	f
+N	copper	cobre	m u
+A	mature	maduro	
+V	mature matured matured	madurar	
+N	advocacy	defensa	f u
+N	workplace	lugar de trabajo	m
+N	advertisement	anuncio	m
+V	cite cited cited	citar	
+V	wield wielded wielded	empuñar	
+V	testify testified testified	testificar	c
+LOC	aboard	a bordo	
+N	continent	continente	m
+V	imply implied implied	insinuar	c
+A	noble	noble	
+N	sentiment	sentimiento	m
+N	warfare	guerra	f u
+N	tolerance	tolerancia	f u
+V	educate educated educated	educar	
+A	educated	culto	
+V	overlook overlooked overlooked	ignorar	
+V	certify certified certified	certificar	
+A	certified	certificado	
+V	distinguish distinguished distinguished	distinguir	
+ADV	formerly	anteriormente	
+N	dough	masa	f u
+V	trim trimmed trimmed	recortar	+
+A	unlimited	ilimitado	
+A	problematic	problemático	
+N	loyalty	lealtad	f u
+A	institutional	institucional	
+N	lord	señor	m h
+N	cargo	carga	f u
+N	verb	verbo	m
+N	zombie	zombi	m
+A	classical	clásico	
+A	mistaken	equivocado	e
+N	trademark	marca registrada	f
+N	acre	acre	m
+ADV	accordingly	en consecuencia	
+N	revelation	revelación	f
+N	correlation	correlación	f
+N	mate	amigo	m h
+N	alias	alias	m
+A	voluntary	voluntario	
+N	flame	llama	f
+N	photography	fotografía	f u
+N	assignment	tarea	f
+N	commissioner	comisionado	m h j
+V	affirm affirmed affirmed	afirmar	c
+V	dine dined dined	cenar	
+V	pronounce pronounced pronounced	pronunciar	
+A	facial	facial	
+N	patience	paciencia	f u
+A	automated	automatizado	
+V	recount recounted recounted	relatar	
+N	recount	recuento	m
+N	trophy	trofeo	m
+V	drown drowned drowned	ahogar	r
+A	erect	erecto	
+V	envelop enveloped enveloped	envolver	
+ADV	desperately	desesperadamente	
+V	leap leapt leapt	saltar	
+N	leap	salto	m
+V	dare dared dared	atrever	r m
+N	dare	reto	m
+N	closure	cierre	m
+N	sphere	esfera	f
+A	intact	intacto	e
+A	optimal	óptimo	
+N	nutrition	nutrición	f u
+A	frustrating	frustrante	
+N	villain	villano	m h
+N	plea	súplica	f
+N	spouse	cónyuge	m h
+V	grin grinned grinned	sonreír	+
+N	grin	sonrisa	f
+N	corp	corporación	f
+N	willingness	disposición	f u
+V	bleed bled bled	sangrar	
+N	gem	joya	f
+V	melt melted melted	derretir	r
+N	neuron	neurona	f
+A	multiplayer	multijugador_	
+N	groceries	víveres	m p
+N	injection	inyección	f
+A	eighth	octavo	b
+N	rust	óxido	m u
+N	ignorance	ignorancia	f u
+N	cattle	ganado	m u
+N	entrepreneur	emprendedor	m h j
+N	misconduct	mala conducta	f u
+N	vacuum	aspiradora	f
+V	vacuum vacuumed vacuumed	aspirar	
+N	distress	angustia	f u
+A	distressed	angustiado	e
+N	premise	premisa	f
+N	offender	delincuente	m h
+A	nasty	asqueroso	
+N	gorge	cañón	m
+N	upside	ventaja	f
+N	brick	ladrillo	m
+N	bankruptcy	bancarrota	f u
+N	successor	sucesor	m h
+N	mast	mástil	m
+N	dialog	diálogo	m
+V	surpass surpassed surpassed	superar	
+N	locker	casillero	m
+N	jar	frasco	m
+N	attraction	atracción	f
+V	behave behaved behaved	comportar	r
+A	coastal	costero	
+A	incomplete	incompleto	e
+A	parliamentary	parlamentario	
+N	sketch	boceto	m
+A	risky	riesgoso	
+A	philosophical	filosófico	
+N	matrix	matriz	f
+V	notify notified notified	notificar	d
+N	inhabitant	habitante	m h
+N	cigarette	cigarrillo	m
+N	obstacle	obstáculo	m
+N	dairy	lácteos	m p u
+N	remainder	resto	m
+N	affection	cariño	m u
+ADV	tightly	con fuerza	
+A	portable	portátil	
+N	compatibility	compatibilidad	f u
+V	undergo underwent undergone	experimentar	
+N	vine	enredadera	f
+N	solidarity	solidaridad	f u
+N	overtime	horas extras	f p u
+V	gaze gazed gazed	mirar	
+N	gaze	mirada	f
+N	oath	juramento	m
+V	rebuild rebuilt rebuilt	reconstruir	
+N	hex	maleficio	m
+N	chick	chica	f h
+N	slaughter	matanza	f
+V	slaughter slaughtered slaughtered	masacrar	
+V	neglect neglected neglected	descuidar	
+N	neglect	negligencia	f u
+N	morality	moralidad	f u
+N	historian	historiador	m h j
+N	contempt	desprecio	m u
+ADV	offline	sin conexión	
+A	offline	sin_conexión	e
+N	fundraising	recaudación de fondos	f u
+N	pitcher	lanzador	m h j
+N	bolt	perno	m
+ADV	socially	socialmente	
+A	recreational	recreativo	
+ADV	wholly	totalmente	
+N	accessory	accesorio	m
+N	attachment	archivo adjunto	m
+CONJ	albeit	aunque	
+N	gauge	medidor	m
+V	clarify clarified clarified	aclarar	
+A	resistant	resistente	
+ADV	globally	a nivel mundial	
+N	subscriber	suscriptor	m h
+V	rip ripped ripped	romper	+
+N	mineral	mineral	m
+NAME	Reddit	Reddit	
+N	catalog	catálogo	m
+N	partition	partición	f
+A	reluctant	reacio	
+N	revision	revisión	f
+N	predecessor	predecesor	m h
+N	resignation	renuncia	f
+V	illustrate illustrated illustrated	ilustrar	
+A	scarce	escaso	
+N	mosque	mezquita	f
+N	amateur	aficionado	m h
+A	amateur	aficionado	
+N	robbery	robo	m
+N	freshman	novato	m h j
+ADV	upward	hacia arriba	
+ADV	upwards	hacia arriba	
+A	mighty	poderoso	
+N	increment	incremento	m
+N	wizard	mago	m h j
+A	desirable	deseable	
+V	deduct deducted deducted	descontar	
+N	tattoo	tatuaje	m
+N	dent	abolladura	f
+V	uncover uncovered uncovered	descubrir	
+N	lover	amante	m h
+A	literal	literal	
+V	depict depicted depicted	representar	
+N	contributor	colaborador	m h
+N	intro	introducción	f
+N	kin	parientes	m p u
+A	deliberate	deliberado	
+A	insufficient	insuficiente	
+N	massacre	masacre	f
+V	depress depressed depressed	deprimir	
+A	depressed	deprimido	e
+A	depressing	deprimente	
+N	blog	blog	m
+N	scam	estafa	f
+N	lecture	conferencia	f
+N	proposition	proposición	f
+N	assertion	afirmación	f
+N	jaw	mandíbula	f b
+N	premiere	estreno	m
+N	genome	genoma	m
+N	litigation	litigio	m u
+N	breakthrough	avance	m
+N	exclusion	exclusión	f u
+N	thigh	muslo	m b
+N	cheek	mejilla	f b
+V	encrypt encrypted encrypted	encriptar	
+V	slide slid slid	deslizar	r
+N	slide	diapositiva	f
+A	aggregate	total	
+N	pulse	pulso	m
+A	libertarian	libertario	
+N	libertarian	libertario	m h j
+N	mathematics	matemáticas	f p u
+LOC	halfway	a mitad de camino	
+A	inclined	inclinado	e
+N	finale	final	m
+ADV	thereafter	a partir de entonces	
+V	reinforce reinforced reinforced	reforzar	
+N	recruitment	reclutamiento	m u
+N	verification	verificación	f u
+N	romance	romance	m
+V	sigh sighed sighed	suspirar	
+N	sigh	suspiro	m
+N	calcium	calcio	m u
+A	aesthetic	estético	
+N	aesthetic	estética	f
+A	metabolic	metabólico	
+A	plausible	creíble	
+N	tin	lata	f
+N	zoom	zoom	m u
+N	occurrence	suceso	m
+N	homosexuality	homosexualidad	f u
+N	foam	espuma	f u
+A	nationalist	nacionalista	
+N	nationalist	nacionalista	m h j
+ADV	remotely	de forma remota	
+N	termination	terminación	f
+A	inclusive	inclusivo	
+A	indie	independiente	
+ADV	statistically	estadísticamente	
+N	magnet	imán	m
+V	sway swayed swayed	balancear	r
+N	liquor	licor	m u
+V	emphasize emphasized emphasized	enfatizar	c
+A	displaced	desplazado	
+V	bounce bounced bounced	rebotar	
+N	curiosity	curiosidad	f u
+N	metadata	metadatos	m p u
+N	allocation	asignación	f
+N	efficacy	eficacia	f u
+N	vapor	vapor	m u
+N	metabolism	metabolismo	m
+N	machinery	maquinaria	f u
+N	workshop	taller	m
+A	vintage	de_época	
+N	motive	motivo	m
+V	resent resented resented	odiar	
+N	weed	marihuana	f u
+N	gel	gel	m
+N	brass	latón	m u
+N	goodness	bondad	f u
+V	chill chilled chilled	relajar	r
+A	chill	tranquilo	
+N	antenna	antena	f
+ADV	famously	como es sabido	
+N	landmark	monumento	m
+A	communist	comunista	
+N	communist	comunista	m h j
+N	curriculum	plan de estudios	m
+N	similarity	similitud	f
+N	hype	furor	m u
+A	fucked	jodido	e
+A	statutory	legal	
+N	bully	abusivo	m h
+V	bully bullied bullied	acosar	
+N	bullying	bullying	m u
+N	reproduction	reproducción	f u
+ADV	predominantly	predominantemente	
+N	enrollment	inscripción	f
+N	amp	amplificador	m
+A	lawful	legal	
+N	stew	estofado	m
+N	merchandise	mercancía	f u
+V	cater catered catered	atender	
+N	catering	catering	m u
+A	advisory	consultivo	
+N	advisory	aviso	m
+N	cooldown	enfriamiento	m
+N	nutrient	nutriente	m
+V	forgive forgave forgiven	perdonar	
+ADV	internally	internamente	
+ADV	foremost	ante todo	
+V	persuade persuaded persuaded	convencer	
+NAME	Python	Python	
+A	exotic	exótico	
+A	fragile	frágil	
+N	correspondent	corresponsal	m h j
+ADV	beautifully	maravillosamente	
+N	lawn	césped	m
+A	helpless	indefenso	
+V	persist persisted persisted	persistir	
+N	keyword	palabra clave	f
+N	instructor	instructor	m h j
+N	validation	validación	f u
+N	remedy	remedio	m
+A	forthcoming	próximo	b
+LOC	underwater	bajo el agua	
+N	jazz	jazz	m u
+N	corpse	cadáver	m
+N	flagship	buque insignia	m
+N	handler	manejador	m h
+A	intentional	intencional	
+N	disadvantage	desventaja	f
+A	disadvantaged	desfavorecido	
+N	payload	carga útil	f
+N	hunter	cazador	m h j
+N	academy	academia	f
+A	therapeutic	terapéutico	
+N	clay	arcilla	f u
+N	gluten	gluten	m u
+A	empirical	empírico	
+N	census	censo	m
+N	frost	escarcha	f u
+A	parental	parental	
+V	overlap overlapped overlapped	superponer	r +
+V	showcase showcased showcased	exhibir	
+N	limb	extremidad	f b
+A	selective	selectivo	
+N	poet	poeta	m h j
+A	seasonal	de_temporada	
+N	taxation	impuestos	m p u
+N	autonomy	autonomía	f u
+N	diesel	diésel	m u
+ADV	evenly	uniformemente	
+V	tolerate tolerated tolerated	tolerar	
+A	unused	sin_usar	e
+A	understandable	comprensible	
+N	trainer	entrenador	m h j
+V	discern discerned discerned	discernir	
+N	monopoly	monopolio	m
+ADV	vastly	enormemente	
+A	susceptible	susceptible	
+V	fade faded faded	desvanecer	r
+A	faded	descolorido	
+A	akin	similar	
+N	act	acto	m
+V	act acted acted	actuar	
+A	real	real	
+N	state	estado	m
+N	disc	disco	m
+N	post	publicación	f
+V	import imported imported	importar	
+V	pop popped popped	reventar	+
+NUM	million	millón	
+N	organ	órgano	m
+N	control	control	m
+V	control controlled controlled	controlar	+
+A	major	importante	
+N	major	carrera	f
+N	deal	trato	m
+V	deal dealt dealt	lidiar	
+V	employ employed employed	emplear	
+A	former	antiguo	b
+N	net	red	f
+N	media	medios	m p u
+N	mess	desastre	m
+V	mess messed messed	arruinar	
+V	provide provided provided	proporcionar	d
+V	treat treated treated	tratar	
+A	due	pendiente	e
+N	research	investigación	f u
+V	research researched researched	investigar	
+N	cult	secta	f
+N	concern	preocupación	f
+A	concerned	preocupado	e
+A	concerning	preocupante	
+N	review	reseña	f
+V	review reviewed reviewed	revisar	
+N	policy	política	f
+N	gun	pistola	f
+N	block	cuadra	f
+V	block blocked blocked	bloquear	
+N	sense	sentido	m
+V	increase increased increased	aumentar	
+N	increase	aumento	m
+N	statement	declaración	f
+V	dive dived dived	bucear	
+N	cell	célula	f
+N	content	contenido	m u
+V	install installed installed	instalar	
+V	regard regarded regarded	considerar	
+PREP	regarding	sobre	
+N	regards	saludos	m p
+N	link	enlace	m
+N	industry	industria	f
+N	term	término	m
+N	worth	valor	m u
+N	response	respuesta	f
+N	impact	impacto	m
+V	impact impacted impacted	afectar	
+A	candid	sincero	
+A	civil	civil	
+N	technology	tecnología	f
+N	election	elección	f
+N	property	propiedad	f
+V	prep prepped prepped	preparar	+
+N	approach	enfoque	m
+V	approach approached approached	acercar	r
+A	sexual	sexual	
+N	demon	demonio	m
+N	terror	terror	m u
+N	worker	trabajador	m h j
+N	poll	encuesta	f
+A	global	global	
+N	growth	crecimiento	m u
+V	avoid avoided avoided	evitar	
+V	announce announced announced	anunciar	c
+N	route	ruta	f
+V	consist consisted consisted	constar	w
+V	demand demanded demanded	exigir	
+N	demand	demanda	f
+V	remain remained remained	permanecer	
+ADV	particularly	particularmente	
+N	effort	esfuerzo	m
+N	administration	administración	f
+N	violence	violencia	f u
+A	complex	complejo	
+A	slight	leve	
+A	greater	mayor	b
+N	defense	defensa	f
+N	analysis	análisis	m
+N	pressure	presión	f
+V	pressure pressured pressured	presionar	
+N	credit	crédito	m
+V	associate associated associated	asociar	
+A	positive	positivo	
+V	contain contained contained	contener	w
+N	critic	crítico	m h j
+N	benefit	beneficio	m
+V	benefit benefited benefited	beneficiar	
+ADV	overall	en general	
+A	effective	efectivo	
+A	active	activo	
+ADV	clearly	claramente	
+N	suspect	sospechoso	m h
+V	suspect suspected suspected	sospechar	c
+N	temper	temperamento	m
+V	ensure ensured ensured	asegurar	c
+A	primary	principal	
+CONJ	whatever	lo que	
+CONJ	nor	ni	
+V	drop dropped dropped	soltar	+
+N	drop	gota	f
+N	rank	rango	m
+V	expand expanded expanded	expandir	
+ADV	otherwise	de lo contrario	
+V	tend tended tended	tender	m w
+ADV	therefore	por lo tanto	
+N	progress	progreso	m u
+N	server	servidor	m
+N	haven	refugio	m
+N	surface	superficie	f
+N	spirit	espíritu	m
+N	budget	presupuesto	m
+N	enemy	enemigo	m h
+A	grand	grandioso	
+N	incident	incidente	m
+N	candidate	candidato	m h j
+N	operation	operación	f
+V	surround surrounded surrounded	rodear	
+A	surrounded	rodeado	e
+V	enforce enforced enforced	aplicar	
+N	advantage	ventaja	f
+N	connection	conexión	f
+N	structure	estructura	f
+N	disco	discoteca	f
+A	critical	crítico	
+N	doubt	duda	f
+V	doubt doubted doubted	dudar	c
+A	solid	sólido	
+N	brow	ceja	f b
+A	presidential	presidencial	
+N	strategy	estrategia	f
+V	roll rolled rolled	rodar	
+N	roll	rollo	m
+A	massive	enorme	
+V	detect detected detected	detectar	
+N	wood	madera	f u
+N	woods	bosque	m u
+N	freedom	libertad	f u
+N	collection	colección	f
+N	witness	testigo	m h
+V	witness witnessed witnessed	presenciar	
+N	variety	variedad	f
+V	determine determined determined	determinar	
+A	determined	decidido	e
+PREP	unlike	a diferencia de	
+N	commercial	comercial	m
+A	commercial	comercial	
+A	annual	anual	
+N	north	norte	m u
+A	mental	mental	
+N	murder	asesinato	m
+V	murder murdered murdered	asesinar	
+V	locate located located	ubicar	
+A	located	ubicado	e
+A	mobile	móvil	
+N	coverage	cobertura	f u
+N	distance	distancia	f
+N	conversation	conversación	f
+V	intend intended intended	pensar	w
+N	capacity	capacidad	f
+N	requirement	requisito	m
+N	south	sur	m u
+N	victory	victoria	f
+A	internal	interno	
+N	protest	protesta	f
+V	protest protested protested	protestar	
+N	bug	bicho	m
+N	competition	competencia	f
+N	editor	editor	m h j
+V	maintain maintained maintained	mantener	
+N	alcohol	alcohol	m u
+N	alternative	alternativa	f
+A	alternative	alternativo	
+N	appearance	apariencia	f
+ADV	indeed	en efecto	
+A	scientific	científico	
+N	ton	tonelada	f
+N	tone	tono	m
+N	entry	entrada	f
+V	boost boosted boosted	impulsar	
+N	boost	impulso	m
+N	god	dios	m
+N	agent	agente	m h j
+N	commission	comisión	f
+N	percentage	porcentaje	m
+N	possibility	posibilidad	f
+A	unable	incapaz	
+V	combine combined combined	combinar	
+V	advance advanced advanced	avanzar	
+N	advance	avance	m
+A	advanced	avanzado	
+A	relevant	relevante	
+A	capable	capaz	
+N	teen	adolescente	m h j
+V	adapt adapted adapted	adaptar	r
+N	combination	combinación	f
+ADV	properly	adecuadamente	
+N	volume	volumen	m
+N	aid	ayuda	f u
+ADV	neither	tampoco	
+V	interpret interpreted interpreted	interpretar	
+A	sole	único	b
+N	sole	suela	f
+N	youth	juventud	f u
+N	existence	existencia	f
+A	bare	desnudo	e
+N	contrast	contraste	m
+N	creation	creación	f
+N	sample	muestra	f
+V	depart departed departed	salir	
+V	react reacted reacted	reaccionar	
+ADV	automatically	automáticamente	
+A	corporate	corporativo	
+N	cart	carrito	m
+ADV	seriously	en serio	
+V	rub rubbed rubbed	frotar	+
+ADV	somewhat	algo	
+ADV	increasingly	cada vez más	
+N	sight	vista	f
+N	zone	zona	f
+N	category	categoría	f
+N	sector	sector	m
+A	violent	violento	
+N	resistance	resistencia	f u
+ADV	necessarily	necesariamente	
+N	occasion	ocasión	f
+V	drag dragged dragged	arrastrar	+
+N	advert	anuncio	m
+N	signal	señal	f
+N	pin	alfiler	m
+N	definition	definición	f
+N	intention	intención	f
+N	depth	profundidad	f
+N	component	componente	m
+V	assert asserted asserted	afirmar	c
+N	database	base de datos	f
+A	latter	último	b
+V	abandon abandoned abandoned	abandonar	
+N	universe	universo	m
+N	portion	porción	f
+N	mail	correo	m u
+V	mail mailed mailed	enviar	d
+N	shot	tiro	m
+N	communication	comunicación	f
+N	evolution	evolución	f u
+N	era	era	f
+N	excess	exceso	m
+A	emotional	emocional	
+A	ongoing	en_curso	e
+N	interface	interfaz	f
+V	extend extended extended	extender	
+N	phase	fase	f
+ADV	perfectly	perfectamente	
+A	virtual	virtual	
+A	accurate	preciso	
+A	smooth	suave	
+N	topic	tema	m
+N	rape	violación	f
+V	rape raped raped	violar	
+ADV	publicly	públicamente	
+A	distinct	distinto	
+N	consumption	consumo	m u
+N	jail	cárcel	f
+V	specify specified specified	especificar	
+V	decline declined declined	rechazar	
+N	acid	ácido	m
+A	visible	visible	
+N	rum	ron	m u
+A	unlikely	improbable	
+N	passion	pasión	f
+N	honor	honor	m
+V	honor honored honored	honrar	
+N	feedback	comentarios	m p u
+A	equivalent	equivalente	
+V	generate generated generated	generar	
+V	infect infected infected	infectar	
+A	infected	infectado	e
+ADV	somehow	de alguna manera	
+A	competitive	competitivo	
+N	gap	brecha	f
+N	colon	colon	m b
+N	flash	flash	m
+V	harass harassed harassed	acosar	
+N	ally	aliado	m h
+A	decent	decente	
+N	gear	equipo	m u
+N	reduction	reducción	f
+A	blind	ciego	
+V	yield yielded yielded	ceder	
+N	implementation	implementación	f
+A	northern	del_norte	
+V	inspire inspired inspired	inspirar	
+N	variable	variable	f
+N	rally	mitin	m
+A	electronic	electrónico	
+N	electronics	electrónicos	m p
+A	explicit	explícito	
+N	county	condado	m
+N	alert	alerta	f
+N	routine	rutina	f
+A	impressive	impresionante	
+N	ratio	proporción	f
+A	incredible	increíble	
+N	poverty	pobreza	f u
+N	liquid	líquido	m
+ADV	respectively	respectivamente	
+A	intense	intenso	
+N	surgery	cirugía	f
+V	entertain entertained entertained	entretener	
+A	entertaining	entretenido	
+A	academic	académico	
+N	relief	alivio	m u
+N	muscle	músculo	m b
+N	bra	brasier	m
+V	stab stabbed stabbed	apuñalar	+
+N	armor	armadura	f u
+N	scope	alcance	m u
+N	frequency	frecuencia	f
+ADV	mainly	principalmente	
+V	withdraw withdrew withdrawn	retirar	
+N	contest	concurso	m
+N	protocol	protocolo	m
+N	crack	grieta	f
+A	cracked	agrietado	e
+N	branch	rama	f
+N	judgment	juicio	m
+V	upgrade upgraded upgraded	actualizar	
+N	upgrade	actualización	f
+N	butt	trasero	m b
+N	bitcoin	bitcoin	m
+V	advertise advertised advertised	anunciar	
+N	advertising	publicidad	f u
+A	temporary	temporal	
+N	transaction	transacción	f
+A	uncertain	incierto	
+N	terrorism	terrorismo	m u
+N	agenda	agenda	f
+A	premium	premium_	
+A	ultimate	máximo	b
+N	difficulty	dificultad	f
+N	violation	infracción	f
+N	alien	extraterrestre	m h
+A	genuine	genuino	
+N	assistant	asistente	m h j
+V	rely relied relied	confiar	
+N	discrimination	discriminación	f u
+N	representative	representante	m h j
+A	eligible	elegible	
+N	debut	debut	m
+ADV	rapidly	rápidamente	
+N	stack	pila	f
+V	stack stacked stacked	apilar	
+N	bell	campana	f
+N	rival	rival	m h
+N	spark	chispa	f
+N	expectation	expectativa	f
+N	static	estática	f u
+A	static	estático	
+V	surf surfed surfed	surfear	
+V	divide divided divided	dividir	
+N	consideration	consideración	f
+N	founder	fundador	m h j
+V	appreciate appreciated appreciated	agradecer	
+V	investigate investigated investigated	investigar	
+N	circle	círculo	m
+N	ownership	propiedad	f u
+N	hint	pista	f
+N	humanity	humanidad	f u
+N	container	recipiente	m
+N	entity	entidad	f
+N	establishment	establecimiento	m
+A	casual	informal	
+N	roster	lista	f
+V	scan scanned scanned	escanear	+
+ADV	correctly	correctamente	
+N	sanction	sanción	f
+N	discovery	descubrimiento	m
+V	convince convinced convinced	convencer	
+A	convincing	convincente	
+A	ethnic	étnico	
+N	pleasure	placer	m
+N	welfare	bienestar	m u
+N	raid	redada	f
+N	phrase	frase	f
+A	historic	histórico	
+N	quote	cita	f
+V	quote quoted quoted	citar	
+N	finance	finanzas	f p
+V	finance financed financed	financiar	
+N	width	ancho	m
+N	affair	aventura	f
+N	testimony	testimonio	m
+A	applicable	aplicable	
+N	employer	empleador	m h j
+A	constitutional	constitucional	
+N	introduction	introducción	f
+A	enormous	enorme	
+N	negotiation	negociación	f
+ADV	consistently	constantemente	
+N	byte	byte	m
+N	coalition	coalición	f
+A	overt	abierto	
+N	perm	permanente	f
+N	horror	horror	m
+N	installation	instalación	f
+A	rural	rural	
+A	strategic	estratégico	
+A	unexpected	inesperado	
+A	cyber	cibernético	
+N	operator	operador	m h j
+N	investigator	investigador	m h j
+V	inspect inspected inspected	inspeccionar	
+V	suck sucked sucked	apestar	
+V	weigh weighed weighed	pesar	w
+A	eastern	del_este	
+N	viewer	espectador	m h
+N	initiative	iniciativa	f
+A	underlying	subyacente	
+N	participation	participación	f u
+N	strip	tira	f
+N	stripe	raya	f
+V	lift lifted lifted	levantar	
+A	gross	asqueroso	
+ADV	differently	de otra manera	
+N	hip	cadera	f b
+N	controversy	controversia	f
+ADV	surely	seguramente	
+N	dragon	dragón	m
+N	ramp	rampa	f
+N	assembly	asamblea	f
+ADV	occasionally	de vez en cuando	
+N	labour	trabajo	m u
+N	equality	igualdad	f u
+N	harassment	acoso	m u
+A	silent	silencioso	
+A	psychological	psicológico	
+V	qualify qualified qualified	calificar	
+A	qualified	calificado	e
+ADV	actively	activamente	
+N	summary	resumen	m
+N	captain	capitán	m h j
+A	biological	biológico	
+N	grid	cuadrícula	f
+V	examine examined examined	examinar	
+A	parallel	paralelo	
+N	dose	dosis	f
+V	export exported exported	exportar	
+A	dependent	dependiente	
+V	acknowledge acknowledged acknowledged	reconocer	c
+N	speaker	bocina	f
+N	punch	puñetazo	m
+V	punch punched punched	golpear	
+A	cognitive	cognitivo	
+V	impose imposed imposed	imponer	
+A	acceptable	aceptable	
+N	rook	torre	f
+V	derive derived derived	derivar	
+N	architecture	arquitectura	f u
+N	delight	deleite	m
+A	delighted	encantado	e
+V	portray portrayed portrayed	retratar	
+A	remarkable	notable	
+N	fleet	flota	f
+N	dispute	disputa	f
+PREP	beneath	debajo de	
+N	interior	interior	m
+ADV	instantly	al instante	
+ADV	legally	legalmente	
+V	burst burst burst	estallar	
+N	satellite	satélite	m
+ADV	badly	mal	
+N	functionality	funcionalidad	f
+N	explosion	explosión	f
+LOC	overseas	en el extranjero	
+N	amendment	enmienda	f
+A	extraordinary	extraordinario	
+N	manufacturer	fabricante	m
+A	serial	en_serie	
+A	toxic	tóxico	
+A	ridiculous	ridículo	
+V	summon summoned summoned	convocar	
+ADV	partly	en parte	
+A	incorrect	incorrecto	
+N	wisdom	sabiduría	f u
+V	heal healed healed	sanar	
+V	embed embedded embedded	incrustar	+
+N	electron	electrón	m
+N	torture	tortura	f
+V	torture tortured tortured	torturar	
+N	commander	comandante	m h j
+A	wealthy	adinerado	
+N	prize	premio	m
+N	outrage	indignación	f u
+A	outraged	indignado	e
+N	documentary	documental	m
+A	artificial	artificial	
+N	attribute	atributo	m
+N	decor	decoración	f u
+N	sacrifice	sacrificio	m
+V	sacrifice sacrificed sacrificed	sacrificar	
+INTJ	oh	oh	
+V	verify verified verified	verificar	
+N	slave	esclavo	m h j
+V	accompany accompanied accompanied	acompañar	
+N	flaw	defecto	m
+A	flawed	imperfecto	
+N	integration	integración	f u
+A	steady	estable	
+N	chamber	cámara	f
+N	algorithm	algoritmo	m
+A	divine	divino	
+N	physics	física	f u
+A	optional	opcional	
+N	designer	diseñador	m h j
+N	completion	finalización	f u
+N	anime	anime	m u
+V	bless blessed blessed	bendecir	
+N	quantity	cantidad	f
+N	inquiry	consulta	f
+N	coup	golpe de estado	m
+A	desperate	desesperado	e
+N	determination	determinación	f u
+N	inspiration	inspiración	f
+N	happiness	felicidad	f u
+N	rib	costilla	f
+V	preserve preserved preserved	conservar	
+N	hockey	hockey	m u
+N	pollution	contaminación	f u
+N	intensity	intensidad	f u
+N	lifestyle	estilo de vida	m
+A	electrical	eléctrico	
+A	peaceful	tranquilo	
+N	vaccine	vacuna	f
+ADV	surprisingly	sorprendentemente	
+V	subscribe subscribed subscribed	suscribir	r
+N	theft	robo	m
+ADV	subsequently	posteriormente	
+N	mortality	mortalidad	f u
+N	midfield	mediocampo	m u
+V	tempt tempted tempted	tentar	
+A	tempting	tentador	
+N	merch	mercancía	f u
+A	invalid	inválido	
+N	outlet	enchufe	m
+N	courtesy	cortesía	f
+V	evolve evolved evolved	evolucionar	
+N	fossil	fósil	m
+V	impress impressed impressed	impresionar	
+A	impressed	impresionado	e
+A	realistic	realista	
+N	acquisition	adquisición	f
+N	adoption	adopción	f
+V	pose posed posed	posar	
+N	pose	pose	f
+N	probe	sonda	f
+N	trait	rasgo	m
+N	tale	cuento	m
+A	flexible	flexible	
+N	momentum	impulso	m u
+A	oral	oral	
+A	indirect	indirecto	
+A	alike	parecido	
+A	modest	modesto	
+ADV	afterward	después	
+ADV	afterwards	después	
+N	obligation	obligación	f
+N	disclosure	divulgación	f
+A	unprecedented	sin_precedentes	
+N	observation	observación	f
+N	orbit	órbita	f
+N	caste	casta	f
+N	teammate	compañero	m h
+N	playoff	eliminatoria	f
+N	asylum	asilo	m u
+N	volt	voltio	m
+A	excessive	excesivo	
+N	defender	defensor	m h
+A	beneficial	beneficioso	
+N	kingdom	reino	m
+V	reset reset reset	reiniciar	+
+N	troll	trol	m
+N	achievement	logro	m
+N	steam	vapor	m u
+N	globe	globo	m
+N	realm	reino	m
+N	ceiling	techo	m
+A	moist	húmedo	e
+N	acceptance	aceptación	f u
+N	clause	cláusula	f
+V	praise praised praised	elogiar	
+N	praise	elogio	m
+N	glory	gloria	f u
+A	lone	solitario	
+N	gravity	gravedad	f u
+N	effectiveness	eficacia	f u
+A	polar	polar	
+N	equity	equidad	f u
+N	cub	cachorro	m
+N	cube	cubo	m
+N	dirt	tierra	f u
+A	dear	querido	b
+A	editorial	editorial	
+A	bizarre	extraño	
+V	regret regretted regretted	lamentar	+
+N	rider	jinete	m h
+N	hatred	odio	m u
+A	keen	entusiasta	
+N	beast	bestia	f
+N	bump	bulto	m
+V	bump bumped bumped	chocar	
+N	measurement	medida	f
+N	arrangement	arreglo	m
+A	statistical	estadístico	
+A	binary	binario	
+N	cluster	grupo	m
+N	patrol	patrulla	f
+V	prosper prospered prospered	prosperar	
+N	spy	espía	m h j
+V	spy spied spied	espiar	
+V	tune tuned tuned	afinar	
+A	seventh	séptimo	b
+N	motivation	motivación	f
+N	hypothesis	hipótesis	f
+A	devastating	devastador	
+N	discretion	discreción	f u
+A	protective	protector	
+A	influential	influyente	
+N	sensitivity	sensibilidad	f u
+ADV	firmly	firmemente	
+N	hood	capucha	f
+A	generic	genérico	
+N	declaration	declaración	f
+N	rehab	rehabilitación	f u
+N	helmet	casco	m
+N	civilization	civilización	f
+N	headline	titular	m
+N	ethic	ética	f
+N	ethics	ética	f u
+V	anticipate anticipated anticipated	anticipar	
+N	submission	entrega	f
+N	agriculture	agricultura	f u
+N	scrutiny	escrutinio	m u
+N	pile	montón	m
+N	actress	actriz	f h j
+A	steep	empinado	
+ADV	presumably	presumiblemente	
+CONJ	whilst	mientras	
+N	warning	advertencia	f
+A	technological	tecnológico	
+V	repeal repealed repealed	derogar	
+N	trauma	trauma	m
+N	deposit	depósito	m
+V	deposit deposited deposited	depositar	
+N	transcript	transcripción	f
+N	humor	humor	m u
+V	sculpt sculpted sculpted	esculpir	
+N	lap	regazo	m b
+V	prescribe prescribed prescribed	recetar	d
+ADV	namely	a saber	
+N	deployment	despliegue	m
+V	disturb disturbed disturbed	molestar	
+A	disturbing	inquietante	
+N	prototype	prototipo	m
+N	conservation	conservación	f u
+N	rumor	rumor	m
+V	refresh refreshed refreshed	refrescar	
+A	refreshing	refrescante	
+N	tract	tracto	m
+V	exclude excluded excluded	excluir	
+A	neat	ordenado	
+V	arise arose arisen	surgir	
+ADV	historically	históricamente	
+N	streak	racha	f
+N	vulnerability	vulnerabilidad	f
+V	dread dreaded dreaded	temer	
+A	stiff	tieso	e
+N	shore	orilla	f
+N	withdrawal	retiro	m
+N	wreck	choque	m
+V	wreck wrecked wrecked	destrozar	
+N	lease	contrato	m
+N	variant	variante	f
+N	portfolio	portafolio	m
+A	nonprofit	sin_fines_de_lucro	
+ADV	considerably	considerablemente	
+N	archive	archivo	m
+V	archive archived archived	archivar	
+N	reminder	recordatorio	m
+N	arrow	flecha	f
+V	analyze analyzed analyzed	analizar	
+N	terrain	terreno	m u
+V	accommodate accommodated accommodated	alojar	
+N	aggression	agresión	f u
+N	syntax	sintaxis	f u
+N	wildlife	fauna	f u
+V	constitute constituted constituted	constituir	
+N	foul	falta	f
+N	incentive	incentivo	m
+A	inappropriate	inapropiado	
+A	humanitarian	humanitario	
+A	dense	denso	
+A	ideological	ideológico	
+N	clinic	clínica	f
+N	ram	carnero	m
+N	seam	costura	f
+N	classroom	salón de clases	m
+N	revenge	venganza	f u
+N	hazard	peligro	m
+N	lyric	letra	f
+V	donate donated donated	donar	
+N	vector	vector	m
+N	sponsor	patrocinador	m h
+V	sponsor sponsored sponsored	patrocinar	
+N	legislature	legislatura	f
+ADV	utterly	totalmente	
+A	elaborate	elaborado	
+V	elaborate elaborated elaborated	detallar	
+N	autism	autismo	m u
+ADV	whatsoever	en absoluto	
+N	makeup	maquillaje	m u
+N	coordinator	coordinador	m h j
+N	plasma	plasma	m u
+V	sweep swept swept	barrer	
+N	repository	repositorio	m
+N	parade	desfile	m
+N	memo	memorando	m
+ADV	backward	hacia atrás	
+ADV	backwards	hacia atrás	
+N	cab	taxi	m
+N	subsidy	subsidio	m
+A	fond	aficionado	
+N	cartoon	caricatura	f
+N	inning	entrada	f
+N	aftermath	consecuencias	f p u
+N	earthquake	terremoto	m
+N	greenhouse	invernadero	m
+N	nest	nido	m
+N	penis	pene	m b
+N	nerve	nervio	m b
+V	plead pleaded pleaded	suplicar	
+A	authentic	auténtico	
+A	supportive	comprensivo	
+N	hunger	hambre	f u a
+N	axis	eje	m
+V	navigate navigated navigated	navegar	
+A	infamous	infame	
+V	incorporate incorporated incorporated	incorporar	
+ADV	nicely	amablemente	
+N	dot	punto	m
+V	undermine undermined undermined	socavar	
+N	suite	suite	f
+A	accountable	responsable	
+N	loot	botín	m u
+V	loot looted looted	saquear	
+N	pond	estanque	m
+A	potent	potente	
+N	ammo	municiones	f p u
+N	prevalence	prevalencia	f u
+V	complement complemented complemented	complementar	
+N	queue	fila	f
+ADV	inevitably	inevitablemente	
+N	meditation	meditación	f u
+N	heroin	heroína	f u
+N	applicant	solicitante	m h
+V	inherit inherited inherited	heredar	
+V	specialize specialized specialized	especializar	r
+N	merit	mérito	m
+V	foster fostered fostered	fomentar	
+A	foster	de_acogida	
+N	consultant	consultor	m h j
+NAME	twitter	Twitter	
+A	favorable	favorable	
+N	tenure	titularidad	f u
+A	colonial	colonial	
+N	hacker	hacker	m h j
+N	nightmare	pesadilla	f
+N	enthusiasm	entusiasmo	m u
+A	sexy	sexy	
+V	administer administered administered	administrar	
+N	cage	jaula	f
+A	tricky	complicado	
+V	conform conformed conformed	ajustar	r
+N	exploitation	explotación	f u
+N	clone	clon	m
+V	clone cloned cloned	clonar	
+A	artistic	artístico	
+N	curse	maldición	f
+V	curse cursed cursed	maldecir	
+N	superhero	superhéroe	m h
+N	memorial	memorial	m
+N	refusal	negativa	f
+N	charter	estatuto	m
+ADV	continually	continuamente	
+V	sync synced synced	sincronizar	
+N	servant	sirviente	m h j
+V	empower empowered empowered	empoderar	
+V	absorb absorbed absorbed	absorber	
+A	liable	responsable	
+N	login	inicio de sesión	m
+A	terrifying	aterrador	
+ADV	fundamentally	fundamentalmente	
+N	placebo	placebo	m
+N	collision	colisión	f
+N	fisher	pescador	m h j
+ADV	overly	demasiado	
+N	faction	facción	f
+N	justification	justificación	f
+A	lethal	letal	
+N	constraint	restricción	f
+N	soy	soya	f u
+N	horizon	horizonte	m
+N	lesbian	lesbiana	f h j
+N	reliability	confiabilidad	f u
+ADV	kinda	un poco	
+V	erupt erupted erupted	estallar	
+A	systematic	sistemático	
+N	classification	clasificación	f
+ADV	anytime	en cualquier momento	
+N	feather	pluma	f
+A	skeptical	escéptico	
+N	mankind	humanidad	f u
+N	helm	timón	m
+A	irrelevant	irrelevante	
+A	mathematical	matemático	
+N	airline	aerolínea	f
+N	consultation	consulta	f
+V	reload reloaded reloaded	recargar	
+A	preceding	anterior	
+V	suppress suppressed suppressed	suprimir	
+V	attain attained attained	alcanzar	
+N	surplus	excedente	m
+A	unlawful	ilegal	
+N	integer	entero	m
+V	induce induced induced	inducir	
+A	autonomous	autónomo	
+N	angel	ángel	m
+A	pissed	enojado	e
+N	skeleton	esqueleto	m
+N	oppression	opresión	f u
+N	thunder	trueno	m u
+N	administrator	administrador	m h j
+A	reproductive	reproductivo	
+N	matchup	enfrentamiento	m
+A	pharmaceutical	farmacéutico	
+ADV	offshore	en alta mar	
+V	manipulate manipulated manipulated	manipular	
+N	verse	verso	m
+N	duo	dúo	m
+N	sprint	sprint	m
+V	crush crushed crushed	aplastar	
+N	crush	crush	m h
+N	dorm	residencia	f
+N	booth	cabina	f
+A	obscure	desconocido	
+ADV	broadly	ampliamente	
+N	rhythm	ritmo	m
+N	anonymity	anonimato	m u
+N	midfielder	mediocampista	m h j
+N	aide	asistente	m h j
+V	aid aided aided	ayudar	
+N	stain	mancha	f
+V	stain stained stained	manchar	
+A	promotional	promocional	
+A	distinctive	distintivo	
+ADV	financially	económicamente	
+A	abnormal	anormal	
+INTJ	crap	rayos	
+N	rebound	rebote	m
+N	veto	veto	m
+V	veto vetoed vetoed	vetar	
+N	altar	altar	m
+N	hierarchy	jerarquía	f
+N	urine	orina	f u
+N	malware	malware	m u
+N	dungeon	calabozo	m
+A	improper	indebido	
+V	gamble gambled gambled	apostar	
+N	clan	clan	m
+N	bracket	corchete	m
+N	clash	choque	m
+V	clash clashed clashed	chocar	
+N	rack	estante	m
+V	oversee oversaw overseen	supervisar	
+V	allocate allocated allocated	asignar	
+N	shareholder	accionista	m h j
+A	dull	aburrido	
+A	fatty	grasoso	
+V	cope coped coped	lidiar	
+NAME	android	Android	
+N	sperm	esperma	m u
+V	nominate nominated nominated	nominar	
+N	lamb	cordero	m
+N	harness	arnés	m
+N	compliment	cumplido	m
+N	feminism	feminismo	m u
+N	restoration	restauración	f
+A	horrific	horroroso	
+V	forbid forbade forbidden	prohibir	+
+A	forbidden	prohibido	e
+ADV	critically	críticamente	
+N	commerce	comercio	m u
+N	cliff	acantilado	m
+A	foolish	tonto	
+N	prohibition	prohibición	f
+N	authorization	autorización	f
+N	homicide	homicidio	m
+N	packet	paquete	m
+N	spine	columna	f b
+A	partisan	partidista	
+N	patron	cliente	m h
+A	competent	competente	
+N	prince	príncipe	m h
+N	clearance	liquidación	f u
+N	conception	concepción	f
+N	ordinance	ordenanza	f
+N	compression	compresión	f u
+A	fictional	ficticio	
+A	elementary	primario	
+N	businessman	empresario	m h j
+ADV	aggressively	agresivamente	
+N	tile	azulejo	m
+N	trio	trío	m
+A	intermediate	intermedio	
+N	collar	collar	m
+N	belly	barriga	f b
+A	medieval	medieval	
+V	zip zipped zipped	cerrar	+
+N	vow	voto	m
+N	tide	marea	f
+N	abundance	abundancia	f u
+N	crust	corteza	f
+N	eligibility	elegibilidad	f u
+N	dependency	dependencia	f
+A	hilarious	hilarante	
+A	deceased	fallecido	e
+V	repay repaid repaid	pagar	d
+N	moisture	humedad	f u
+N	maneuver	maniobra	f
+A	fortunate	afortunado	
+N	despair	desesperación	f u
+N	rim	borde	m
+ADV	wildly	extremadamente	
+N	organism	organismo	m
+N	artifact	artefacto	m
+A	selfish	egoísta	
+N	proximity	proximidad	f u
+N	broker	corredor	m h j
+N	brake	freno	m
+V	brake braked braked	frenar	
+ADV	likewise	igualmente	
+N	supplier	proveedor	m h j
+N	mindset	mentalidad	f
+N	cement	cemento	m u
+N	sibling	hermano	m h
+A	sensible	sensato	
+A	hollow	hueco	
+A	proprietary	propietario	
+N	regression	regresión	f
+N	puck	disco	m
+V	chop chopped chopped	picar	+
+N	chop	chuleta	f
+N	merchant	comerciante	m h j
+N	visibility	visibilidad	f u
+A	disastrous	desastroso	
+N	detective	detective	m h j
+N	appetite	apetito	m
+N	curb	acera	f
+N	miracle	milagro	m
+A	rigid	rígido	
+A	trivial	trivial	
+N	plaintiff	demandante	m h j
+ADV	specially	especialmente	
+N	warehouse	bodega	f
+A	bipartisan	bipartidista	
+V	swear swore sworn	jurar	c
+A	vivid	vívido	
+V	blink blinked blinked	parpadear	
+N	suburb	suburbio	m
+V	whisk whisked whisked	batir	
+N	coincidence	coincidencia	f
+A	decisive	decisivo	
+A	cardiovascular	cardiovascular	
+A	damp	húmedo	e
+A	imminent	inminente	
+N	yarn	estambre	m u
+N	balloon	globo	m
+N	cannon	cañón	m
+N	scent	aroma	m
+N	onset	inicio	m u
+N	synthesis	síntesis	f
+N	supervisor	supervisor	m h j
+ADV	collectively	colectivamente	
+A	versatile	versátil	
+V	compensate compensated compensated	compensar	
+N	gasoline	gasolina	f u
+N	fragment	fragmento	m
+ADV	smoothly	sin problemas	
+N	casino	casino	m
+N	rebellion	rebelión	f
+N	infantry	infantería	f u
+N	graduation	graduación	f
+N	idol	ídolo	m
+A	unsafe	peligroso	
+N	simplicity	sencillez	f u
+A	acclaimed	aclamado	
+A	idle	inactivo	e
+N	cleaner	limpiador	m
+N	fusion	fusión	f u
+N	virgin	virgen	m h j
+A	furious	furioso	e
+N	nickname	apodo	m
+N	microphone	micrófono	m
+V	undertake undertook undertaken	emprender	
+A	prevalent	frecuente	
+A	inaccurate	inexacto	
+A	juvenile	juvenil	
+N	comeback	regreso	m
+A	temporal	temporal	
+N	canvas	lienzo	m
+A	surgical	quirúrgico	
+N	atom	átomo	m
+N	knight	caballero	m h
+V	shrink shrank shrunk	encoger	r
+N	bronze	bronce	m u
+N	ex	ex	m h
+N	point	punto	m
+V	point pointed pointed	señalar	
+N	system	sistema	m
+N	fact	hecho	m
+N	quest	búsqueda	f
+N	result	resultado	m
+V	hum hummed hummed	tararear	+
+N	case	caso	m
+N	process	proceso	m
+V	process processed processed	procesar	
+N	prof	profesor	m h j
+V	perform performed performed	actuar	
+A	human	humano	
+N	product	producto	m
+V	elect elected elected	elegir	
+N	author	autor	m h j
+N	fund	fondo	m
+V	fund funded funded	financiar	
+N	funding	financiamiento	m u
+PREP	along	por	
+N	death	muerte	f
+A	particular	particular	
+A	individual	individual	
+N	amount	cantidad	f
+N	issue	problema	m
+N	character	personaje	m
+V	exist existed existed	existir	
+A	existing	existente	
+N	function	función	f
+V	function functioned functioned	funcionar	
+N	version	versión	f
+N	feat	hazaña	f
+N	cop	policía	m h j
+A	recent	reciente	
+N	position	posición	f
+N	relation	relación	f
+N	fig	higo	m
+N	item	artículo	m
+ADV	simply	simplemente	
+N	text	mensaje	m
+N	code	código	m
+V	code coded coded	programar	
+V	rate rated rated	calificar	
+N	site	sitio	m
+N	request	solicitud	f
+V	request requested requested	solicitar	
+N	mat	tapete	m
+N	prop	accesorio	m
+N	release	lanzamiento	m
+V	release released released	lanzar	
+N	favor	favor	m
+V	shoot shot shot	disparar	d
+N	shooting	tiroteo	m
+N	force	fuerza	f
+V	force forced forced	obligar	m
+N	source	fuente	f
+N	leader	líder	m h
+V	lower lowered lowered	bajar	
+N	user	usuario	m h
+PREP	via	por	
+N	image	imagen	f
+ADV	earlier	antes	
+V	respond responded responded	responder	d
+N	staff	personal	m u
+N	board	tablero	m
+N	network	red	f
+A	fair	justo	
+N	fair	feria	f
+A	financial	financiero	
+A	additional	adicional	
+N	arrest	arresto	m
+V	arrest arrested arrested	arrestar	
+ADV	directly	directamente	
+N	trade	comercio	m
+V	trade traded traded	intercambiar	
+N	detail	detalle	m
+A	detailed	detallado	
+N	device	dispositivo	m
+N	cast	yeso	m
+V	describe described described	describir	
+A	latest	último	b
+A	obvious	obvio	
+N	treatment	tratamiento	m
+V	refer referred referred	referir	r +
+N	relative	pariente	m h
+N	society	sociedad	f
+N	investigation	investigación	f
+A	powerful	poderoso	
+PREP	throughout	durante	
+N	concept	concepto	m
+N	income	ingresos	m p u
+A	incoming	entrante	
+N	safety	seguridad	f u
+N	prison	prisión	f
+N	figure	figura	f
+V	figure figured figured	suponer	c
+PREP	despite	a pesar de	
+N	activity	actividad	f
+N	click	clic	m
+V	click clicked clicked	presionar	
+N	style	estilo	m
+N	reality	realidad	f
+N	coach	entrenador	m h j
+V	coach coached coached	entrenar	
+A	actual	real	
+ADV	highly	muy	
+N	crime	crimen	m
+V	reflect reflected reflected	reflejar	
+N	agency	agencia	f
+V	spread spread spread	propagar	r
+N	length	longitud	f
+ADV	generally	generalmente	
+A	apparent	aparente	
+V	inform informed informed	informar	d c
+N	strength	fuerza	f
+N	mode	modo	m
+A	male	masculino	
+N	stream	arroyo	m
+V	stream streamed streamed	transmitir	
+N	stock	acción	f
+A	wild	salvaje	
+N	basis	base	f
+V	predict predicted predicted	predecir	
+N	mission	misión	f
+N	raise	aumento	m
+V	raise raised raised	levantar	
+N	debate	debate	m
+V	debate debated debated	debatir	
+V	defend defended defended	defender	
+N	harm	daño	m u
+V	harm harmed harmed	dañar	
+N	voter	votante	m h
+N	comfort	comodidad	f u
+V	comfort comforted comforted	consolar	
+A	comforting	reconfortante	
+N	trial	juicio	m
+N	conference	conferencia	f
+A	nuclear	nuclear	
+N	management	administración	f u
+N	faith	fe	f u
+N	argument	discusión	f
+N	influence	influencia	f
+V	influence influenced influenced	influenciar	
+ADV	slightly	ligeramente	
+N	executive	ejecutivo	m h j
+V	reduce reduced reduced	reducir	
+V	assess assessed assessed	evaluar	
+V	serve served served	servir	
+V	attract attracted attracted	atraer	
+A	random	aleatorio	
+N	authority	autoridad	f
+A	independent	independiente	
+N	politics	política	f u
+N	researcher	investigador	m h j
+N	marriage	matrimonio	m
+N	stick	palo	m
+V	stick stuck stuck	pegar	
+A	stuck	atascado	e
+N	partner	socio	m h j
+N	belief	creencia	f
+N	presence	presencia	f u
+N	master	maestro	m h
+N	reform	reforma	f
+V	reform reformed reformed	reformar	
+V	confirm confirmed confirmed	confirmar	c
+N	department	departamento	m
+A	appropriate	apropiado	
+N	judge	juez	m h j
+V	judge judged judged	juzgar	
+N	output	salida	f
+N	resident	residente	m h
+N	injury	lesión	f
+N	equipment	equipo	m u
+N	supply	suministro	m
+V	supply supplied supplied	suministrar	
+N	clot	coágulo	m
+N	trend	tendencia	f
+N	appeal	apelación	f
+V	appeal appealed appealed	apelar	
+A	appealing	atractivo	
+N	balance	equilibrio	m
+V	balance balanced balanced	equilibrar	
+A	balanced	equilibrado	
+V	manage managed managed	administrar	
+N	gender	género	m
+A	illegal	ilegal	
+N	minister	ministro	m h j
+V	afford afforded afforded	pagar	
+V	seek sought sought	buscar	
+A	dim	tenue	
+N	expression	expresión	f
+V	bind bound bound	atar	
+N	planet	planeta	m
+N	client	cliente	m h
+N	opposition	oposición	f u
+N	diet	dieta	f
+N	leadership	liderazgo	m u
+V	grab grabbed grabbed	agarrar	+
+ADV	significantly	significativamente	
+N	strike	huelga	f
+V	strike struck struck	golpear	
+A	odd	raro	
+N	odds	probabilidades	f p
+N	coal	carbón	m u
+ADV	largely	en gran parte	
+N	column	columna	f
+N	marijuana	marihuana	f u
+N	religion	religión	f
+N	row	fila	f
+N	responsibility	responsabilidad	f
+N	soul	alma	f a
+A	visual	visual	
+N	expert	experto	m h j
+A	vast	inmenso	
+N	chemical	producto químico	m
+A	chemical	químico	
+N	hell	infierno	m
+N	pit	hoyo	m
+A	severe	severo	
+ADV	plenty	bastante	
+N	plug	enchufe	m
+V	plug plugged plugged	enchufar	+
+V	transform transformed transformed	transformar	
+N	attorney	abogado	m h j
+N	metal	metal	m
+V	manufacture manufactured manufactured	fabricar	
+A	evil	malvado	
+N	evil	mal	m
+ADV	potentially	potencialmente	
+ADV	basically	básicamente	
+N	desire	deseo	m
+V	desire desired desired	desear	
+V	bat batted batted	batear	+
+N	tact	tacto	m u
+N	bond	vínculo	m
+V	approve approved approved	aprobar	
+N	selection	selección	f
+A	essential	esencial	
+A	consistent	consistente	
+A	unknown	desconocido	
+N	joint	articulación	f b
+N	shift	turno	m
+V	shift shifted shifted	cambiar	
+N	developer	desarrollador	m h j
+V	refuse refused refused	negar	r m
+ADV	fairly	bastante	
+N	remote	control remoto	m
+A	remote	remoto	
+A	solar	solar	
+V	split split split	dividir	+
+N	copyright	derechos de autor	m p u
+N	regulation	regulación	f
+V	deny denied denied	negar	c
+A	guilty	culpable	
+N	council	consejo	m
+V	succeed succeeded succeeded	triunfar	
+N	cycle	ciclo	m
+N	cycling	ciclismo	m u
+N	privacy	privacidad	f u
+N	asset	activo	m
+N	root	raíz	f
+V	register registered registered	registrar	r
+N	classic	clásico	m
+A	classic	clásico	
+V	admit admitted admitted	admitir	c +
+N	tank	tanque	m
+N	infrastructure	infraestructura	f u
+N	offense	ofensa	f
+A	conscious	consciente	e
+A	constant	constante	
+N	flood	inundación	f
+V	flood flooded flooded	inundar	
+N	proposal	propuesta	f
+A	legit	legítimo	
+A	prime	principal	
+N	broadcast	transmisión	f
+V	broadcast broadcast broadcast	transmitir	
+V	assume assumed assumed	suponer	c
+V	exceed exceeded exceeded	exceder	
+A	external	externo	
+N	plot	trama	f
+V	enable enabled enabled	habilitar	
+N	permission	permiso	m
+N	reader	lector	m h
+N	icon	ícono	m
+V	attach attached attached	adjuntar	
+N	mob	turba	f
+ADV	aside	a un lado	
+ADV	heavily	intensamente	
+ADV	initially	inicialmente	
+ADV	literally	literalmente	
+A	fewer	menos	b
+N	fraud	fraude	m u
+N	terrorist	terrorista	m h
+A	awesome	genial	
+N	symptom	síntoma	m
+N	info	información	f u
+ADV	primarily	principalmente	
+V	stretch stretched stretched	estirar	r
+V	insert inserted inserted	insertar	
+V	recognize recognized recognized	reconocer	
+N	shell	concha	f
+N	politician	político	m h j
+N	campus	campus	m
+ADV	personally	personalmente	
+N	east	este	m u
+ADV	strongly	fuertemente	
+N	intellect	intelecto	m
+N	territory	territorio	m
+N	bunch	montón	m
+N	wage	salario	m
+N	investor	inversionista	m h j
+N	criticism	crítica	f
+ADV	deeply	profundamente	
+N	steel	acero	m u
+V	rig rigged rigged	amañar	+
+N	champion	campeón	m h j
+PREP	alongside	junto a	
+N	statistic	estadística	f
+N	tail	cola	f
+V	spin spun spun	girar	+
+A	regional	regional	
+N	activist	activista	m h j
+A	engaged	comprometido	e
+N	immigrant	inmigrante	m h
+ADV	regularly	regularmente	
+N	democracy	democracia	f
+N	outcome	resultado	m
+N	warrant	orden judicial	f
+N	filter	filtro	m
+V	filter filtered filtered	filtrar	
+ADV	incredibly	increíblemente	
+A	fifth	quinto	b
+N	origin	origen	m
+N	crypt	cripta	f
+N	personnel	personal	m u
+N	squad	escuadrón	m
+N	chart	gráfica	f
+N	consent	consentimiento	m u
+N	convent	convento	m
+N	caption	pie de foto	m
+V	assign assigned assigned	asignar	d
+A	aggressive	agresivo	
+PREP	on behalf of	en nombre de	
+A	fake	falso	
+V	fake faked faked	fingir	
+A	racial	racial	
+N	surveillance	vigilancia	f u
+A	practical	práctico	
+N	porn	porno	m u
+A	neutral	neutral	
+ADV	barely	apenas	
+N	wing	ala	f a
+V	recover recovered recovered	recuperar	r
+N	improvement	mejora	f
+V	possess possessed possessed	poseer	w
+A	plain	sencillo	
+A	clinical	clínico	
+A	worldwide	mundial	
+ADV	worldwide	en todo el mundo	
+N	joy	alegría	f u
+N	restriction	restricción	f
+N	usage	uso	m u
+N	pace	ritmo	m
+N	procedure	procedimiento	m
+CONJ	whenever	cuando	
+A	vulnerable	vulnerable	
+A	subsequent	posterior	
+N	petition	petición	f
+N	instrument	instrumento	m
+N	absence	ausencia	f
+A	substantial	sustancial	
+N	disorder	trastorno	m
+N	dust	polvo	m u
+N	ad	anuncio	m
+A	intellectual	intelectual	
+N	comic	cómic	m
+N	setup	configuración	f
+V	entitle entitled entitled	autorizar	m
+A	superior	superior	
+A	loyal	leal	
+N	scholar	académico	m h j
+N	guarantee	garantía	f
+V	guarantee guaranteed guaranteed	garantizar	c
+A	blank	en_blanco	
+A	vital	vital	
+N	fur	pelaje	m u
+A	null	nulo	
+ADV	greatly	enormemente	
+N	baseball	béisbol	m u
+N	breast	seno	m b
+A	reliable	confiable	
+N	efficiency	eficiencia	f u
+V	emerge emerged emerged	surgir	
+N	framework	marco	m
+N	gif	gif	m
+N	ingredient	ingrediente	m
+N	objective	objetivo	m
+A	objective	objetivo	
+N	recognition	reconocimiento	m u
+V	acquire acquired acquired	adquirir	
+V	enhance enhanced enhanced	mejorar	
+V	modify modified modified	modificar	
+V	demonstrate demonstrated demonstrated	demostrar	c
+N	intervention	intervención	f
+N	screw	tornillo	m
+V	screw screwed screwed	arruinar	
+A	monthly	mensual	
+ADV	monthly	mensualmente	
+N	visitor	visitante	m h
+N	lad	muchacho	m h
+N	involvement	participación	f u
+V	tackle tackled tackled	enfrentar	
+N	collapse	colapso	m
+V	collapse collapsed collapsed	colapsar	
+N	tap	llave	f
+V	tap tapped tapped	tocar	+
+ADV	virtually	prácticamente	
+N	compensation	compensación	f u
+A	educational	educativo	
+N	capability	capacidad	f
+N	producer	productor	m h j
+N	membership	membresía	f
+ADV	solely	únicamente	
+N	childhood	infancia	f
+V	accomplish accomplished accomplished	lograr	
+N	parameter	parámetro	m
+N	concrete	concreto	m u
+A	concrete	concreto	
+N	forum	foro	m
+A	unclear	confuso	
+N	handful	puñado	m
+A	widespread	generalizado	
+N	missile	misil	m
+A	universal	universal	
+N	ease	facilidad	f u
+V	ease eased eased	aliviar	
+N	fiction	ficción	f u
+N	lawmaker	legislador	m h j
+N	accordance	conformidad	f u
+PREP	in accordance with	de acuerdo con	
+A	conventional	convencional	
+N	pregnancy	embarazo	m
+A	weekly	semanal	
+ADV	weekly	semanalmente	
+N	dump	basurero	m
+V	dump dumped dumped	dejar	
+A	deadly	mortal	
+N	supplement	suplemento	m
+A	functional	funcional	
+N	utility	servicio	m
+N	interaction	interacción	f
+A	contrary	contrario	
+N	independence	independencia	f u
+N	nominee	nominado	m h
+N	controller	control	m
+A	brilliant	brillante	
+N	bullet	bala	f
+A	utter	total	
+V	utter uttered uttered	pronunciar	
+N	burden	carga	f
+V	manifest manifested manifested	manifestar	
+N	prisoner	prisionero	m h
+N	segment	segmento	m
+N	impression	impresión	f
+N	legacy	legado	m
+A	dual	doble	
+N	bias	sesgo	m
+N	tissue	pañuelo	m
+N	stem	tallo	m
+N	scandal	escándalo	m
+V	scroll scrolled scrolled	desplazar	r
+N	recommendation	recomendación	f
+A	wise	sabio	
+A	fatal	fatal	
+N	tactic	táctica	f
+N	slot	ranura	f
+V	enact enacted enacted	promulgar	
+V	dub dubbed dubbed	doblar	+
+A	immune	inmune	
+V	equip equipped equipped	equipar	+
+V	resign resigned resigned	renunciar	
+V	execute executed executed	ejecutar	
+V	recruit recruited recruited	reclutar	
+N	donation	donación	f
+V	communicate communicated communicated	comunicar	r
+V	eliminate eliminated eliminated	eliminar	
+V	designate designated designated	designar	
+N	template	plantilla	f
+V	perceive perceived perceived	percibir	
+A	considerable	considerable	
+N	logo	logo	m
+N	guidance	orientación	f u
+V	insist insisted insisted	insistir	c
+N	infant	bebé	m h
+V	quit quit quit	dejar	+
+N	limitation	limitación	f
+N	insight	perspectiva	f
+N	pride	orgullo	m u
+N	gameplay	jugabilidad	f u
+ADV	sexually	sexualmente	
+N	conviction	condena	f
+N	healthcare	atención médica	f u
+N	telephone	teléfono	m
+N	prayer	oración	f
+N	suspension	suspensión	f
+N	transmission	transmisión	f
+N	bacteria	bacterias	f p u
+N	priest	sacerdote	m h j
+A	inherent	inherente	
+N	cave	cueva	f
+N	integrity	integridad	f u
+A	administrative	administrativo	
+N	residence	residencia	f
+N	rifle	rifle	m
+A	mild	suave	
+A	outstanding	sobresaliente	
+A	compatible	compatible	
+V	bury buried buried	enterrar	
+N	mixture	mezcla	f
+N	composition	composición	f
+A	respective	respectivo	b
+N	shelter	refugio	m
+N	blockchain	cadena de bloques	f
+N	identification	identificación	f
+N	deficit	déficit	m
+ADV	gradually	gradualmente	
+N	darkness	oscuridad	f u
+N	oxygen	oxígeno	m u
+N	nomination	nominación	f
+ADV	politically	políticamente	
+N	seed	semilla	f
+N	courage	valentía	f u
+N	privilege	privilegio	m
+A	privileged	privilegiado	
+N	poster	póster	m
+A	experimental	experimental	
+N	ox	buey	m
+N	stance	postura	f
+A	outer	exterior	
+N	tension	tensión	f
+N	presidency	presidencia	f
+N	capitalism	capitalismo	m u
+N	ritual	ritual	m
+N	beta	beta	f
+A	retro	de_estilo_retro	
+N	championship	campeonato	m
+N	tub	tina	f
+A	logical	lógico	
+V	delete deleted deleted	borrar	
+N	liability	responsabilidad	f
+N	trailer	tráiler	m
+N	variation	variación	f
+N	diver	buzo	m h j
+N	senator	senador	m h j
+A	mechanical	mecánico	
+ADV	partially	parcialmente	
+N	tube	tubo	m
+N	cod	bacalao	m
+A	vocal	vocal	
+N	layout	diseño	m
+N	emphasis	énfasis	m u
+N	analyst	analista	m h j
+A	wireless	inalámbrico	
+N	ash	ceniza	f
+N	refugee	refugiado	m h j
+N	diabetes	diabetes	f u
+N	confirmation	confirmación	f
+A	adverse	adverso	
+ADV	honestly	honestamente	
+N	preview	vista previa	f
+A	worthy	digno	
+ADV	freely	libremente	
+N	migrant	migrante	m h
+N	essence	esencia	f
+ADV	thereby	así	
+N	orientation	orientación	f
+N	probability	probabilidad	f
+ADV	hence	por lo tanto	
+A	countless	incontable	b
+N	cache	memoria caché	f
+N	indication	indicio	m
+N	playoffs	eliminatorias	f p
+N	maxim	máxima	f
+N	grain	grano	m
+V	advise advised advised	aconsejar	d
+N	barrier	barrera	f
+A	exempt	exento	e
+A	diplomatic	diplomático	
+N	compromise	acuerdo	m
+V	compromise compromised compromised	ceder	
+N	golf	golf	m u
+N	militant	militante	m h
+N	creator	creador	m h j
+N	inventory	inventario	m
+N	assumption	suposición	f
+V	compel compelled compelled	obligar	m +
+A	compelling	convincente	
+N	harvest	cosecha	f
+V	harvest harvested harvested	cosechar	
+A	transparent	transparente	
+N	carb	carbohidrato	m
+V	shake shook shaken	sacudir	
+A	pending	pendiente	e
+N	detection	detección	f u
+A	sustainable	sostenible	
+N	speculation	especulación	f u
+N	transformation	transformación	f
+ADV	temporarily	temporalmente	
+N	radar	radar	m
+V	evaluate evaluated evaluated	evaluar	
+V	cease ceased ceased	cesar	
+N	arena	estadio	m
+N	slavery	esclavitud	f u
+A	dumb	tonto	
+N	tendency	tendencia	f
+A	harmful	dañino	
+N	reign	reinado	m
+V	reign reigned reigned	reinar	
+N	demo	demostración	f
+N	panic	pánico	m u
+V	panic panicked panicked	asustar	r
+N	header	encabezado	m
+A	judicial	judicial	
+A	mandatory	obligatorio	
+N	flexibility	flexibilidad	f u
+N	retreat	retiro	m
+V	retreat retreated retreated	retirar	r
+N	inbox	bandeja de entrada	f
+N	occupation	ocupación	f
+A	sophisticated	sofisticado	
+N	seal	foca	f
+V	seal sealed sealed	sellar	
+N	obesity	obesidad	f u
+N	explosive	explosivo	m
+A	explosive	explosivo	
+N	surge	aumento	m
+V	surge surged surged	disparar	r
+A	fascinating	fascinante	
+V	activate activated activated	activar	
+V	betray betrayed betrayed	traicionar	
+A	spare	de_repuesto	
+A	viable	viable	
+N	fence	cerca	f
+V	violate violated violated	violar	
+N	laboratory	laboratorio	m
+N	syndrome	síndrome	m
+ADV	strictly	estrictamente	
+V	compile compiled compiled	compilar	
+A	iconic	icónico	
+N	boom	auge	m
+A	precious	precioso	
+N	starter	entrada	f
+N	summit	cumbre	f
+N	tier	nivel	m
+V	skip skipped skipped	saltar	r +
+V	flip flipped flipped	voltear	+
+N	bubble	burbuja	f
+ADV	meantime	mientras tanto	
+ADV	in the meantime	mientras tanto	
+A	frank	franco	
+N	lightning	relámpagos	m p u
+N	auction	subasta	f
+N	vitamin	vitamina	f
+N	maker	fabricante	m h
+A	marginal	marginal	
+V	compute computed computed	calcular	
+ADV	manually	manualmente	
+N	skull	cráneo	m b
+V	inhabit inhabited inhabited	habitar	
+N	hybrid	híbrido	m
+A	hybrid	híbrido	
+V	exploit exploited exploited	explotar	
+N	reflection	reflejo	m
+ADV	deliberately	a propósito	
+N	commentary	comentario	m
+N	trafficking	tráfico	m u
+PREP	underneath	debajo de	
+N	calorie	caloría	f
+ADV	readily	fácilmente	
+N	magnitude	magnitud	f
+N	pursuit	búsqueda	f
+N	drain	desagüe	m
+V	drain drained drained	drenar	
+ADV	independently	de forma independiente	
+A	quantum	cuántico	
+A	invisible	invisible	
+A	unfortunate	desafortunado	
+N	tribe	tribu	f
+N	activation	activación	f
+N	guilt	culpa	f u
+A	arbitrary	arbitrario	
+N	shed	cobertizo	m
+N	heritage	herencia	f u
+N	puzzle	rompecabezas	m
+A	puzzled	confundido	e
+A	puzzling	desconcertante	
+N	cord	cable	m
+ADV	meanwhile	mientras tanto	
+A	analog	analógico	
+N	capitalist	capitalista	m h
+A	capitalist	capitalista	
+N	psychology	psicología	f u
+N	isolation	aislamiento	m u
+A	outdoor	al_aire_libre	
+LOC	outdoors	al aire libre	
+A	athletic	atlético	
+A	bloody	sangriento	
+ADV	arguably	posiblemente	
+N	timeline	línea de tiempo	f
+A	confidential	confidencial	
+N	resume	currículum	m
+V	resume resumed resumed	reanudar	
+N	ward	pabellón	m
+V	elevate elevated elevated	elevar	
+A	passionate	apasionado	
+N	substitute	sustituto	m h
+V	substitute substituted substituted	sustituir	
+A	tender	tierno	
+A	dietary	alimenticio	
+N	precision	precisión	f u
+ADV	randomly	al azar	
+N	bay	bahía	f
+N	pup	cachorro	m
+V	facilitate facilitated facilitated	facilitar	
+N	beam	rayo	m
+V	abort aborted aborted	abortar	
+N	genius	genio	m h
+N	oversight	descuido	m
+N	thumb	pulgar	m b
+ADV	locally	localmente	
+N	dealer	distribuidor	m h j
+N	holder	soporte	m
+V	disclose disclosed disclosed	revelar	
+V	intercept intercepted intercepted	interceptar	
+N	fortune	fortuna	f
+A	outright	absoluto	
+N	encryption	cifrado	m u
+V	mislead misled misled	engañar	
+A	misleading	engañoso	
+N	exhibit	exhibición	f
+V	exhibit exhibited exhibited	exhibir	
+N	scrap	pedazo	m
+V	scrap scrapped scrapped	descartar	+
+A	adjacent	adyacente	
+N	mold	moho	m u
+N	sect	secta	f
+N	sir	señor	m h
+A	compact	compacto	
+A	horizontal	horizontal	
+V	assemble assembled assembled	armar	
+V	indict indicted indicted	acusar	
+N	swap	intercambio	m
+V	swap swapped swapped	intercambiar	+
+N	glance	vistazo	m
+V	glance glanced glanced	mirar	
+A	tactical	táctico	
+N	waist	cintura	f b
+N	galaxy	galaxia	f
+A	theoretical	teórico	
+A	persistent	persistente	
+ADV	routinely	habitualmente	
+N	intersection	intersección	f
+N	artwork	obra de arte	f
+V	digest digested digested	digerir	
+N	miner	minero	m h j
+N	sequel	secuela	f
+A	teenage	adolescente	
+N	offseason	temporada baja	f
+N	diagram	diagrama	m
+A	costly	costoso	
+N	playback	reproducción	f u
+N	navigation	navegación	f u
+A	lengthy	extenso	
+ADV	intentionally	intencionalmente	
+N	warrior	guerrero	m h
+V	unite united united	unir	
+A	united	unido	e
+N	celebrity	celebridad	f h
+N	costume	disfraz	m
+A	intimate	íntimo	
+N	inability	incapacidad	f u
+N	sexuality	sexualidad	f u
+A	evolutionary	evolutivo	
+V	regulate regulated regulated	regular	
+N	adaptation	adaptación	f
+A	demographic	demográfico	
+V	prolong prolonged prolonged	prolongar	
+N	pistol	pistola	f
+N	economist	economista	m h j
+V	scatter scattered scattered	esparcir	
+A	melee	cuerpo_a_cuerpo	
+N	vanilla	vainilla	f u
+N	radius	radio	m
+N	ranking	clasificación	f
+A	optimistic	optimista	
+N	jewel	joya	f
+CONJ	whoever	quien	
+N	immunity	inmunidad	f u
+A	neural	neuronal	
+N	apology	disculpa	f
+N	compiler	compilador	m
+A	sincere	sincero	
+ADV	privately	en privado	
+N	manuscript	manuscrito	m
+N	lever	palanca	f
+N	wheat	trigo	m u
+N	republic	república	f
+ADV	genuinely	genuinamente	
+N	vendor	vendedor	m h j
+N	regulator	regulador	m
+N	biology	biología	f u
+V	impair impaired impaired	afectar	
+ADV	continuously	continuamente	
+V	concentrate concentrated concentrated	concentrar	r
+N	landlord	casero	m h j
+A	definitive	definitivo	
+V	halt halted halted	detener	
+N	receptor	receptor	m
+V	configure configured configured	configurar	
+N	pixel	píxel	m
+N	runner	corredor	m h j
+N	manipulation	manipulación	f u
+A	prospective	posible	b
+N	dioxide	dióxido	m u
+N	dawn	amanecer	m
+V	overturn overturned overturned	anular	
+V	exert exerted exerted	ejercer	
+V	utilize utilized utilized	utilizar	
+N	discharge	descarga	f
+V	discharge discharged discharged	descargar	
+N	hydrogen	hidrógeno	m u
+A	vicious	feroz	
+A	supreme	supremo	
+ADV	undoubtedly	sin duda	
+N	molecule	molécula	f
+A	verbal	verbal	
+N	hormone	hormona	f
+A	aerial	aéreo	
+N	recipient	destinatario	m h
+ADV	frankly	francamente	
+A	hopeful	esperanzado	e
+N	conjunction	conjunción	f
+N	dissent	disidencia	f u
+N	portal	portal	m
+N	rejection	rechazo	m
+N	dice	dados	m p
+N	shade	sombra	f
+ADV	emotionally	emocionalmente	
+N	anchor	ancla	f a
+N	credential	credencial	f
+N	palm	palma	f b
+A	memorable	memorable	
+N	certification	certificación	f
+A	faint	débil	
+V	faint fainted fainted	desmayar	r
+N	discourse	discurso	m
+N	nonsense	tonterías	f p u
+V	conceal concealed concealed	ocultar	
+A	notorious	infame	
+N	warranty	garantía	f
+N	authentication	autenticación	f u
+A	premier	principal	
+A	questionable	cuestionable	
+N	tenant	inquilino	m h
+ADV	efficiently	eficientemente	
+N	shutdown	cierre	m
+N	benchmark	punto de referencia	m
+N	conscience	conciencia	f
+N	marker	marcador	m
+N	pornography	pornografía	f u
+N	drought	sequía	f
+A	credible	creíble	
+ADV	steadily	constantemente	
+A	optical	óptico	
+A	synthetic	sintético	
+A	inferior	inferior	
+N	junk	chatarra	f u
+N	sovereignty	soberanía	f u
+A	intensive	intensivo	
+N	fist	puño	m b
+N	shaft	eje	m
+N	simulation	simulación	f
+N	dominance	dominio	m u
+N	metric	métrica	f
+A	lightweight	ligero	
+N	overhaul	renovación	f
+N	heel	tacón	m
+V	explode exploded exploded	explotar	
+N	shortage	escasez	f
+N	firmware	firmware	m u
+N	fatigue	fatiga	f u
+N	recording	grabación	f
+N	billionaire	multimillonario	m h j
+ADV	nationally	a nivel nacional	
+A	slim	delgado	
+N	assassination	asesinato	m
+N	preseason	pretemporada	f
+ADV	sharply	bruscamente	
+A	molecular	molecular	
+A	symbolic	simbólico	
+A	naval	naval	
+ADV	nevertheless	sin embargo	
+A	unwilling	reacio	
+N	striker	delantero	m h j
+N	runtime	tiempo de ejecución	m
+N	circulation	circulación	f u
+N	stealth	sigilo	m u
+N	confrontation	confrontación	f
+N	ego	ego	m
+N	throne	trono	m
+N	tourism	turismo	m u
+A	integral	integral	
+N	dick	idiota	m h
+A	shallow	superficial	
+N	cooler	hielera	f
+N	outlook	perspectiva	f
+A	timely	oportuno	
+N	airplane	avión	m
+N	pickup	camioneta	f
+N	olive	aceituna	f
+N	complication	complicación	f
+A	peculiar	peculiar	
+N	poetry	poesía	f u
+A	righteous	justo	
+N	dip	salsa	f
+V	dip dipped dipped	sumergir	+
+N	sunlight	luz del sol	f u
+N	objection	objeción	f
+A	ninth	noveno	b
+A	eventual	final	
+N	foreigner	extranjero	m h j
+A	tropical	tropical	
+V	steer steered steered	dirigir	
+N	precedent	precedente	m
+A	bourgeois	burgués	
+ADV	internationally	internacionalmente	
+A	noticeable	notable	
+N	socialism	socialismo	m u
+V	retrieve retrieved retrieved	recuperar	
+A	cellular	celular	
+N	connectivity	conectividad	f u
+N	hedge	seto	m
+V	comprise comprised comprised	abarcar	w
+N	projection	proyección	f
+A	premature	prematuro	
+N	disruption	interrupción	f
+A	intuitive	intuitivo	
+A	dire	grave	
+N	indictment	acusación	f
+N	habitat	hábitat	m
+A	predictable	predecible	
+A	primitive	primitivo	
+N	stimulation	estimulación	f u
+ADV	inherently	inherentemente	
+V	merge merged merged	fusionar	
+N	yeast	levadura	f u
+A	suburban	suburbano	
+N	pine	pino	m
+N	perfection	perfección	f u
+PREP	minus	menos	
+N	cortex	corteza	f
+N	spike	pico	m
+N	laughter	risa	f u
+N	protagonist	protagonista	m h
+N	wax	cera	f u
+ADV	economically	económicamente	
+N	artillery	artillería	f u
+ADV	appropriately	apropiadamente	
+N	extremist	extremista	m h
+N	registry	registro	m
+N	serum	suero	m
+N	railway	ferrocarril	m
+V	sneak snuck snuck	escabullir	r
+N	thrill	emoción	f
+A	thrilled	emocionado	e
+A	thrilling	emocionante	
+A	inadequate	inadecuado	
+A	wicked	malvado	
+V	hover hovered hovered	flotar	
+N	specification	especificación	f
+N	advisor	asesor	m h j
+N	expenditure	gasto	m
+N	neutrality	neutralidad	f u
+A	bodily	corporal	
+N	genocide	genocidio	m
+ADV	indirectly	indirectamente	
+V	stagger staggered staggered	tambalear	r
+A	staggering	asombroso	
+N	offspring	descendencia	f u
+ADV	genetically	genéticamente	
+N	foe	enemigo	m h
+ADV	downward	hacia abajo	
+N	supervision	supervisión	f u
+N	inflammation	inflamación	f
+N	excerpt	fragmento	m
+N	illustration	ilustración	f
+V	override overrode overridden	anular	
+N	shuttle	transporte	m
+V	encode encoded encoded	codificar	
+A	unemployed	desempleado	e
+N	mint	menta	f u
+N	militia	milicia	f
+N	clerk	dependiente	m h j
+V	parse parsed parsed	analizar	
+N	apparatus	aparato	m
+V	shred shredded shredded	triturar	+
+N	pathway	sendero	m
+N	gloss	brillo	m u
+A	cautious	cauteloso	
+N	beard	barba	f b
+V	squeeze squeezed squeezed	apretar	
+A	vibrant	vibrante	
+N	irony	ironía	f
+N	mentality	mentalidad	f
+V	expire expired expired	vencer	
+V	obsess obsessed obsessed	obsesionar	r
+A	obsessed	obsesionado	e
+N	dependence	dependencia	f u
+N	feud	disputa	f
+N	gospel	evangelio	m
+N	elimination	eliminación	f
+V	regain regained regained	recuperar	
+A	instrumental	instrumental	
+N	fertility	fertilidad	f u
+V	conceive conceived conceived	concebir	
+V	cheat cheated cheated	engañar	
+ADV	overwhelmingly	abrumadoramente	
+N	startup	startup	f
+N	trader	comerciante	m h j
+N	attendee	asistente	m h
+N	soundtrack	banda sonora	f
+V	envision envisioned envisioned	imaginar	
+A	responsive	receptivo	
+A	deaf	sordo	
+A	undocumented	indocumentado	
+A	enthusiastic	entusiasta	
+N	nicotine	nicotina	f u
+N	reactor	reactor	m
+N	extinction	extinción	f u
+A	astonishing	asombroso	
+V	frown frowned frowned	fruncir el ceño	
+A	unpleasant	desagradable	
+A	reckless	imprudente	
+V	strive strove striven	aspirar	m
+N	ion	ion	m
+V	boast boasted boasted	presumir	
+V	bet bet bet	apostar	c +
+N	bet	apuesta	f
+V	govern governed governed	gobernar	
+N	stat	estadística	f
+N	effect	efecto	m
+N	lot	montón	m
+N	data	datos	m p u
+V	pat patted patted	acariciar	+
+A	able	capaz	
+V	claim claimed claimed	afirmar	c
+N	claim	afirmación	f
+NAME	Mars	Marte	
+N	record	récord	m
+V	record recorded recorded	grabar	
+A	certain	seguro	e
+A	official	oficial	
+N	official	funcionario	m h j
+A	proper	adecuado	
+A	complete	completo	
+V	complete completed completed	completar	
+PREP	according to	según	
+N	access	acceso	m u
+V	access accessed accessed	acceder	
+A	social	social	
+N	value	valor	m
+V	value valued valued	valorar	
+V	consider considered considered	considerar	
+A	entire	entero	
+N	mage	mago	m h j
+N	doc	documento	m
+N	action	acción	f
+N	step	paso	m
+V	step stepped stepped	pisar	+
+A	general	general	
+N	general	general	m h j
+ADV	by itself	solo	
+N	evidence	evidencia	f u
+V	represent represented represented	representar	
+V	require required required	requerir	
+A	total	total	
+N	total	total	m
+N	target	objetivo	m
+N	risk	riesgo	m
+V	risk risked risked	arriesgar	
+N	host	anfitrión	m h j
+V	host hosted hosted	organizar	
+N	log	registro	m
+V	log logged logged	registrar	+
+ADV	forward	adelante	
+V	forward forwarded forwarded	reenviar	d
+N	section	sección	f
+V	affect affected affected	afectar	
+A	legal	legal	
+N	relationship	relación	f
+N	average	promedio	m
+A	average	medio	
+N	range	rango	m
+V	range ranged ranged	variar	
+N	performance	desempeño	m
+N	speed	velocidad	f
+N	comment	comentario	m
+V	comment commented commented	comentar	
+V	prevent prevented prevented	evitar	
+V	focus focused focused	concentrar	r
+N	focus	enfoque	m
+N	loss	pérdida	f
+N	feature	función	f
+V	occur occurred occurred	ocurrir	+
+N	addition	adición	f
+A	broad	amplio	
+N	conduct	conducta	f u
+V	conduct conducted conducted	realizar	
+N	standard	estándar	m
+A	standard	estándar	
+N	production	producción	f
+N	fear	miedo	m
+V	fear feared feared	temer	c
+N	population	población	f
+A	multiple	múltiple	b
+V	assist assisted assisted	ayudar	m
+N	assist	asistencia	f
+N	movement	movimiento	m
+N	condition	condición	f
+N	weight	peso	m
+V	implement implemented implemented	implementar	
+A	physical	físico	
+N	inn	posada	f
+N	application	solicitud	f
+N	bud	amigo	m h
+N	title	título	m
+N	education	educación	f u
+N	status	estado	m
+A	unique	único	
+N	economy	economía	f
+N	software	software	m u
+V	mount mounted mounted	montar	
+V	rob robbed robbed	robar	d +
+N	robe	bata	f
+A	aware	consciente	e
+N	arch	arco	m
+V	ban banned banned	prohibir	+
+N	ban	prohibición	f
+N	journal	diario	m
+N	purpose	propósito	m
+N	mist	neblina	f u
+N	vehicle	vehículo	m
+A	female	femenino	
+N	female	mujer	f h
+N	location	ubicación	f
+N	firm	empresa	f
+A	firm	firme	
+N	rap	rap	m u
+A	absolute	absoluto	
+ADV	thus	por lo tanto	
+A	religious	religioso	
+V	resist resisted resisted	resistir	
+V	launch launched launched	lanzar	
+N	launch	lanzamiento	m
+A	initial	inicial	
+N	initial	inicial	f
+N	climate	clima	m
+ADV	previously	anteriormente	
+N	citizen	ciudadano	m h j
+N	update	actualización	f
+V	update updated updated	actualizar	
+A	central	central	
+V	transfer transferred transferred	transferir	d +
+N	transfer	transferencia	f
+N	disease	enfermedad	f
+N	tick	garrapata	f
+V	suppose supposed supposed	suponer	c
+V	beat beat beaten	vencer	
+N	beat	ritmo	m
+V	shut shut shut	cerrar	+
+ADV	extremely	extremadamente	
+N	background	fondo	m
+V	establish established established	establecer	
+A	responsible	responsable	
+V	adjust adjusted adjusted	ajustar	
+V	separate separated separated	separar	
+A	separate	separado	
+N	config	configuración	f
+V	commit committed committed	cometer	+
+N	solution	solución	f
+ADV	mostly	principalmente	
+N	assault	agresión	f
+V	assault assaulted assaulted	agredir	
+N	decade	década	f t
+N	senior	adulto mayor	m h
+N	species	especie	f
+N	string	hilo	m
+V	depend depended depended	depender	
+N	score	puntaje	m
+V	score scored scored	anotar	
+N	protection	protección	f u
+N	graph	gráfica	f
+V	transport transported transported	transportar	
+N	transport	transporte	m u
+N	element	elemento	m
+N	guard	guardia	m h j
+V	guard guarded guarded	vigilar	
+N	cancer	cáncer	m u
+N	crisis	crisis	f
+A	valid	válido	
+A	equal	igual	
+N	batter	masa	f u
+ADV	entirely	completamente	
+A	mere	mero	b
+N	scale	escala	f
+N	debt	deuda	f
+N	abuse	abuso	m u
+V	abuse abused abused	maltratar	
+N	factor	factor	m
+N	insurance	seguro	m u
+N	discussion	conversación	f
+N	input	aporte	m
+V	propose proposed proposed	proponer	c
+V	flow flowed flowed	fluir	
+N	flow	flujo	m
+N	combat	combate	m u
+V	combat combated combated	combatir	
+N	failure	fracaso	m
+N	justice	justicia	f u
+V	operate operated operated	operar	
+N	identity	identidad	f
+A	familiar	familiar	
+V	appoint appointed appointed	nombrar	
+V	handle handled handled	manejar	
+N	handle	manija	f
+ADV	possibly	posiblemente	
+N	refuge	refugio	m
+N	legislation	legislación	f u
+ADV	absolutely	absolutamente	
+N	committee	comité	m
+V	fold folded folded	doblar	
+N	manner	manera	f
+N	monitor	monitor	m
+V	monitor monitored monitored	monitorear	
+ADV	closer	más cerca	
+LOC	closer	más cerca	
+V	rot rotted rotted	pudrir	r +
+ADV	apparently	aparentemente	
+N	frame	marco	m
+N	vision	visión	f
+A	rapid	rápido	
+N	revolution	revolución	f
+N	trouble	problemas	m p u
+N	fellow	compañero	m h
+N	circumstance	circunstancia	f
+A	conservative	conservador	
+N	conservative	conservador	m h j
+N	craft	artesanía	f
+V	craft crafted crafted	fabricar	
+ADV	typically	generalmente	
+V	correspond corresponded corresponded	corresponder	
+N	payment	pago	m
+V	tow towed towed	remolcar	
+V	estimate estimated estimated	estimar	c
+N	estimate	estimado	m
+N	opponent	oponente	m h
+A	environmental	ambiental	
+N	prompt	instrucción	f
+ADV	ultimately	al final	
+ADV	obviously	obviamente	
+ADV	originally	originalmente	
+N	aircraft	avión	m
+N	motion	movimiento	m
+A	technical	técnico	
+N	fort	fuerte	m
+N	experiment	experimento	m
+V	experiment experimented experimented	experimentar	
+N	reaction	reacción	f
+N	pal	amigo	m h
+N	index	índice	m
+A	reasonable	razonable	
+N	revenue	ingresos	m p u
+N	union	sindicato	m
+A	cultural	cultural	
+V	obtain obtained obtained	obtener	
+V	warn warned warned	advertir	d c
+N	spokesman	vocero	m h j
+N	troop	tropa	f
+A	moral	moral	
+N	audio	audio	m u
+N	confidence	confianza	f u
+ADV	totally	totalmente	
+N	perspective	perspectiva	f
+ADV	approximately	aproximadamente	
+N	reward	recompensa	f
+V	reward rewarded rewarded	recompensar	
+A	rewarding	gratificante	
+V	dismiss dismissed dismissed	descartar	
+A	sufficient	suficiente	
+N	description	descripción	f
+A	alive	vivo	e
+N	rail	riel	m
+N	railing	baranda	f
+N	transition	transición	f
+N	participant	participante	m h j
+N	intent	intención	f
+ADV	effectively	eficazmente	
+N	rein	rienda	f
+V	declare declared declared	declarar	c
+V	oppose opposed opposed	oponer	r
+N	trick	truco	m
+V	trick tricked tricked	engañar	
+N	medic	paramédico	m h j
+A	buff	musculoso	
+N	consequence	consecuencia	f
+ADV	merely	simplemente	
+ADV	essentially	esencialmente	
+N	consumer	consumidor	m h
+V	waste wasted wasted	desperdiciar	
+N	waste	desperdicio	m
+V	flex flexed flexed	presumir	
+N	duty	deber	m
+V	remind reminded reminded	recordar	d c
+N	exposure	exposición	f u
+A	precise	preciso	
+ADV	closely	de cerca	
+N	employment	empleo	m u
+N	bonus	bono	m
+V	highlight highlighted highlighted	resaltar	
+N	highlight	mejor momento	m
+V	dedicate dedicated dedicated	dedicar	
+A	dedicated	dedicado	
+V	grant granted granted	otorgar	d
+N	grant	beca	f
+N	division	división	f
+N	paragraph	párrafo	m
+N	suicide	suicidio	m
+V	expose exposed exposed	exponer	
+N	domain	dominio	m
+N	currency	moneda	f
+INTJ	sup	qué tal	
+V	defeat defeated defeated	derrotar	
+N	defeat	derrota	f
+N	explanation	explicación	f
+N	shit	mierda	f u
+INTJ	shit	mierda	
+A	fundamental	fundamental	
+N	extension	extensión	f
+V	vary varied varied	variar	
+N	delivery	entrega	f
+V	indicate indicated indicated	indicar	c
+N	shield	escudo	m
+N	tag	etiqueta	f
+V	tag tagged tagged	etiquetar	+
+N	recovery	recuperación	f u
+N	allegation	acusación	f
+N	conclusion	conclusión	f
+ADV	successfully	exitosamente	
+ADV	normally	normalmente	
+A	radical	radical	
+V	promote promoted promoted	promover	
+A	permanent	permanente	
+N	scheme	esquema	m
+N	principle	principio	m
+ADV	repeatedly	repetidamente	
+A	upcoming	próximo	b
+A	urban	urbano	
+V	encourage encouraged encouraged	animar	m
+V	capture captured captured	capturar	
+N	myth	mito	m
+N	abortion	aborto	m
+N	folk	gente	f u
+A	folk	folclórico	
+N	basket	canasta	f
+N	announcement	anuncio	m
+N	breath	aliento	m
+LOC	elsewhere	en otra parte	
+V	invent invented invented	inventar	
+N	lawsuit	demanda	f
+N	association	asociación	f
+N	atmosphere	ambiente	m u
+N	governor	gobernador	m h j
+N	destruction	destrucción	f u
+A	stable	estable	
+N	module	módulo	m
+A	rear	trasero	
+N	auto	carro	m
+ADV	newly	recién	
+V	alter altered altered	modificar	
+N	subsection	subsección	f
+N	sequence	secuencia	f
+V	conclude concluded concluded	concluir	c
+N	bid	oferta	f
+V	bid bid bid	ofertar	+
+N	sword	espada	f
+N	winner	ganador	m h
+N	province	provincia	f
+N	fighter	luchador	m h j
+N	reputation	reputación	f
+N	illness	enfermedad	f
+N	parliament	parlamento	m
+V	threaten threatened threatened	amenazar	
+A	sensitive	sensible	
+N	directory	directorio	m
+A	mainstream	convencional	
+V	inject injected injected	inyectar	
+N	narrative	narrativa	f
+A	hyper	hiperactivo	e
+N	beauty	belleza	f u
+V	permit permitted permitted	permitir	d +
+N	permit	permiso	m
+N	poison	veneno	m
+V	poison poisoned poisoned	envenenar	
+A	crucial	crucial	
+N	personality	personalidad	f
+A	western	occidental	
+N	fantasy	fantasía	f
+V	ignore ignored ignored	ignorar	
+N	philosophy	filosofía	f
+N	chairman	presidente	m h j
+N	assessment	evaluación	f
+N	emission	emisión	f
+N	anger	enojo	m u
+N	replacement	reemplazo	m
+N	mechanism	mecanismo	m
+PREP	versus	contra	
+V	brew brewed brewed	preparar	
+N	shadow	sombra	f
+N	therapy	terapia	f
+A	instant	instantáneo	
+N	instant	instante	m
+N	substance	sustancia	f
+N	tape	cinta	f
+N	publication	publicación	f
+A	secondary	secundario	
+N	soil	tierra	f u
+N	contribution	contribución	f
+N	veteran	veterano	m h j
+V	compete competed competed	competir	
+N	mask	máscara	f
+N	cabin	cabaña	f
+N	transportation	transporte	m u
+A	rational	racional	
+A	graphic	gráfico	
+N	graphic	gráfico	m
+N	attitude	actitud	f
+N	gal	chica	f h
+N	survival	supervivencia	f u
+N	virus	virus	m
+N	duration	duración	f u
+N	notion	noción	f
+N	heaven	cielo	m u
+N	provider	proveedor	m h j
+N	bow	arco	m
+V	bow bowed bowed	inclinar	r
+N	diversity	diversidad	f u
+N	protester	manifestante	m h
+N	swing	columpio	m
+V	swing swung swung	balancear	r
+V	hire hired hired	contratar	
+N	characteristic	característica	f
+N	kernel	grano	m
+N	receiver	receptor	m
+N	anxiety	ansiedad	f u
+ADV	seemingly	aparentemente	
+N	echo	eco	m
+A	comprehensive	completo	
+A	legitimate	legítimo	
+N	punishment	castigo	m
+A	accessible	accesible	
+N	accuracy	precisión	f u
+N	removal	eliminación	f u
+N	guideline	pauta	f
+N	formation	formación	f
+N	publisher	editorial	f
+V	recall recalled recalled	recordar	c
+N	fate	destino	m
+N	headquarters	sede	f
+N	passage	pasaje	m
+A	diverse	diverso	
+A	classified	clasificado	
+A	collective	colectivo	
+A	manual	manual	
+N	manual	manual	m
+V	disrupt disrupted disrupted	interrumpir	
+N	scar	cicatriz	f
+ADV	physically	físicamente	
+INTJ	yeah	sí	
+N	bot	bot	m
+N	corporation	corporación	f
+N	touchdown	anotación	f
+N	infection	infección	f
+N	documentation	documentación	f u
+N	margin	margen	m
+N	circuit	circuito	m
+N	concentration	concentración	f u
+N	civilian	civil	m h j
+N	arc	arco	m
+A	identical	idéntico	
+V	authorize authorized authorized	autorizar	m
+N	formula	fórmula	f
+A	homeless	sin_hogar	e
+V	rush rushed rushed	apurar	r
+N	rush	prisa	f u
+N	consciousness	conciencia	f u
+A	democratic	democrático	
+V	align aligned aligned	alinear	
+V	resolve resolved resolved	resolver	
+ADV	precisely	precisamente	
+PREP	till	hasta	
+CONJ	till	hasta que	
+A	corrupt	corrupto	
+N	deputy	agente	m h j
+N	wound	herida	f
+V	wound wounded wounded	herir	
+A	evident	evidente	
+N	rocket	cohete	m
+N	racism	racismo	m u
+N	dialogue	diálogo	m
+N	phenomenon	fenómeno	m
+N	landscape	paisaje	m
+A	moderate	moderado	
+A	frequent	frecuente	
+N	confusion	confusión	f u
+N	vending machine	máquina expendedora	f
+N	athlete	atleta	m h j
+N	lobby	vestíbulo	m
+V	lean leaned leaned	apoyar	r
+A	lean	magro	
+V	spawn spawned spawned	aparecer	
+A	affordable	asequible	
+N	tear	lágrima	f
+V	tear tore torn	rasgar	
+N	destination	destino	m
+V	overcome overcame overcome	superar	
+N	comedy	comedia	f
+N	advocate	defensor	m h
+V	advocate advocated advocated	defender	
+N	animation	animación	f
+N	translation	traducción	f
+A	eager	ansioso	e
+N	forecast	pronóstico	m
+V	forecast forecast forecast	pronosticar	
+N	cooperation	cooperación	f u
+N	transit	transporte	m u
+N	lane	carril	m
+N	tobacco	tabaco	m u
+V	stir stirred stirred	revolver	+
+N	meth	metanfetamina	f u
+A	convenient	práctico	
+N	defendant	acusado	m h
+A	regulatory	regulatorio	
+N	desktop	escritorio	m
+A	holy	sagrado	
+A	dominant	dominante	
+A	mysterious	misterioso	
+A	underground	subterráneo	
+N	referendum	referéndum	m
+A	homosexual	homosexual	
+N	homosexual	homosexual	m h
+V	snap snapped snapped	quebrar	r +
+V	span spanned spanned	abarcar	+
+N	span	lapso	m
+V	integrate integrated integrated	integrar	
+N	consensus	consenso	m
+ADV	exclusively	exclusivamente	
+V	isolate isolated isolated	aislar	
+A	isolated	aislado	e
+N	wand	varita	f
+ADV	briefly	brevemente	
+N	propaganda	propaganda	f u
+ADV	simultaneously	simultáneamente	
+N	volunteer	voluntario	m h j
+V	volunteer volunteered volunteered	ofrecer	r m
+A	unfair	injusto	
+A	sixth	sexto	b
+N	fluid	líquido	m
+N	texture	textura	f
+N	grip	agarre	m
+V	grip gripped gripped	agarrar	+
+N	suggestion	sugerencia	f
+N	constitution	constitución	f
+N	invasion	invasión	f
+N	tutorial	tutorial	m
+N	spokesperson	vocero	m h j
+N	calendar	calendario	m
+N	defect	defecto	m
+N	blade	cuchilla	f
+N	buffer	búfer	m
+V	worship worshipped worshipped	adorar	+
+N	worship	adoración	f u
+N	chaos	caos	m u
+N	prosecutor	fiscal	m h j
+N	blast	explosión	f
+V	comply complied complied	cumplir	
+V	occupy occupied occupied	ocupar	
+A	occupied	ocupado	e
+V	justify justified justified	justificar	
+PREP	amongst	entre	
+A	naked	desnudo	e
+V	unlock unlocked unlocked	abrir	
+A	painful	doloroso	
+N	promotion	ascenso	m
+V	strengthen strengthened strengthened	fortalecer	
+A	cruel	cruel	
+A	epic	épico	
+V	expend expended expended	gastar	
+A	revolutionary	revolucionario	
+N	revolutionary	revolucionario	m h j
+INTJ	damn	maldita sea	
+N	grave	tumba	f
+N	lung	pulmón	m b
+N	engagement	compromiso	m
+A	robust	robusto	
+N	crown	corona	f
+N	query	consulta	f
+A	residential	residencial	
+N	collaboration	colaboración	f
+A	tremendous	tremendo	
+A	hostile	hostil	
+A	abstract	abstracto	
+V	disagree disagreed disagreed	discrepar	
+N	hub	centro	m
+N	firearm	arma de fuego	f a
+N	jet	jet	m
+N	evaluation	evaluación	f
+V	scratch scratched scratched	rascar	
+N	scratch	rasguño	m
+N	patent	patente	f
+V	patent patented patented	patentar	
+N	horn	cuerno	m
+N	lineup	alineación	f
+A	consecutive	consecutivo	
+N	alliance	alianza	f
+N	trap	trampa	f
+V	trap trapped trapped	atrapar	+
+N	trace	rastro	m
+V	trace traced traced	rastrear	
+A	adequate	adecuado	
+A	distant	distante	
+N	refund	reembolso	m
+V	refund refunded refunded	reembolsar	d
+N	distinction	distinción	f
+N	ideology	ideología	f
+A	absurd	absurdo	
+PREP	pursuant to	conforme a	
+ADV	reasonably	razonablemente	
+N	caution	precaución	f u
+N	compound	compuesto	m
+V	bust busted busted	reventar	
+A	innovative	innovador	
+A	unnecessary	innecesario	
+N	placement	colocación	f u
+A	bankrupt	en_quiebra	e
+N	particle	partícula	f
+N	rotation	rotación	f
+N	ecosystem	ecosistema	m
+A	inevitable	inevitable	
+N	rhetoric	retórica	f u
+N	addiction	adicción	f
+V	infer inferred inferred	inferir	c +
+A	legendary	legendario	
+N	detention	detención	f u
+N	instinct	instinto	m
+N	donor	donante	m h j
+V	dominate dominated dominated	dominar	
+N	fraction	fracción	f
+ADV	overnight	durante la noche	
+A	junior	júnior_	
+N	cabinet	gabinete	m
+N	migration	migración	f
+N	uncertainty	incertidumbre	f
+V	blend blended blended	mezclar	
+N	blend	mezcla	f
+V	alternate alternated alternated	alternar	
+A	alternate	alterno	
+N	fitness	condición física	f u
+N	expertise	experiencia	f u
+A	mutual	mutuo	
+N	fiber	fibra	f
+N	survivor	sobreviviente	m h j
+N	diagnosis	diagnóstico	m
+A	suspicious	sospechoso	
+N	productivity	productividad	f u
+N	empire	imperio	m
+ADV	thoroughly	a fondo	
+V	weaken weakened weakened	debilitar	
+A	elderly	anciano	
+N	imagination	imaginación	f u
+N	competitor	competidor	m h
+N	plugin	complemento	m
+A	electoral	electoral	
+A	operational	operativo	e
+N	exploration	exploración	f
+N	enterprise	empresa	f
+N	creep	pervertido	m h
+V	creep crept crept	arrastrar	r
+N	pledge	promesa	f
+V	pledge pledged pledged	prometer	c
+N	stroke	derrame cerebral	m
+N	disability	discapacidad	f
+N	journalism	periodismo	m u
+N	excitement	emoción	f u
+N	taxpayer	contribuyente	m h j
+N	medication	medicamento	m
+N	separation	separación	f
+A	linear	lineal	
+N	statute	estatuto	m
+N	citizenship	ciudadanía	f u
+N	rubber	caucho	m u
+N	invention	invento	m
+N	ammunition	municiones	f p u
+N	frustration	frustración	f
+A	imperial	imperial	
+N	physician	médico	m h j
+ADV	accurately	con precisión	
+N	venue	lugar	m
+N	celebration	celebración	f
+A	viral	viral	
+N	rental	alquiler	m
+N	dash	guion	m
+A	lesser	menor	
+N	respondent	encuestado	m h
+A	passive	pasivo	
+V	twist twisted twisted	torcer	
+N	twist	giro	m
+N	felony	delito grave	m
+A	earliest	más temprano	
+N	necessity	necesidad	f
+N	insulin	insulina	f u
+V	sink sank sunk	hundir	r
+N	sink	fregadero	m
+N	breakdown	colapso	m
+A	swift	rápido	
+V	diagnose diagnosed diagnosed	diagnosticar	
+V	fulfill fulfilled fulfilled	cumplir	
+N	virtue	virtud	f
+V	buzz buzzed buzzed	zumbar	
+N	friendship	amistad	f
+N	diameter	diámetro	m
+N	straw	popote	m
+A	fierce	feroz	
+N	funeral	funeral	m
+N	pad	almohadilla	f
+N	attendance	asistencia	f u
+A	crude	crudo	
+A	unconscious	inconsciente	e
+ADV	mentally	mentalmente	
+N	audit	auditoría	f
+V	audit audited audited	auditar	
+N	voltage	voltaje	m u
+A	spectacular	espectacular	
+A	ethical	ético	
+ADV	severely	gravemente	
+N	adjustment	ajuste	m
+A	longtime	de_mucho_tiempo	
+A	royal	real	
+N	crystal	cristal	m
+N	cocaine	cocaína	f u
+A	sheer	puro	b
+N	companion	compañero	m h
+N	inspection	inspección	f
+A	preliminary	preliminar	
+V	spit spat spat	escupir	+
+V	delegate delegated delegated	delegar	
+N	delegate	delegado	m h j
+V	mock mocked mocked	burlar	r
+A	exceptional	excepcional	
+A	monetary	monetario	
+V	descend descended descended	descender	
+ADV	lightly	ligeramente	
+A	apt	acertado	
+N	velocity	velocidad	f
+A	tragic	trágico	
+N	batch	tanda	f
+N	triumph	triunfo	m
+A	infinite	infinito	
+V	revise revised revised	revisar	
+ADV	illegally	ilegalmente	
+N	verdict	veredicto	m
+N	convenience	comodidad	f u
+A	martial	marcial	
+N	specialist	especialista	m h j
+N	glucose	glucosa	f u
+A	renewable	renovable	
+A	handy	útil	
+V	restart restarted restarted	reiniciar	
+N	treaty	tratado	m
+N	consistency	consistencia	f u
+A	provincial	provincial	
+ADV	formally	formalmente	
+A	straightforward	sencillo	
+A	eternal	eterno	
+N	mobility	movilidad	f u
+A	socialist	socialista	
+N	socialist	socialista	m h j
+N	manga	manga	m
+N	breed	raza	f
+V	breed bred bred	criar	
+N	aluminum	aluminio	m u
+N	prey	presa	f u
+N	drill	taladro	m
+V	drill drilled drilled	perforar	
+N	equation	ecuación	f
+A	marine	marino	
+N	marine	infante de marina	m h j
+N	chunk	pedazo	m
+ADV	traditionally	tradicionalmente	
+V	leverage leveraged leveraged	aprovechar	
+N	leverage	ventaja	f u
+N	fame	fama	f u
+V	stare stared stared	mirar	
+N	retailer	minorista	m
+A	hind	trasero	
+N	disgust	asco	m u
+A	disgusting	asqueroso	
+A	disgusted	asqueado	e
+N	dignity	dignidad	f u
+V	characterize characterized characterized	caracterizar	
+N	prediction	predicción	f
+N	clarity	claridad	f u
+N	outfit	atuendo	m
+V	sue sued sued	demandar	
+N	riot	disturbio	m
+N	witch	bruja	f h
+V	wrestle wrestled wrestled	luchar	
+N	wrestling	lucha libre	f u
+N	creativity	creatividad	f u
+N	photographer	fotógrafo	m h j
+N	workforce	fuerza laboral	f u
+N	recession	recesión	f
+N	debris	escombros	m p u
+N	outline	esquema	m
+N	imprisonment	encarcelamiento	m u
+N	credibility	credibilidad	f u
+N	sheriff	alguacil	m h j
+N	chemistry	química	f u
+V	unfold unfolded unfolded	desdoblar	
+N	interval	intervalo	m
+V	negotiate negotiated negotiated	negociar	
+N	overview	resumen	m
+A	literary	literario	
+N	vigil	vigilia	f
+N	calculation	cálculo	m
+N	spacecraft	nave espacial	f
+N	inmate	recluso	m h j
+N	digit	dígito	m
+V	initiate initiated initiated	iniciar	
+N	ink	tinta	f u
+V	surrender surrendered surrendered	rendir	r
+N	indicator	indicador	m
+N	overhead	gastos generales	m p u
+A	implicit	implícito	
+V	paste pasted pasted	pegar	
+N	paste	pasta	f u
+N	invitation	invitación	f
+ADV	individually	individualmente	
+A	tribal	tribal	
+A	faithful	fiel	
+N	progression	progresión	f
+N	unrest	disturbios	m p u
+N	devil	diablo	m
+N	exhibition	exposición	f
+N	correction	corrección	f
+V	bend bent bent	doblar	
+N	bend	curva	f
+N	contractor	contratista	m h j
+A	behavioral	conductual	
+A	atomic	atómico	
+A	unaware	ajeno	e
+V	bypass bypassed bypassed	evitar	
+N	generator	generador	m
+ADV	sufficiently	suficientemente	
+ADV	secretly	en secreto	
+N	affiliate	afiliado	m h j
+A	malicious	malicioso	
+N	marketplace	mercado	m
+N	mud	lodo	m u
+N	spear	lanza	f
+N	tribute	homenaje	m
+N	pointer	puntero	m
+N	workout	entrenamiento	m
+A	prone	propenso	
+N	needle	aguja	f
+N	modification	modificación	f
+N	banner	pancarta	f
+N	outbreak	brote	m
+A	destructive	destructivo	
+A	indigenous	indígena	
+N	mercy	piedad	f u
+A	underway	en_marcha	e
+N	pier	muelle	m
+V	minimize minimized minimized	minimizar	
+N	socket	enchufe	m
+N	endorsement	respaldo	m
+N	spotlight	reflector	m
+N	handgun	pistola	f
+N	nail	clavo	m
+V	nail nailed nailed	clavar	
+N	illusion	ilusión	f
+A	probable	probable	
+A	profitable	rentable	
+N	observer	observador	m h
+A	unacceptable	inaceptable	
+A	singular	singular	
+A	urgent	urgente	
+N	canon	canon	m u
+N	spam	spam	m u
+N	sensation	sensación	f
+A	anxious	ansioso	e
+V	interfere interfered interfered	interferir	
+ADV	happily	felizmente	
+N	epidemic	epidemia	f
+N	bout	pelea	f
+N	accountability	responsabilidad	f u
+N	disposal	eliminación	f u
+N	medal	medalla	f
+A	grim	sombrío	
+V	transmit transmitted transmitted	transmitir	+
+A	inconsistent	inconsistente	
+N	gesture	gesto	m
+N	incidence	incidencia	f u
+V	contradict contradicted contradicted	contradecir	
+N	tuition	matrícula	f u
+N	dude	tipo	m h
+A	thermal	térmico	
+N	clue	pista	f
+V	unveil unveiled unveiled	revelar	
+N	casualty	víctima	f h
+N	grief	duelo	m u
+N	bundle	paquete	m
+N	portrait	retrato	m
+N	seller	vendedor	m h j
+N	descent	descenso	m
+N	shotgun	escopeta	f
+A	circular	circular	
+N	disappointment	decepción	f
+N	scholarship	beca	f
+N	ancestor	antepasado	m h
+N	accent	acento	m
+N	disproportion	desproporción	f
+N	broadband	banda ancha	f u
+N	cholesterol	colesterol	m u
+N	testosterone	testosterona	f u
+N	miser	tacaño	m h
+N	colony	colonia	f
+N	cricket	críquet	m u
+N	governance	gobernanza	f u
+A	sovereign	soberano	
+N	backer	patrocinador	m h j
+V	redirect redirected redirected	redirigir	
+N	linebacker	apoyador	m h j
+N	certainty	certeza	f u
+ADV	nonetheless	sin embargo	
+N	organizer	organizador	m h j
+A	subjective	subjetivo	
+N	alignment	alineación	f u
+A	unwanted	indeseado	
+N	backlash	críticas	f p u
+N	appreciation	agradecimiento	m u
+A	uncommon	inusual	
+A	delicate	delicado	
+N	bucket	balde	m
+ADV	promptly	de inmediato	
+A	stark	marcado	
+A	interim	interino	
+N	dysfunction	disfunción	f
+N	glimpse	vistazo	m
+A	abrupt	abrupto	
+A	investigative	investigativo	
+N	publicity	publicidad	f u
+N	severity	gravedad	f u
+N	commodity	mercancía	f
+N	lag	retraso	m
+N	bandwidth	ancho de banda	m u
+N	imagery	imágenes	f p u
+N	prosperity	prosperidad	f u
+A	abusive	abusivo	
+N	exemption	exención	f
+N	mesh	malla	f
+V	glow glowed glowed	brillar	
+N	glow	brillo	m u
+N	validity	validez	f u
+N	probation	libertad condicional	f u
+N	addict	adicto	m h j
+A	addicted	adicto	
+A	humble	humilde	
+N	accommodation	alojamiento	m
+A	confined	confinado	e
+N	vest	chaleco	m
+N	timer	temporizador	m
+N	lid	tapa	f
+N	guild	gremio	m
+N	stimulus	estímulo	m
+V	intrigue intrigued intrigued	intrigar	
+A	intriguing	intrigante	
+A	intrigued	intrigado	e
+V	toggle toggled toggled	alternar	
+A	blunt	directo	
+N	coordination	coordinación	f u
+ADV	positively	positivamente	
+A	psychiatric	psiquiátrico	
+V	wipe wiped wiped	limpiar	
+N	wipe	toallita	f
+A	unrelated	ajeno	
+N	legislator	legislador	m h j
+N	critique	crítica	f
+N	meteor	meteoro	m
+N	charm	encanto	m
+A	charming	encantador	
+N	bullshit	mierda	f u
+A	enjoyable	agradable	
+N	deer	venado	m
+A	ignorant	ignorante	
+NAME	Java	Java	
+V	reboot rebooted rebooted	reiniciar	
+LOC	atop	encima de	
+A	tense	tenso	e
+V	bang banged banged	golpear	
+N	cryptocurrency	criptomoneda	f
+N	prejudice	prejuicio	m
+N	sympathy	compasión	f u
+N	router	enrutador	m
+A	renowned	reconocido	
+N	acceleration	aceleración	f u
+N	altitude	altitud	f u
+N	cruise	crucero	m
+N	methodology	metodología	f
+V	coordinate coordinated coordinated	coordinar	
+N	coordinate	coordenada	f
+V	refine refined refined	refinar	
+V	maximize maximized maximized	maximizar	
+N	ambition	ambición	f
+V	chuck chucked chucked	tirar	
+N	username	nombre de usuario	m
+N	dictator	dictador	m h j
+N	siege	asedio	m
+N	jungle	selva	f
+A	unconstitutional	inconstitucional	
+N	thickness	grosor	m u
+N	corridor	pasillo	m
+A	obese	obeso	
+A	aforementioned	mencionado	
+N	cohort	cohorte	f
+ADV	extensively	ampliamente	
+V	spoil spoiled spoiled	arruinar	
+A	spoiled	consentido	
+N	wit	ingenio	m u
+A	exterior	exterior	
+N	exterior	exterior	m
+A	durable	duradero	
+A	atmospheric	atmosférico	
+V	originate originated originated	originar	r
+N	hometown	ciudad natal	f
+N	salvation	salvación	f u
+V	embark embarked embarked	embarcar	r
+N	herb	hierba	f
+N	sodium	sodio	m u
+ADV	sadly	tristemente	
+A	glorious	glorioso	
+V	slam slammed slammed	azotar	+
+V	endure endured endured	soportar	
+N	censorship	censura	f u
+ADV	remarkably	notablemente	
+V	fetch fetched fetched	traer	d
+A	unjust	injusto	
+N	prefix	prefijo	m
+V	cooperate cooperated cooperated	cooperar	
+N	adapter	adaptador	m
+A	surrounding	circundante	
+N	surroundings	alrededores	m p
+A	unstable	inestable	
+A	irregular	irregular	
+N	niche	nicho	m
+N	trunk	cajuela	f
+N	empathy	empatía	f u
+N	crypto	criptomonedas	f p u
+A	informational	informativo	
+N	retention	retención	f u
+N	thesis	tesis	f
+N	boxing	boxeo	m u
+A	unchanged	sin_cambios	e
+N	turnout	participación	f
+N	guardian	guardián	m h j
+N	connector	conector	m
+A	spatial	espacial	
+N	princess	princesa	f h
+A	charitable	benéfico	
+N	entirety	totalidad	f u
+A	superb	magnífico	
+A	governmental	gubernamental	
+V	await awaited awaited	esperar	
+A	definite	definitivo	
+N	kidney	riñón	m b
+N	injustice	injusticia	f
+A	systemic	sistémico	
+N	opener	abridor	m
+N	uranium	uranio	m u
+N	screenshot	captura de pantalla	f
+N	listener	oyente	m h
+A	coordinated	coordinado	
+N	lottery	lotería	f
+N	emergence	surgimiento	m u
+A	several	vario	b
+A	pro	pro_	
+N	fuck	carajo	m
+N	bassist	bajista	m h j
+N	yard	patio	m
+N	dumpster	basurero	m
+N	cracker	galleta salada	f
+N	parking lot	estacionamiento	m
+INTJ	whatever	como sea	
+ADV	sorta	un poco	
+V	post posted posted	publicar	
+V	text texted texted	escribir	d
+V	bake baked baked	hornear	
+V	bark barked barked	ladrar	
+V	fry fried fried	freír	
+V	mow mowed mowed	cortar	
+V	bother bothered bothered	molestar	
+V	babysit babysat babysat	cuidar niños	+
+V	fail failed failed	fallar	
+V	pretend pretended pretended	fingir	c
+V	scare scared scared	asustar	
+V	annoy annoyed annoyed	molestar	
+V	date dated dated	salir	
+V	unpack unpacked unpacked	desempacar	
+V	snore snored snored	roncar	
+V	sweat sweated sweated	sudar	
+V	sneeze sneezed sneezed	estornudar	
+V	tease teased teased	molestar	
+V	freeze froze frozen	congelar	r
+V	boil boiled boiled	hervir	
+V	sew sewed sewn	coser	
+V	knit knitted knitted	tejer	+
+V	rinse rinsed rinsed	enjuagar	
+V	scream screamed screamed	gritar	
+V	whisper whispered whispered	susurrar	
+V	apologize apologized apologized	disculpar	r
+V	google googled googled	buscar	
+V	suggest suggested suggested	sugerir	c
+A	grumpy	gruñón	
+A	lucky	afortunado	
+A	embarrassed	avergonzado	e
+A	embarrassing	vergonzoso	
+A	exhausted	agotado	e
+A	exhausting	agotador	
+A	annoying	molesto	
+A	annoyed	molesto	e
+A	weird	raro	
+A	creepy	espeluznante	
+A	picky	exigente	
+A	cozy	acogedor	
+A	messy	desordenado	
+A	sunny	soleado	e
+A	cloudy	nublado	e
+A	windy	ventoso	
+A	rainy	lluvioso	
+A	humid	húmedo	
+A	chilly	fresco	
+A	freezing	helado	e
+A	fried	frito	
+A	grilled	a_la_parrilla	
+A	roasted	asado	
+A	frozen	congelado	
+A	rude	grosero	
+A	stressed	estresado	e
+A	stressful	estresante	
+A	bored	aburrido	e
+A	lonely	solo	e
+A	spicy	picante	
+A	overrated	sobrevalorado	
+A	underrated	subestimado	
+N	landlady	casera	f h j
+N	roommate	compañero de cuarto	m h j
+N	coworker	compañero de trabajo	m h j
+N	babysitter	niñera	f h j
+N	leftovers	sobras	f p
+N	appointment	cita	f
+N	laundry	ropa	f u
+N	dishwasher	lavaplatos	m
+N	microwave	microondas	m
+N	fridge	refrigerador	m
+N	freezer	congelador	m
+N	oven	horno	m
+N	stove	estufa	f
+N	couch	sofá	m
+N	mattress	colchón	m
+N	pillow	almohada	f
+N	blanket	cobija	f
+N	bill	cuenta	f
+N	flu	gripe	f u
+N	fever	fiebre	f u
+N	cough	tos	f u
+N	allergy	alergia	f
+N	headache	dolor de cabeza	m
+N	stomachache	dolor de estómago	m
+N	toothache	dolor de muelas	m
+N	traffic	tráfico	m u
+N	gas station	gasolinera	f
+N	sidewalk	acera	f
+N	flashlight	linterna	f
+N	charger	cargador	m
+N	headphones	audífonos	m p
+N	selfie	selfie	f
+N	meme	meme	m
+N	wifi	wifi	m u
+N	password	contraseña	f
+N	app	aplicación	f
+N	barbecue	parrillada	f
+N	bbq	parrillada	f
+N	cookout	parrillada	f
+N	hangover	resaca	f
+N	gym	gimnasio	m
+N	playlist	lista de canciones	f
+N	backpack	mochila	f
+N	wallet	billetera	f
+N	purse	bolsa	f
+N	sweater	suéter	m
+N	hoodie	sudadera	f
+N	sneakers	tenis	m p
+N	folks	gente	f u
+N	sunscreen	protector solar	m u
+N	diaper	pañal	m
+N	stroller	carriola	f
+N	toddler	niño pequeño	m h
+N	kindergarten	kínder	m
+N	homework	tarea	f u
+N	quiz	examen	m
+N	recess	recreo	m
+N	cafeteria	cafetería	f
+N	grandkid	nieto	m h
+N	fiancé	prometido	m h
+N	roomie	compañero de cuarto	m h j
+N	barista	barista	m h j
+N	plumber	plomero	m h j
+N	mechanic	mecánico	m h j
+N	electrician	electricista	m h j
+N	therapist	terapeuta	m h j
+N	dentist	dentista	m h j
+N	vet	veterinario	m h j
+INTJ	yep	sí	
+INTJ	yup	sí	
+INTJ	nope	no	
+INTJ	nah	no	
+INTJ	ok	okey	
+INTJ	okay	okey	
+INTJ	wow	guau	
+INTJ	ugh	ay	
+INTJ	oops	ups	
+INTJ	lol	jaja	
+INTJ	haha	jaja	
+INTJ	congrats	felicidades	
+INTJ	congratulations	felicidades	
+INTJ	merry christmas	Feliz Navidad	
+INTJ	happy new year	Feliz Año Nuevo	
+INTJ	happy holidays	Felices fiestas	
+INTJ	good luck	buena suerte	
+INTJ	no worries	no te preocupes	
+INTJ	no problem	no hay problema	
+INTJ	never mind	olvídalo	
+INTJ	nevermind	olvídalo	
+INTJ	for sure	claro que sí	
+INTJ	by the way	por cierto	
+INTJ	btw	por cierto	
+INTJ	honestly	la verdad	
+INTJ	to be honest	la verdad	
+INTJ	tbh	la verdad	
+N	call	llamada	f
+N	walk	caminata	f
+N	run	carrera	f
+N	talk	plática	f
+N	look	mirada	f
+N	change	cambio	m
+N	plan	plan	m
+N	play	obra	f
+N	drive	viaje en carro	m
+N	ride	paseo	m
+N	drink	bebida	f
+N	answer	respuesta	f
+N	visit	visita	f
+N	cut	cortada	f
+N	break	descanso	m
+N	rest	descanso	m u
+N	fight	pelea	f
+N	win	victoria	f
+N	try	intento	m
+N	start	comienzo	m
+N	end	final	m
+N	ending	final	m
+N	stop	parada	f
+N	kiss	beso	m
+N	hug	abrazo	m
+N	smile	sonrisa	f
+N	laugh	risa	f
+N	dream	sueño	m
+N	sleep	sueño	m u
+N	swim	nadada	f
+N	dance	baile	m
+N	cook	cocinero	m h j
+N	paint	pintura	f u
+N	painting	pintura	f
+N	taste	sabor	m
+N	smell	olor	m
+N	sound	sonido	m
+N	touch	toque	m
+N	feeling	sentimiento	m
+N	meeting	reunión	f
+N	order	pedido	m
+N	offer	oferta	f
+N	promise	promesa	f
+N	guess	suposición	f
+N	hope	esperanza	f
+N	wish	deseo	m
+N	love	amor	m
+N	hate	odio	m u
+N	worry	preocupación	f
+N	use	uso	m
+N	turn	turno	m
+N	move	movimiento	m
+N	jump	salto	m
+N	throw	lanzamiento	m
+N	catch	trampa	f
+N	hit	golpe	m
+N	return	regreso	m
+N	search	búsqueda	f
+N	watch	reloj	m
+N	drawing	dibujo	m
+N	building	edificio	m
+N	cleaning	limpieza	f u
+N	reunion	reunión	f
+N	referee	árbitro	m h j
+N	mug	taza	f
+N	cup	taza	f
+N	glass	vaso	m
+N	plate	plato	m
+N	bowl	tazón	m
+N	fork	tenedor	m
+N	spoon	cuchara	f
+N	knife	cuchillo	m
+N	napkin	servilleta	f
+N	pan	sartén	f
+N	pot	olla	f
+N	kettle	tetera	f
+N	toaster	tostadora	f
+N	blender	licuadora	f
+N	coffee maker	cafetera	f
+N	can opener	abrelatas	m
+N	bottle	botella	f
+N	tray	bandeja	f
+N	towel	toalla	f
+N	soap	jabón	m
+N	shampoo	champú	m
+N	toothbrush	cepillo de dientes	m
+N	toothpaste	pasta de dientes	f u
+N	toilet	inodoro	m
+N	toilet paper	papel higiénico	m u
+N	bathtub	tina	f
+N	shower	ducha	f
+N	mirror	espejo	m
+N	razor	rasuradora	f
+N	comb	peine	m
+N	hairbrush	cepillo	m
+N	hair dryer	secadora de pelo	f
+N	washing machine	lavadora	f
+N	washer	lavadora	f
+N	dryer	secadora	f
+N	vacuum cleaner	aspiradora	f
+N	broom	escoba	f
+N	mop	trapeador	m
+N	sponge	esponja	f
+N	trash can	bote de basura	m
+N	trash	basura	f u
+N	garbage	basura	f u
+N	recycling	reciclaje	m u
+N	lamp	lámpara	f
+N	light bulb	foco	m
+N	candle	vela	f
+N	heater	calentador	m
+N	heating	calefacción	f u
+N	heat	calor	m u
+N	fan	ventilador	m
+N	air conditioner	aire acondicionado	m
+N	air conditioning	aire acondicionado	m u
+N	remote control	control remoto	m
+N	tv	tele	f
+N	television	televisión	f
+N	screen	pantalla	f
+N	cable	cable	m
+N	battery	batería	f
+N	sofa	sofá	m
+N	armchair	sillón	m
+N	stool	banco	m
+N	bookshelf	librero	m
+N	sheet	sábana	f
+N	bedroom	habitación	f
+N	living room	sala	f
+N	dining room	comedor	m
+N	attic	ático	m
+N	floor	piso	m
+N	wall	pared	f
+N	roof	techo	m
+N	gate	portón	m
+N	garden	jardín	m
+N	hose	manguera	f
+N	ladder	escalera	f
+N	hammer	martillo	m
+N	screwdriver	destornillador	m
+N	tool	herramienta	f
+N	toolbox	caja de herramientas	f
+N	glue	pegamento	m u
+N	scissors	tijeras	f p
+N	rope	cuerda	f
+N	box	caja	f
+N	bag	bolsa	f
+N	plastic bag	bolsa de plástico	f
+N	peanut	cacahuate	m
+N	peanut butter	mantequilla de maní	f u
+N	almond	almendra	f
+N	nut	nuez	f
+N	raisin	pasa	f
+N	jam	mermelada	f u
+N	jelly	gelatina	f u
+N	honey	miel	f u
+N	syrup	jarabe	m u
+N	cereal	cereal	m u
+N	oatmeal	avena	f u
+N	pancake	panqueque	m
+N	waffle	waffle	m
+N	toast	pan tostado	m u
+N	bagel	bagel	m
+N	donut	dona	f
+N	doughnut	dona	f
+N	muffin	panquecito	m
+N	cookie	galleta	f
+N	brownie	brownie	m
+N	pie	pay	m
+N	candy	dulces	m p u
+N	chocolate	chocolate	m
+N	gum	chicle	m u
+N	popcorn	palomitas	f p u
+N	pretzel	pretzel	m
+N	sauce	salsa	f
+N	ketchup	salsa de tomate	f u
+N	mustard	mostaza	f u
+N	mayo	mayonesa	f u
+N	mayonnaise	mayonesa	f u
+N	vinegar	vinagre	m u
+N	olive oil	aceite de oliva	m u
+N	oil	aceite	m u
+N	flour	harina	f u
+N	spice	especia	f
+N	pepper	pimienta	f u
+N	cinnamon	canela	f u
+N	noodle	fideo	m
+N	spaghetti	espagueti	m u
+N	lasagna	lasaña	f
+N	pasta	pasta	f u
+N	rice	arroz	m u
+N	burrito	burrito	m
+N	taco	taco	m
+N	hot dog	perro caliente	m
+N	hamburger	hamburguesa	f
+N	burger	hamburguesa	f
+N	fries	papas fritas	f p
+N	french fries	papas fritas	f p
+N	meatball	albóndiga	f
+N	turkey	pavo	m
+N	salmon	salmón	m u
+N	tuna	atún	m u
+N	crab	cangrejo	m
+N	lobster	langosta	f
+N	sushi	sushi	m u
+N	soup	sopa	f
+N	salad	ensalada	f
+N	dressing	aderezo	m u
+N	broccoli	brócoli	m u
+N	spinach	espinaca	f u
+N	cabbage	repollo	m
+N	celery	apio	m u
+N	pea	chícharo	m
+N	carrot	zanahoria	f
+N	pumpkin	calabaza	f
+N	zucchini	calabacín	m
+N	ginger	jengibre	m u
+N	lime	limón	m
+N	lemon	limón	m
+N	peach	durazno	m
+N	pear	pera	f
+N	plum	ciruela	f
+N	cherry	cereza	f
+N	watermelon	sandía	f
+N	melon	melón	m
+N	coconut	coco	m
+N	blueberry	arándano	m
+N	raspberry	frambuesa	f
+N	leftover	sobra	f
+N	snack	bocadillo	m
+N	meal	comida	f
+N	dish	plato	m
+N	recipe	receta	f
+N	menu	menú	m
+N	tip	propina	f
+N	receipt	recibo	m
+N	tablecloth	mantel	m
+N	beer	cerveza	f
+N	wine	vino	m u
+N	cocktail	coctel	m
+N	whiskey	whisky	m u
+N	vodka	vodka	m u
+N	soda	refresco	m
+N	juice	jugo	m
+N	lemonade	limonada	f u
+N	ice	hielo	m u
+N	ice cube	cubo de hielo	m
+N	grill	parrilla	f
+N	jeans	jeans	m p
+N	pants	pantalones	m p
+N	leggings	mallas	f p
+N	skirt	falda	f
+N	dress	vestido	m
+N	sock	calcetín	m
+N	boot	bota	f
+N	sandal	sandalia	f
+N	slipper	pantufla	f
+N	high heels	tacones	m p
+N	heels	tacones	m p
+N	bracelet	pulsera	f
+N	necklace	collar	m
+N	earring	arete	m
+N	ring	anillo	m
+N	sunglasses	lentes de sol	m p
+N	swimsuit	traje de baño	m
+N	bathing suit	traje de baño	m
+N	bikini	bikini	m
+N	raincoat	impermeable	m
+N	zipper	cierre	m
+N	button	botón	m
+N	pocket	bolsillo	m
+N	sleeve	manga	f
+N	laundry detergent	detergente	m u
+N	iron	plancha	f
+N	hanger	gancho	m
+N	suitcase	maleta	f
+N	luggage	equipaje	m u
+N	lipstick	lápiz labial	m
+N	perfume	perfume	m
+N	lotion	crema	f u
+N	haircut	corte de pelo	m
+N	earplug	tapón	m
+N	earbuds	audífonos	m p
+N	laptop	computadora portátil	f
+N	keyboard	teclado	m
+N	mouse	ratón	m
+N	printer	impresora	f
+N	tablet	tableta	f
+N	text message	mensaje de texto	m
+N	voicemail	correo de voz	m
+N	group chat	chat grupal	m
+N	chat	chat	m
+N	video call	videollamada	f
+N	zoom call	llamada de Zoom	f
+N	email	correo	m
+N	website	sitio web	m
+N	web page	página web	f
+N	account	cuenta	f
+N	paycheck	cheque	m
+N	salary	sueldo	m
+N	boss	jefe	m h j
+N	colleague	colega	m h j
+N	day off	día libre	m
+N	job interview	entrevista de trabajo	f
+N	interview	entrevista	f
+N	office	oficina	f
+N	desk	escritorio	m
+N	meeting room	sala de reuniones	f
+N	rent	alquiler	m u
+N	neighbor	vecino	m h j
+N	neighborhood	barrio	m
+N	mailbox	buzón	m
+N	package	paquete	m
+N	elevator	elevador	m
+N	stairs	escaleras	f p
+N	stair	escalón	m
+N	doorbell	timbre	m
+N	key	llave	f
+N	lock	cerradura	f
+N	driveway	entrada	f
+N	gas	gasolina	f u
+N	parking spot	estacionamiento	m
+N	parking ticket	multa	f
+N	speeding ticket	multa	f
+N	traffic jam	embotellamiento	m
+N	seat belt	cinturón de seguridad	m
+N	seatbelt	cinturón de seguridad	m
+N	windshield	parabrisas	m
+N	flat tire	llanta ponchada	f
+N	oil change	cambio de aceite	m
+N	driver's license	licencia de conducir	f
+N	road trip	viaje por carretera	m
+N	map	mapa	m
+N	passport	pasaporte	m
+N	boarding pass	pase de abordar	m
+N	airport	aeropuerto	m
+N	layover	escala	f
+N	tent	carpa	f
+N	campfire	fogata	f
+N	sleeping bag	bolsa de dormir	f
+N	hiking trail	sendero	m
+N	trail	sendero	m
+N	pool	piscina	f
+N	hot tub	jacuzzi	m
+N	sunburn	quemadura de sol	f
+N	cold	resfriado	m
+N	sore throat	dolor de garganta	m
+N	throat	garganta	f b
+N	back pain	dolor de espalda	m
+N	pain	dolor	m
+N	bruise	moretón	m
+N	bandage	venda	f
+N	band-aid	curita	f
+N	painkiller	analgésico	m
+N	pill	pastilla	f
+N	prescription	receta	f
+N	checkup	chequeo	m
+N	pharmacy	farmacia	f
+N	nurse	enfermero	m h j
+N	nanny	niñera	f h j
+N	daycare	guardería	f
+N	crib	cuna	f
+N	toy	juguete	m
+N	doll	muñeca	f
+N	board game	juego de mesa	m
+N	video game	videojuego	m
+N	card	tarjeta	f
+N	birthday party	fiesta de cumpleaños	f
+N	birthday card	tarjeta de cumpleaños	f
+N	gift card	tarjeta de regalo	f
+N	cake	pastel	m
+N	surprise	sorpresa	f
+N	anniversary	aniversario	m
+N	wedding	boda	f
+N	wedding dress	vestido de novia	m
+N	bride	novia	f h
+N	groom	novio	m h
+N	honeymoon	luna de miel	f
+N	engagement ring	anillo de compromiso	m
+N	date	cita	f
+N	first date	primera cita	f
+N	best man	padrino	m h
+N	stepmom	madrastra	f h
+N	stepdad	padrastro	m h
+N	stepbrother	hermanastro	m h
+N	stepsister	hermanastra	f h
+N	mother-in-law	suegra	f h
+N	father-in-law	suegro	m h
+N	brother-in-law	cuñado	m h
+N	sister-in-law	cuñada	f h
+N	son-in-law	yerno	m h
+N	daughter-in-law	nuera	f h
+N	in-laws	suegros	m h p
+N	godmother	madrina	f h
+N	godfather	padrino	m h
+N	parrot	loro	m
+N	goldfish	pez dorado	m
+N	hamster	hámster	m
+N	turtle	tortuga	f
+N	frog	rana	f
+N	bee	abeja	f
+N	ant	hormiga	f
+N	fly	mosca	f
+N	cockroach	cucaracha	f
+N	squirrel	ardilla	f
+N	raccoon	mapache	m
+N	cow	vaca	f
+N	pig	cerdo	m
+N	chicken	pollo	m
+N	horse	caballo	m
+N	leash	correa	f
+N	litter box	caja de arena	f
+N	dog food	comida para perros	f u
+N	cat food	comida para gatos	f u
+N	storm	tormenta	f
+N	thunderstorm	tormenta eléctrica	f
+N	rain	lluvia	f u
+N	snow	nieve	f u
+N	snowstorm	tormenta de nieve	f
+N	wind	viento	m
+N	cloud	nube	f
+N	sunset	atardecer	m
+N	sunrise	amanecer	m
+N	weather	clima	m u
+N	heat wave	ola de calor	f
+N	puddle	charco	m
+N	umbrella	paraguas	m
+N	soccer	fútbol	m u
+N	soccer game	partido de fútbol	m
+N	football game	partido de fútbol americano	m
+N	basketball game	partido de básquetbol	m
+N	baseball game	partido de béisbol	m
+N	goal	gol	m
+N	bowling	boliche	m u
+N	yoga	yoga	m u
+N	yoga class	clase de yoga	f
+N	marathon	maratón	m
+N	bike ride	paseo en bicicleta	m
+N	drums	batería	f u i
+N	guitar	guitarra	f i
+N	piano	piano	m i
+N	violin	violín	m i
+N	concert	concierto	m
+N	singer	cantante	m h j
+N	band	banda	f
+N	song	canción	f
+N	series	serie	f
+N	tv show	programa de televisión	m
+N	show	programa	m
+N	season	temporada	f
+N	season finale	final de temporada	m
+N	movie theater	cine	m
+N	movie night	noche de películas	f
+N	line	fila	f
+N	thanksgiving	Día de Acción de Gracias	m u
+N	halloween	Halloween	m u
+N	easter	Pascua	f u
+N	new year's eve	Año Nuevo	m u
+N	christmas	Navidad	f u
+N	christmas eve	Nochebuena	f u
+N	christmas tree	árbol de Navidad	m
+N	valentine's day	Día de San Valentín	m u
+N	mother's day	Día de las Madres	m u
+N	father's day	Día del Padre	m u
+N	health insurance	seguro médico	m u
+N	car insurance	seguro del carro	m u
+N	insurance company	compañía de seguros	f
+N	credit card	tarjeta de crédito	f
+N	debit card	tarjeta de débito	f
+N	bank account	cuenta de banco	f
+N	phone number	número de teléfono	m
+N	phone call	llamada	f
+N	phone bill	cuenta del teléfono	f
+N	electric bill	cuenta de la luz	f
+N	student loan	préstamo estudiantil	m
+N	final exam	examen final	m
+N	high school	preparatoria	f
+N	middle school	secundaria	f
+N	elementary school	primaria	f
+N	grade	calificación	f
+N	roller coaster	montaña rusa	f
+N	amusement park	parque de diversiones	m
+N	zoo	zoológico	m
+N	aquarium	acuario	m
+N	grocery store	supermercado	m
+N	supermarket	supermercado	m
+N	bakery	panadería	f
+N	butcher	carnicero	m h j
+N	coffee shop	cafetería	f
+N	ice cream	helado	m
+N	food truck	camión de comida	m
+N	farm	granja	f
+N	barn	granero	m
+N	bonfire	fogata	f
+N	ashtray	cenicero	m
+N	notebook	cuaderno	m
+N	pencil	lápiz	m
+N	pen	pluma	f
+N	envelope	sobre	m
+N	stamp	estampilla	f
+N	stapler	engrapadora	f
+N	joke	chiste	m
+N	prank	broma	f
+N	gossip	chisme	m u
+N	secret	secreto	m
+N	lie	mentira	f
+N	truth	verdad	f
+N	opinion	opinión	f
+N	advice	consejo	m u
+N	mistake	error	m
+N	noise	ruido	m
+N	nap	siesta	f
+N	vegetarian	vegetariano	m h j
+N	vegan	vegano	m h j
+N	plane ticket	boleto de avión	m
+N	ticket	boleto	m
+N	seat	asiento	m
+N	aisle	pasillo	m
+N	crowd	multitud	f
+N	stadium	estadio	m
+N	half	mitad	f
+N	dozen	docena	f
+N	couple	pareja	f
+N	pair	par	m
+N	piece	pedazo	m
+N	slice	rebanada	f
+N	bit	poco	m
+N	stomach ache	dolor de estómago	m
+N	tooth	diente	m b
+N	wisdom tooth	muela del juicio	f
+N	meds	medicinas	f p
+N	medicine	medicina	f
+N	crutch	muleta	f
+N	wheelchair	silla de ruedas	f
+N	ambulance	ambulancia	f
+N	emergency room	sala de emergencias	f
+N	waiting room	sala de espera	f
+N	blood test	análisis de sangre	m
+N	blood pressure	presión	f u
+N	heart attack	ataque al corazón	m
+A	relieved	aliviado	e
+A	overpriced	caro	
+A	terrible	terrible	
+A	awful	horrible	
+A	amazing	increíble	
+A	gorgeous	hermoso	
+A	cute	lindo	
+A	adorable	adorable	
+A	ugly	feo	
+A	smart	inteligente	
+A	silly	tonto	
+A	stupid	estúpido	
+A	clever	listo	
+A	shy	tímido	
+A	outgoing	extrovertido	
+A	moody	malhumorado	
+A	jealous	celoso	e
+A	proud	orgulloso	e
+A	nervous	nervioso	e
+A	worried	preocupado	e
+A	scared	asustado	e
+A	surprised	sorprendido	e
+A	surprising	sorprendente	
+A	confused	confundido	e
+A	confusing	confuso	
+A	disappointed	decepcionado	e
+A	excited	emocionado	e
+A	exciting	emocionante	
+A	tired	cansado	e
+A	sleepy	somnoliento	e
+A	awake	despierto	e
+A	asleep	dormido	e
+A	drunk	borracho	e
+A	sober	sobrio	e
+A	pregnant	embarazada	e
+A	sick	enfermo	e
+A	ill	enfermo	e
+A	dizzy	mareado	e
+A	injured	herido	e
+A	allergic	alérgico	
+A	vegetarian	vegetariano	
+A	vegan	vegano	
+A	gluten-free	sin_gluten	
+A	salty	salado	e
+A	sour	agrio	e
+A	bitter	amargo	
+A	sweet	dulce	
+A	tasty	rico	e
+A	delicious	delicioso	e
+A	yummy	rico	e
+A	raw	crudo	e
+A	burnt	quemado	e
+A	stale	viejo	e
+A	ripe	maduro	e
+A	rotten	podrido	e
+A	fresh	fresco	
+A	homemade	casero	
+A	leftover	sobrante	
+A	canned	enlatado	
+A	baked	al_horno	
+A	wet	mojado	e
+A	dry	seco	e
+A	soaked	empapado	e
+A	dirty	sucio	e
+A	clean	limpio	e
+A	tidy	ordenado	e
+A	dusty	polvoriento	e
+A	sticky	pegajoso	e
+A	slippery	resbaloso	e
+A	sharp	afilado	e
+A	broken	roto	e
+A	loose	flojo	e
+A	tight	apretado	e
+A	crowded	lleno	e
+A	packed	lleno	e
+A	noisy	ruidoso	
+A	loud	ruidoso	
+A	quiet	tranquilo	
+A	dark	oscuro	e
+A	bright	brillante	
+A	stormy	tormentoso	
+A	snowy	nevado	e
+A	foggy	nublado	e
+A	icy	helado	e
+A	warm	cálido	
+A	cool	fresco	
+A	boiling	hirviendo_	e
+A	hot	caliente	e
+A	expensive	caro	
+A	cheap	barato	
+A	delayed	retrasado	e
+A	canceled	cancelado	e
+A	cancelled	cancelado	e
+A	sold out	agotado	e
+A	running late	retrasado	e
+A	available	disponible	e
+A	ready	listo	e
+A	done	listo	e
+A	finished	terminado	e
+A	single	soltero	e
+A	married	casado	e
+A	dead	muerto	e
+A	popular	popular	
+A	famous	famoso	
+A	favorite	favorito	
+A	whole	entero	
+A	extra	extra	
+A	used	usado	
+A	brand new	nuevo	
+A	second-hand	de_segunda_mano	
+A	old-fashioned	anticuado	
+A	fancy	elegante	
+A	comfy	cómodo	
+A	uncomfortable	incómodo	
+A	heavy	pesado	
+A	light	ligero	
+A	thick	grueso	
+A	thin	delgado	
+A	skinny	flaco	
+A	fat	gordo	
+A	chubby	gordito	
+A	bald	calvo	
+A	blond	rubio	
+A	blonde	rubio	
+A	curly	rizado	
+A	straight	recto	
+A	healthy	saludable	
+A	unhealthy	poco_saludable	
+A	healthier	más saludable	
+A	honest	honesto	
+A	dishonest	deshonesto	
+A	polite	educado	
+A	friendly	amable	
+A	unfriendly	antipático	
+A	mean	malo	
+A	kind	amable	
+A	generous	generoso	
+A	lazy	perezoso	
+A	hardworking	trabajador	
+A	irresponsible	irresponsable	
+A	clumsy	torpe	
+A	careful	cuidadoso	
+A	careless	descuidado	
+A	patient	paciente	
+A	impatient	impaciente	
+A	stubborn	terco	
+A	bossy	mandón	
+A	nosy	metiche	
+A	boring	aburrido	
+A	fun	divertido	
+A	funny	gracioso	
+A	funniest	más gracioso	
+A	interesting	interesante	
+A	scary	aterrador	
+A	sad	triste	e
+A	upset	molesto	e
+A	mad	enojado	e
+A	angry	enojado	e
+A	glad	contento	e
+A	grateful	agradecido	e
+A	thankful	agradecido	e
+A	busy	ocupado	e
+A	free	libre	
+A	broke	sin_dinero	e
+A	rich	rico	
+A	poor	pobre	
+A	close	cercano	
+A	far away	lejano	
+A	plastic	de_plástico	
+A	wooden	de_madera	
+A	electric	eléctrico	
+A	waterproof	impermeable	
+A	double	doble	
+A	bigger	más grande	
+A	smaller	más pequeño	
+A	cuter	más lindo	
+A	taller	más alto	
+A	shorter	más corto	
+A	longer	más largo	
+A	older	mayor	
+A	younger	menor	
+A	easier	más fácil	
+A	harder	más difícil	
+A	faster	más rápido	
+A	slower	más lento	
+A	cheaper	más barato	
+A	louder	más ruidoso	
+A	quieter	más tranquilo	
+A	happier	más feliz	e
+A	better looking	más guapo	
+A	hotter	más caliente	e
+A	colder	más frío	e
+A	warmer	más cálido	
+A	earlier	más temprano	
+A	closer	más cercano	
+A	stronger	más fuerte	
+A	heavier	más pesado	
+A	lighter	más ligero	
+A	safer	más seguro	
+A	newer	más nuevo	
+A	nicer	más bonito	
+A	prettier	más bonito	
+A	smarter	más inteligente	
+A	richer	más rico	
+A	busier	más ocupado	e
+A	worst	peor	
+A	best	mejor	
+A	newest	más nuevo	
+A	youngest	menor	
+A	fastest	más rápido	
+A	hottest	más caliente	
+A	coldest	más frío	
+A	hardest	más difícil	
+A	easiest	más fácil	
+A	biggest	más grande	
+V	feed fed fed	alimentar	
+V	lie lied lied	mentir	d
+V	chew chewed chewed	masticar	
+V	swallow swallowed swallowed	tragar	
+V	peel peeled peeled	pelar	
+V	slice sliced sliced	cortar	
+V	grill grilled grilled	asar	
+V	roast roasted roasted	asar	
+V	heat heated heated	calentar	
+V	microwave microwaved microwaved	calentar	
+V	mop mopped mopped	trapear	+
+V	iron ironed ironed	planchar	
+V	dust dusted dusted	sacudir	
+V	water watered watered	regar	
+V	decorate decorated decorated	decorar	
+V	recycle recycled recycled	reciclar	
+V	delay delayed delayed	retrasar	
+V	reschedule rescheduled rescheduled	reprogramar	
+V	schedule scheduled scheduled	programar	
+V	oversleep overslept overslept	dormir de más	
+V	overthink overthought overthought	pensar demasiado	
+V	call called called	llamar	
+V	facetime facetimed facetimed	llamar	
+V	charge charged charged	cobrar	d
+V	recharge recharged recharged	recargar	
+V	tip tipped tipped	dar propina	d +
+V	gossip gossiped gossiped	chismear	
+V	flirt flirted flirted	coquetear	
+V	brag bragged bragged	presumir	+
+V	nag nagged nagged	molestar	+
+V	hurry hurried hurried	apurar	r
+V	trip tripped tripped	tropezar	r +
+V	itch itched itched	picar	
+V	tan tanned tanned	broncear	r +
+V	dye dyed dyed	teñir	
+V	braid braided braided	trenzar	
+V	pee peed peed	orinar	
+V	yawn yawned yawned	bostezar	
+V	crawl crawled crawled	gatear	
+V	hop hopped hopped	saltar	+
+V	end ended ended	terminar	
+V	last lasted lasted	durar	
+V	own owned owned	tener	w
+V	name named named	llamar	
+V	relax relaxed relaxed	relajar	r
+V	meow meowed meowed	maullar	
+V	pet petted petted	acariciar	+
+V	train trained trained	entrenar	
+V	mind minded minded	importar	
+V	laugh laughed laughed	reír	r
+V	dress dressed dressed	vestir	r
+V	joke joked joked	bromear	
+V	kid kidded kidded	bromear	+
+V	owe owed owed	deber	d
+V	wait waited waited	esperar	
+ADV	justo	justo	
+ADV	super	súper	
+ADV	pretty much	más o menos	
+ADV	kind of	un poco	
+ADV	sort of	un poco	
+ADV	for the first time	por primera vez	
+ADV	the first time	la primera vez	
+ADV	this time	esta vez	
+ADV	that time	esa vez	
+ADV	last time	la última vez	
+ADV	the last time	la última vez	
+ADV	next time	la próxima vez	
+ADV	the next time	la próxima vez	
+ADV	one more time	una vez más	
+ADV	a second time	otra vez	
+ADV	so many times	tantas veces	
+ADV	a few times	unas veces	
+ADV	a couple of times	un par de veces	
+ADV	a million times	mil veces	
+ADV	as usual	como siempre	
+ADV	at least	al menos	
+ADV	at most	como mucho	
+ADV	after all	después de todo	
+ADV	for nothing	para nada	
+ADV	on purpose	a propósito	
+ADV	by accident	sin querer	
+ADV	by mistake	por error	
+ADV	for a while	por un rato	
+ADV	a while	un rato	
+ADV	in a while	en un rato	
+ADV	a while ago	hace un rato	
+ADV	a long time ago	hace mucho tiempo	
+ADV	until late	hasta tarde	
+ADV	until dark	hasta el anochecer	
+ADV	long	mucho tiempo	
+ADV	longer	más tiempo	
+ADV	any longer	más tiempo	
+ADV	that long	tanto tiempo	
+ADV	that much	tanto	
+ADV	this much	tanto	
+ADV	way too much	demasiado	
+ADV	more or less	más o menos	
+ADV	from time to time	de vez en cuando	
+ADV	once in a while	de vez en cuando	
+ADV	every single day	todos los días	
+ADV	every other day	un día sí y un día no	
+ADV	all weekend	todo el fin de semana	
+ADV	all summer	todo el verano	
+ADV	all day long	todo el día	
+ADV	the whole time	todo el tiempo	
+ADV	the whole day	todo el día	
+ADV	the whole night	toda la noche	
+ADV	the whole week	toda la semana	
+ADV	the whole weekend	todo el fin de semana	
+ADV	all by myself	yo solo	
+ADV	for real	en serio	
+ADV	no matter what	pase lo que pase	
+ADV	in general	en general	
+ADV	in person	en persona	
+ADV	in public	en público	
+ADV	in private	en privado	
+ADV	in advance	por adelantado	
+ADV	ahead of time	con anticipación	
+ADV	at the last minute	a última hora	
+ADV	last minute	a última hora	
+ADV	in a row	seguidos	
+ADV	right after that	justo después	
+ADV	the night before	la noche anterior	
+ADV	the day before	el día anterior	
+ADV	the next day	al día siguiente	
+ADV	the next morning	a la mañana siguiente	
+ADV	that day	ese día	
+ADV	that night	esa noche	
+ADV	that morning	esa mañana	
+ADV	the day before yesterday	anteayer	
+ADV	these days	estos días	
+ADV	nowadays	hoy en día	
+ADV	tomorrow evening	mañana por la noche	
+ADV	yesterday evening	ayer por la noche	
+ADV	this week	esta semana	
+ADV	later today	hoy más tarde	
+ADV	later tonight	más tarde esta noche	
+ADV	early tomorrow	mañana temprano	
+ADV	tomorrow at noon	mañana al mediodía	
+ADV	late at night	tarde en la noche	
+ADV	in the middle of the night	en medio de la noche	
+ADV	first thing in the morning	a primera hora	
+ADV	on my way home	de camino a casa	
+ADV	on your way home	de camino a casa	
+ADV	on his way home	de camino a casa	
+ADV	on her way home	de camino a casa	
+ADV	on the way home	de camino a casa	
+ADV	on our way home	de camino a casa	
+ADV	on the way to work	de camino al trabajo	
+ADV	on the way back	de regreso	
+ADV	on the way here	en el camino	
+ADV	back home	de vuelta a casa	
+ADV	back and forth	de un lado a otro	
+ADV	out loud	en voz alta	
+ADV	by heart	de memoria	
+ADV	in a good way	para bien	
+ADV	way more	mucho más	
+ADV	even more	aún más	
+ADV	a lot more	mucho más	
+ADV	much more	mucho más	
+ADV	a little more	un poco más	
+ADV	a bit more	un poco más	
+ADV	no longer	ya no	
+ADV	either way	de cualquier manera	
+ADV	in that case	en ese caso	
+ADV	that way	así	
+ADV	this way	así	
+ADV	that far	tan lejos	
+ADV	somewhere else	en otro lugar	
+ADV	anywhere else	en otro lugar	
+ADV	nowhere else	en ningún otro lugar	
+ADV	over here	aquí	
+ADV	up there	allá arriba	
+ADV	down there	allá abajo	
+ADV	out there	ahí afuera	
+ADV	in there	ahí adentro	
+ADV	in here	aquí adentro	
+ADV	to bed	a la cama	
+ADV	for work	por trabajo	
+ADV	for fun	por diversión	
+ADV	for sure	seguro	
+ADV	for good	para siempre	
+ADV	for life	de por vida	
+ADV	for once	por una vez	
+ADV	for a second	por un segundo	
+ADV	for a minute	por un minuto	
+ADV	a second	un segundo	
+ADV	right there	justo ahí	
+ADV	right here	aquí mismo	
+ADV	on thursday night	el jueves por la noche	
+ADV	on friday morning	el viernes por la mañana	
+ADV	on saturday morning	el sábado por la mañana	
+ADV	on sunday morning	el domingo por la mañana	
+ADV	on sunday night	el domingo por la noche	
+ADV	thursday night	el jueves por la noche	
+ADV	at christmas	en Navidad	
+ADV	for christmas	para Navidad	
+ADV	on christmas	en Navidad	
+ADV	for thanksgiving	para el Día de Acción de Gracias	
+ADV	on thanksgiving	el Día de Acción de Gracias	
+ADV	over the weekend	el fin de semana	
+ADV	over the summer	en el verano	
+ADV	in the summer	en el verano	
+ADV	in the winter	en el invierno	
+ADV	in the spring	en la primavera	
+ADV	in the fall	en el otoño	
+ADV	two days ago	hace dos días	
+ADV	the week after	la semana siguiente	
+ADV	by then	para entonces	
+ADV	since then	desde entonces	
+ADV	ever since	desde entonces	
+ADV	until then	hasta entonces	
+ADV	till then	hasta entonces	
+ADV	just in case	por si acaso	
+ADV	on my own	solo	
+ADV	on your own	solo	
+ADV	on his own	solo	
+ADV	on her own	sola	
+ADV	on their own	solos	
+ADV	by himself	solo	
+ADV	by herself	sola	
+ADV	by themselves	solos	
+ADV	by ourselves	solos	
+ADV	as a joke	en broma	
+ADV	as always	como siempre	
+ADV	as soon as i can	en cuanto pueda	
+ADV	as soon as you can	en cuanto puedas	
+ADV	to be fair	a decir verdad	
+ADV	for example	por ejemplo	
+ADV	in fact	de hecho	
+ADV	no wonder	con razón	
+ADV	after that	después de eso	
+ADV	before that	antes de eso	
+ADV	besides	además	
+ADV	also	también	
+ADV	too bad	qué lástima	
+ADV	instead	en cambio	
+ADV	around here	por aquí	
+ADV	around there	por allá	
+ADV	all over the place	por todas partes	
+ADV	all over	por todas partes	
+ADV	hard	duro	
+LOC	in a bad mood	de mal humor	
+LOC	in a good mood	de buen humor	
+LOC	on a diet	a dieta	
+LOC	on hold	en espera	
+LOC	on my way	en camino	
+LOC	on his way	en camino	
+LOC	on her way	en camino	
+LOC	on our way	en camino	
+LOC	on their way	en camino	
+LOC	down the hall	al fondo del pasillo	
+LOC	at the end of the hall	al fondo del pasillo	
+LOC	up the street	calle arriba	
+LOC	at the gym	en el gimnasio	
+LOC	in line	en la fila	
+LOC	in trouble	en problemas	
+LOC	in pain	con dolor	
+LOC	in shock	en shock	
+LOC	in charge of	a cargo de	
+LOC	in charge	a cargo	
+LOC	on fire	en llamas	
+LOC	on the phone	al teléfono	
+LOC	on the line	en la línea	
+LOC	on the bus	en el autobús	
+LOC	on the train	en el tren	
+LOC	on the plane	en el avión	
+LOC	on a trip	de viaje	
+LOC	on a date	en una cita	
+LOC	on sale	en oferta	
+LOC	on strike	en huelga	
+LOC	on break	en descanso	
+LOC	on my own	solo	
+LOC	in the shower	en la ducha	
+LOC	in the hospital	en el hospital	
+LOC	in college	en la universidad	
+LOC	in high school	en la preparatoria	
+LOC	in class	en clase	
+LOC	in jail	en la cárcel	
+LOC	in prison	en la cárcel	
+LOC	in church	en la iglesia	
+LOC	out of town	fuera de la ciudad	
+LOC	out of control	fuera de control	
+LOC	out of the house	fuera de casa	
+LOC	at my place	en mi casa	
+LOC	at your place	en tu casa	
+LOC	at his place	en su casa	
+LOC	at her place	en su casa	
+LOC	at their place	en su casa	
+LOC	at our place	en nuestra casa	
+LOC	at my house	en mi casa	
+LOC	at your house	en tu casa	
+LOC	at the office	en la oficina	
+LOC	at lunch	almorzando	
+LOC	at the door	en la puerta	
+LOC	at the table	en la mesa	
+LOC	at the dinner table	en la mesa	
+LOC	at peace	en paz	
+LOC	at risk	en riesgo	
+LOC	by the door	al lado de la puerta	
+LOC	by the window	al lado de la ventana	
+LOC	everywhere	en todas partes	
+LOC	everywhere else	en todas partes	
+LOC	all set	listo	
+LOC	up to date	al día	
+LOC	up to you	a tu elección	
+LOC	on tv	en la tele	
+LOC	on television	en la televisión	
+LOC	on the internet	en internet	
+LOC	on youtube	en YouTube	
+LOC	on instagram	en Instagram	
+LOC	on facebook	en Facebook	
+LOC	on tiktok	en TikTok	
+LOC	on netflix	en Netflix	
+LOC	on twitter	en Twitter	
+LOC	on the news	en las noticias	
+LOC	on the radio	en la radio	
+LOC	on the couch	en el sofá	
+LOC	halfway there	a mitad de camino	
+LOC	almost there	por llegar	
+LOC	almost done	casi listo	
+LOC	about to	a punto de	
+LOC	downtown	en el centro	
+PREP	instead of	en lugar de	
+PREP	out of	de	
+PREP	right before	justo antes de	
+PREP	right after	justo después de	
+PREP	as for	en cuanto a	
+PREP	except for	excepto	
+PREP	thanks to	gracias a	
+PREP	due to	debido a	
+PREP	all over	por todo	
+PREP	all around	por todo	
+PREP	along with	junto con	
+PREP	apart from	aparte de	
+PREP	other than	aparte de	
+PREP	rather than	en vez de	
+PREP	off	de	
+PREP	outside of	fuera de	
+PREP	as well as	así como	
+PREP	compared to	comparado con	
+PREP	by the end of	para el final de	
+PREP	at the beginning of	al principio de	
+PREP	for the rest of	por el resto de	
+PREP	such as	como	
+CONJ	even though	aunque	
+CONJ	even if	aunque	
+CONJ	even when	incluso cuando	
+CONJ	as soon as	en cuanto	
+CONJ	as long as	siempre que	
+CONJ	in case	por si	
+CONJ	so that	para que	
+CONJ	every time	cada vez que	
+CONJ	by the time	para cuando	
+CONJ	now that	ahora que	
+CONJ	as if	como si	
+CONJ	as though	como si	
+CONJ	cuz	porque	
+CONJ	'cause	porque	
+CONJ	cos	porque	
+CONJ	bc	porque	
+CONJ	except that	excepto que	
+CONJ	the thing is	la cosa es que	
+CONJ	it turns out	resulta que	
+CONJ	it turns out that	resulta que	
+CONJ	turns out	resulta que	
+CONJ	it looks like	parece que	
+CONJ	it seems like	parece que	
+CONJ	it seems that	parece que	
+CONJ	it feels like	siento que	
+CONJ	looks like	parece que	
+INTJ	hold on	espera	
+INTJ	hang on	espera	
+INTJ	come on	vamos	
+INTJ	no way	no puede ser	
+INTJ	what's going on	qué está pasando	
+INTJ	what is going on	qué está pasando	
+INTJ	how's it going	cómo te va	
+INTJ	how is it going	cómo te va	
+INTJ	how's everything	cómo va todo	
+INTJ	how have you been	cómo has estado	
+INTJ	how did it go	cómo te fue	
+INTJ	long time no see	cuánto tiempo sin verte	
+INTJ	i'll be right back	ahora vuelvo	
+INTJ	be right back	ahora vuelvo	
+INTJ	be! right back	ahora vuelvo	
+INTJ	brb	ahora vuelvo	
+INTJ	i'll be right there	ya voy	
+INTJ	i'm on my way	voy en camino	
+INTJ	good idea	buena idea	
+INTJ	sounds good	me parece bien	
+INTJ	sounds great	me parece genial	
+INTJ	that sounds good	me parece bien	
+INTJ	that sounds great	me parece genial	
+INTJ	good job	buen trabajo	
+INTJ	great job	buen trabajo	
+INTJ	nice job	buen trabajo	
+INTJ	nice work	buen trabajo	
+INTJ	my bad	fue mi culpa	
+INTJ	my fault	fue mi culpa	
+INTJ	it's my fault	es mi culpa	
+INTJ	it's not my fault	no es mi culpa	
+INTJ	it's up to you	tú decides	
+INTJ	it depends	depende	
+INTJ	that depends	depende	
+INTJ	i have no idea	no tengo idea	
+INTJ	no idea	no tengo idea	
+INTJ	i'm kidding	es broma	
+INTJ	just kidding	es broma	
+INTJ	i'm just kidding	es broma	
+INTJ	are you kidding	estás bromeando	
+INTJ	are you serious	en serio	
+INTJ	same here	yo también	
+INTJ	me neither	yo tampoco	
+INTJ	i agree	estoy de acuerdo	
+INTJ	you're right	tienes razón	
+INTJ	that's right	así es	
+INTJ	that's true	es verdad	
+INTJ	that's fine	está bien	
+INTJ	it's fine	está bien	
+INTJ	that's it	eso es todo	
+INTJ	that's all	eso es todo	
+INTJ	that's enough	ya basta	
+INTJ	that's life	así es la vida	
+INTJ	that's crazy	qué locura	
+INTJ	that's so funny	qué chistoso	
+INTJ	that's awesome	qué genial	
+INTJ	that's great	qué bueno	
+INTJ	that's too bad	qué lástima	
+INTJ	that's a shame	qué lástima	
+INTJ	oh my god	Dios mío	
+INTJ	omg	Dios mío	
+INTJ	oh no	ay, no	
+INTJ	oh well	bueno	
+INTJ	no kidding	en serio	
+INTJ	what a day	qué día	
+INTJ	what a mess	qué desastre	
+INTJ	what a surprise	qué sorpresa	
+INTJ	what a shame	qué lástima	
+INTJ	guess what	adivina qué	
+INTJ	you know what	sabes qué	
+INTJ	let me see	déjame ver	
+INTJ	let me think	déjame pensar	
+INTJ	let! me check	déjame revisar	
+INTJ	take your time	tómate tu tiempo	
+INTJ	take it easy	tómalo con calma	
+INTJ	make yourself at home	estás en tu casa	
+INTJ	mind your own business	no te metas	
+INTJ	get out of here	vete de aquí	
+INTJ	be! careful	ten cuidado	
+INTJ	be! patient	ten paciencia	
+INTJ	be! good	pórtate bien	
+INTJ	stay safe	cuídate	
+INTJ	safe travels	buen viaje	
+INTJ	have! a safe trip	buen viaje	
+INTJ	have! a great day	que tengas un gran día	
+INTJ	have! a great weekend	que tengas un buen fin de semana	
+INTJ	have! a good weekend	que tengas un buen fin de semana	
+INTJ	have! a nice weekend	que tengas un buen fin de semana	
+INTJ	have! a good night	que tengas buena noche	
+INTJ	have! a good one	que te vaya bien	
+INTJ	sleep well	que duermas bien	
+INTJ	sweet dreams	dulces sueños	
+INTJ	get well	que te mejores	
+INTJ	good to see you	qué gusto verte	
+INTJ	nice to see you	qué gusto verte	
+INTJ	great to see you	qué gusto verte	
+INTJ	i miss you	te extraño	
+INTJ	i love you	te amo	
+INTJ	i love you too	yo también te amo	
+INTJ	love you	te quiero	
+INTJ	i missed you	te extrañé	
+INTJ	i can't wait	no puedo esperar	
+INTJ	can't wait	no puedo esperar	
+INTJ	i can't help it	no puedo evitarlo	
+INTJ	who cares	a quién le importa	
+INTJ	i don't care	no me importa	
+INTJ	i don't mind	no me importa	
+INTJ	nobody cares	a nadie le importa	
+INTJ	no one cares	a nadie le importa	
+INTJ	so what	y qué	
+INTJ	why not	por qué no	
+INTJ	what for	para qué	
+INTJ	how come	por qué	
+INTJ	what the hell	qué diablos	
+INTJ	what the heck	qué rayos	
+INTJ	the usual	lo de siempre	
+INTJ	long story short	en resumen	
+INTJ	long story	es una larga historia	
+INTJ	to make a long story short	en resumen	
+INTJ	if you don't mind	si no te importa	
+INTJ	if that's okay	si está bien	
+INTJ	if possible	si es posible	
+INTJ	whatever you want	lo que quieras	
+INTJ	as you wish	como quieras	
+INTJ	good point	buen punto	
+INTJ	fair enough	me parece justo	
+INTJ	alright	está bien	
+INTJ	hey there	hola	
+INTJ	hi there	hola	
+INTJ	good for you	qué bien	
+INTJ	lucky you	qué suerte	
+INTJ	poor thing	pobrecito	
+INTJ	my pleasure	con gusto	
+INTJ	don't mention it	de nada	
+INTJ	no need	no hace falta	
+INTJ	it's a deal	trato hecho	
+INTJ	it's been a while	ha pasado tiempo	
+INTJ	it's been a long time	ha pasado mucho tiempo	
+INTJ	it's been so long	ha pasado tanto tiempo	
+INTJ	it's getting late	se está haciendo tarde	
+INTJ	it's getting dark	está oscureciendo	
+INTJ	it's getting cold	está haciendo frío	
+INTJ	it was getting late	se estaba haciendo tarde	
+INTJ	it was getting dark	estaba oscureciendo	
+INTJ	it gets cold	hace frío	
+INTJ	it gets hot	hace calor	
+INTJ	it gets dark	oscurece	
+INTJ	it looks like rain	parece que va a llover	
+INTJ	we're almost there	ya casi llegamos	
+INTJ	are we there yet	ya casi llegamos	
+INTJ	is it far	está lejos	
+INTJ	the weather is nice	hace buen tiempo	
+INTJ	the weather's nice	hace buen tiempo	
+INTJ	the weather is bad	hace mal tiempo	
+INTJ	the weather was nice	hizo buen tiempo	
+INTJ	the weather was terrible	hizo muy mal tiempo	
+INTJ	the weather is great	hace muy buen tiempo	
+INTJ	the weather's great	hace muy buen tiempo	
+INTJ	it's supposed to rain	se supone que va a llover	
+INTJ	it's not a big deal	no es para tanto	
+INTJ	no big deal	no es para tanto	
+INTJ	it's no big deal	no es para tanto	
+INTJ	what's for dinner	qué hay de cena	
+INTJ	what's for lunch	qué hay de almuerzo	
+INTJ	is that okay	está bien	
+INTJ	is that ok	está bien	
+INTJ	is it okay	está bien	
+INTJ	is this seat taken	está ocupado este asiento	
+INTJ	is it just me	soy solo yo	
+INTJ	what's new	qué hay de nuevo	
+INTJ	how much is it	cuánto cuesta	
+INTJ	how much is this	cuánto cuesta esto	

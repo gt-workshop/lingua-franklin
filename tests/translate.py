@@ -7,14 +7,14 @@ class Font:
         from fontTools.ttLib import TTFont
         f = TTFont(path); s.order = f.getGlyphOrder(); s.ch = {}
         for c, n in sorted(f.getBestCmap().items(), reverse=True): s.ch[n] = chr(c)
-        s.font = hb.Font(hb.Face(hb.Blob.from_file_path(path))); s.names = {}
+        s.font = hb.Font(hb.Face(hb.Blob.from_file_path(path))); s.names = []
         if os.path.exists(R + '/proofs/tokens.json'): s.names = json.load(open(R + '/proofs/tokens.json'))
     def text(s, t, trace=False):
         b = hb.Buffer(); b.add_str(t); b.guess_segment_properties(); last = [None]
         if trace:
             def msg(m):
                 if m.startswith('end lookup'):
-                    x = [s.names.get(s.order[i.codepoint], s.ch.get(s.order[i.codepoint], '?')) for i in b.glyph_infos]; x = ' '.join(w for w in x if w not in ('drop', 'pa0', 'ds0', 'av0', 'as1', 'as2', 'cd0', 'cs0', 'ns0', 'sl0', 'su0', 'px0', 'cap') or '-tt' in sys.argv)
+                    x = [(s.names[i.codepoint] or s.ch.get(s.order[i.codepoint], '?')) for i in b.glyph_infos]; x = ' '.join(w for w in x if w not in ('drop', 'pa0', 'ds0', 'av0', 'as1', 'as2', 'cd0', 'cs0', 'ns0', 'sl0', 'su0', 'px0', 'cap') or '-tt' in sys.argv)
                     if x != last[0]: print(m.split()[2], x); last[0] = x
                 return True
             b.set_message_func(msg)

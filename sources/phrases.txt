@@ -1,0 +1,260 @@
+# English phrase ; Spanish verb (! reflexive, @ takes me, te, le) and its fixed words ; what follows. A * means an object can stand inside: let him down.
+run out of ; quedar! ; =sin
+break up with ; terminar ; con
+break up ; terminar ;
+show up ; llegar ;
+go up ; subir ;
+go down ; bajar ;
+come up with ; inventar ;
+come up ; surgir ;
+figure out ; resolver ;
+hang out with ; pasar el rato ; con
+hang out ; pasar el rato ;
+give in ; ceder ;
+put off ; posponer ;
+put together ; armar ;
+put up with ; aguantar ;
+turn out ; resultar ;
+turn into ; convertir! ; en
+get along with ; llevar bien! ; con
+get along ; llevar bien! ;
+get over ; superar ;
+get off work ; salir ; =del_trabajo
+get out of ; salir ; de
+get in ; subir! ;
+get out ; salir ;
+get rid of ; deshacer! ; de
+get used to ; acostumbrar! ; a
+get dressed ; vestir ;
+get sick ; enfermar! ;
+get tired of ; cansar! ; de
+get tired ; cansar! ;
+get bored ; aburrir! ;
+get angry ; enojar! ;
+get mad at ; enojar! ; con
+get mad ; enojar! ;
+get upset ; molestar! ;
+get hurt ; lastimar! ;
+get home ; llegar ; =a_casa
+get here ; llegar ;
+get there ; llegar ;
+get better ; mejorar ;
+get worse ; empeorar ;
+get divorced ; divorciar ;
+get engaged ; comprometer! ;
+get paid ; cobrar ;
+get fired ; quedar sin trabajo! ;
+get drunk ; emborrachar! ;
+get together ; reunir! ;
+get into ; entrar ; en
+get lost ; perder! ;
+get scared ; asustar! ;
+get excited ; emocionar! ;
+get nervous ; poner nervioso! ;
+get stuck ; quedar atascado! ;
+get started ; empezar ;
+get some rest ; descansar ;
+get some sleep ; dormir ;
+make sure that ; asegurar! ; de c:que
+make sure ; asegurar! ; de c:que
+make sense ; tener sentido ;
+make no sense ; tener sentido ; neg
+make fun of ; burlar! ; de
+make a mistake ; equivocar! ;
+make a decision ; tomar una decisión ;
+make money ; ganar dinero ;
+make plans ; hacer planes ;
+make friends ; hacer amigos ;
+make up my mind ; decidir! ;
+make up your mind ; decidir! ;
+make up his mind ; decidir! ;
+make up her mind ; decidir! ;
+change my mind ; cambiar de opinión ;
+change your mind ; cambiar de opinión ;
+change his mind ; cambiar de opinión ;
+change her mind ; cambiar de opinión ;
+change their minds ; cambiar de opinión ;
+change our minds ; cambiar de opinión ;
+lose my mind ; volver loco! ;
+fall asleep ; dormir! ;
+look forward to ; esperar con ganas ;
+look good ; ver bien! ;
+look great ; ver muy bien! ;
+look up ; buscar ;
+look around ; mirar ;
+look into ; investigar ;
+sound like ; sonar ; =como
+deal with ; lidiar ; con
+depend on ; depender ; de
+agree with ; estar de acuerdo ; con
+agree on ; estar de acuerdo ; en
+disagree with ; estar en desacuerdo ; con
+think so ; creer ; =que_sí
+think about it ; pensar ; =en_eso
+apply to ; postular! ; a
+ask out * ; invitar ; =a_salir
+calm down ; calmar! ;
+cheer up ; animar! ;
+slow down ; ir más despacio ;
+speed up ; acelerar ;
+shut up ; callar! ;
+stay up ; quedar despierto! ;
+stay up late ; dormir tarde! ;
+sleep in ; dormir hasta tarde ;
+stay in ; quedar en casa! ;
+go out with ; salir ; con
+date ; salir ; con
+go on ; seguir ;
+go off ; sonar ;
+go over ; repasar ;
+go through ; pasar ; por
+go back to ; volver ; a
+go wrong ; salir mal ;
+go well ; salir bien ;
+go home ; ir a casa! ;
+go home early ; ir temprano a casa! ;
+throw up ; vomitar ;
+throw out * ; tirar ;
+mess up ; arruinar ;
+screw up ; arruinar ;
+blow up ; explotar ;
+break down ; descomponer! ;
+cut down on ; reducir ;
+drop off * ; dejar ;
+drop by ; pasar ;
+stop by ; pasar ;
+come by ; pasar ;
+head out ; salir ;
+head to ; ir ; a
+head home ; ir a casa! ;
+kick out * ; echar ;
+knock down ; derribar ;
+knock over ; tirar ;
+let down * ; decepcionar ;
+line up ; hacer fila ;
+log in ; iniciar sesión ;
+log out ; cerrar sesión ;
+move in with ; mudar! ; con
+move in ; mudar! ;
+move out ; mudar! ;
+move on ; seguir adelante ;
+pass away ; fallecer ;
+pass out ; desmayar! ;
+pay off * ; terminar de pagar ;
+pay back * ; pagar@ ;
+plug in ; enchufar ;
+point out ; señalar ;
+print out ; imprimir ;
+pull over ; detener! ;
+sell out ; agotar! ;
+send back * ; devolver ;
+settle down ; calmar! ;
+show off ; presumir ;
+sign up for ; inscribir! ; en
+sign up ; inscribir! ;
+sort out ; resolver ;
+tear down ; derribar ;
+try out ; probar ;
+use up ; gastar ;
+warm up ; calentar ;
+wave at ; saludar ;
+write down ; anotar ;
+write back * ; responder@ ;
+text back * ; responder@ ;
+wipe off ; limpiar ;
+work on ; trabajar ; en
+end up ; terminar ;
+take out * ; sacar ;
+take back * ; devolver ;
+take place ; ocurrir ;
+take a nap ; tomar una siesta ;
+take a break ; tomar un descanso ;
+take a shower ; duchar ;
+take a bath ; bañar! ;
+take a picture of ; tomar una foto@ ; a
+take a photo of ; tomar una foto@ ; a
+take a look at ; mirar ;
+take a look ; mirar ;
+have a drink ; tomar algo ;
+have trouble ; tener problemas ; =para
+have a headache ; tener dolor de cabeza ;
+have a fever ; tener fiebre ;
+have a cough ; tener tos ;
+have a stomachache ; tener dolor de estómago ;
+have a sore throat ; tener dolor de garganta ;
+have the flu ; tener gripe ;
+have no idea ; tener idea ; neg
+have got ; tener ;
+help out ; ayudar ;
+hold hands ; tomar de la mano! ;
+hook up with ; ligar ; con
+rain cats and dogs ; llover a cántaros ;
+let me know ; avisar@ ; o:me
+let us know ; avisar@ ; o:us
+let you know ; avisar@ ; o:you
+let him know ; avisar@ ; o:him
+let her know ; avisar@ ; o:her
+let them know ; avisar@ ; o:them
+feel like it ; tener ganas ;
+feel bad ; sentir mal! ;
+feel good ; sentir bien! ;
+feel better ; sentir mejor! ;
+feel sick ; sentir mal! ;
+do the dishes ; lavar los platos ;
+do the laundry ; lavar la ropa ;
+do laundry ; lavar la ropa ;
+do well ; salir bien ;
+do the cooking ; cocinar ;
+spend the night ; pasar la noche ;
+hurt myself ; lastimar! ;
+hurt yourself ; lastimar! ;
+hurt himself ; lastimar! ;
+hurt herself ; lastimar! ;
+hurt themselves ; lastimar! ;
+cut myself ; cortar! ;
+cut himself ; cortar! ;
+cut herself ; cortar! ;
+burn myself ; quemar! ;
+enjoy myself ; divertir! ;
+enjoy yourself ; divertir! ;
+enjoy ourselves ; divertir! ;
+enjoy themselves ; divertir! ;
+introduce myself ; presentar! ;
+teach myself ; aprender solo ;
+drive me crazy ; volver loco@ ; o:me
+drive me nuts ; volver loco@ ; o:me
+give me a ride ; llevar ; o:me
+give you a ride ; llevar ; o:you
+give him a ride ; llevar ; o:him
+give her a ride ; llevar ; o:her
+give me a hand ; ayudar ; o:me
+give you a hand ; ayudar ; o:you
+give me a call ; llamar ; o:me
+give you a call ; llamar ; o:you
+fit in ; encajar ;
+freak out ; asustar! ;
+fall apart ; deshacer! ;
+fall behind ; atrasar! ;
+fall over ; caer ;
+catch up with ; poner al día! ; con
+catch up ; poner al día! ;
+check out ; revisar ;
+chill out ; relajar! ;
+come home ; volver a casa ;
+come out ; salir ;
+come true ; hacer realidad! ;
+cross my fingers ; cruzar los dedos ;
+fill up * ; llenar ;
+find out about ; enterar! ; de
+grow apart ; distanciar! ;
+keep up ; seguir ;
+keep in touch ; mantener en contacto! ;
+leave me alone ; dejar en paz ; o:me
+pick a fight ; buscar pelea ;
+play video games ; jugar videojuegos ;
+play cards ; jugar cartas ;
+save money ; ahorrar dinero ;
+wait in line ; hacer fila ;
+watch tv ; ver tele ;
+watch out for ; tener cuidado ; con
+manage to ; lograr ; to

@@ -11,14 +11,19 @@ class Names(dict):
     def __setitem__(s, k, v): dict.__setitem__(s, k.replace(' ', '_'), v)
     def __contains__(s, k): return dict.__contains__(s, k.replace(' ', '_'))
 class Engine:
-    def __init__(e): e.glyph, e.SET, e.out, e.maps, e.n, e.order, e.seen, e.classes = Names(), {}, [], {}, 0, [], {}, {}
+    def __init__(e): e.glyph, e.SET, e.out, e.maps, e.n, e.order, e.seen, e.classes, e.missing = Names(), {}, [], {}, 0, [], {}, {}, set()
     def tok(e, *names):
         for n in names:
             if n not in e.glyph: e.glyph[n] = f'z{len(e.glyph):04d}'
         return names[0]
+    def known(e, w):
+        "A word the lists do not have drops out of a set, and the build names it."
+        ok = w in e.SET or w in e.glyph
+        if not ok and w[:2] != 'W:': e.missing.add(w)
+        return ok
     def items(e, t):
         if t in e.SET: return e.SET[t]
-        if t[0] == '{': return [x for w in t[1:-1].split(' ') if w and (w[:2] != 'W:' or w in e.glyph) for x in e.items(w)]
+        if t[0] == '{': return [x for w in t[1:-1].split(' ') if w and e.known(w) for x in e.items(w)]
         if t not in e.glyph: raise KeyError(t)
         return [t]
     def words(e, s): return re.findall(r'\{[^}]*\}|\S+', s)
@@ -63,6 +68,13 @@ class Engine:
     def go(e, see, *rules):
         b = ''.join(e.rule(r) for r in rules)
         if b: e.raw(b, e.flag(see))
+    def sorted(e):
+        "Glyphs that belong to the same classes stand next to each other, so a class is stored as a few ranges."
+        at = {g: [] for g in e.glyph.values()}
+        for i, k in enumerate(sorted([*e.seen, *e.classes], key=len, reverse=True)):
+            for g in k:
+                if g in at: at[g].append(i)
+        return sorted(at, key=lambda g: at[g])
     def digits(e, names):
         "Give each token a two-digit number, so that moving any token takes the same few lookups."
         e.base = b = int(len(names) ** .5) + 1; e.num = {t: divmod(i, b) for i, t in enumerate(names)}
