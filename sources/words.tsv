@@ -173,7 +173,7 @@ N	cone	cono	m
 N	pole	poste	m
 N	ass	culo	m b
 N	spec	especificación	f
-N	power	poder	m
+N	power	electricidad	f u
 V	develop developed developed	desarrollar	
 N	cent	centavo	m
 A	direct	directo	
@@ -392,7 +392,7 @@ A	ancient	antiguo
 N	label	etiqueta	f
 V	label labeled labeled	etiquetar	
 N	symbol	símbolo	m
-N	deck	baraja	f
+N	deck	terraza	f
 N	kit	kit	m
 N	session	sesión	f
 N	immigration	inmigración	f u
@@ -912,7 +912,7 @@ N	sentiment	sentimiento	m
 N	warfare	guerra	f u
 N	tolerance	tolerancia	f u
 V	educate educated educated	educar	
-A	educated	culto	
+A	educated	educado	
 V	overlook overlooked overlooked	ignorar	
 V	certify certified certified	certificar	
 A	certified	certificado	
@@ -977,7 +977,7 @@ N	gem	joya	f
 V	melt melted melted	derretir	r
 N	neuron	neurona	f
 A	multiplayer	multijugador_	
-N	groceries	víveres	m p
+N	groceries	compras	f p
 N	injection	inyección	f
 A	eighth	octavo	b
 N	rust	óxido	m u
@@ -1157,7 +1157,7 @@ N	workshop	taller	m
 A	vintage	de_época	
 N	motive	motivo	m
 V	resent resented resented	odiar	
-N	weed	marihuana	f u
+N	weed	mala hierba	f
 N	gel	gel	m
 N	brass	latón	m u
 N	goodness	bondad	f u
@@ -1689,7 +1689,7 @@ N	harassment	acoso	m u
 A	silent	silencioso	
 A	psychological	psicológico	
 V	qualify qualified qualified	calificar	
-A	qualified	calificado	e
+A	qualified	calificado	
 ADV	actively	activamente	
 N	summary	resumen	m
 N	captain	capitán	m h j
@@ -1908,7 +1908,7 @@ V	deposit deposited deposited	depositar
 N	transcript	transcripción	f
 N	humor	humor	m u
 V	sculpt sculpted sculpted	esculpir	
-N	lap	regazo	m b
+N	lap	vuelta	f
 V	prescribe prescribed prescribed	recetar	d
 ADV	namely	a saber	
 N	deployment	despliegue	m
@@ -2200,7 +2200,7 @@ A	selfish	egoísta
 N	proximity	proximidad	f u
 N	broker	corredor	m h j
 N	brake	freno	m
-V	brake braked braked	frenar	
+V	brake braked braked	frenar	~
 ADV	likewise	igualmente	
 N	supplier	proveedor	m h j
 N	mindset	mentalidad	f
@@ -3330,6 +3330,7 @@ V	govern governed governed	gobernar
 N	stat	estadística	f
 N	effect	efecto	m
 N	lot	montón	m
+V	mark marked marked	marcar	~
 N	data	datos	m p u
 V	pat patted patted	acariciar	+
 A	able	capaz	
@@ -4867,9 +4868,9 @@ N	key	llave	f
 N	lock	cerradura	f
 N	driveway	entrada	f
 N	gas	gasolina	f u
-N	parking spot	estacionamiento	m
-N	parking ticket	multa	f
-N	speeding ticket	multa	f
+N	parking spot	lugar de estacionamiento	m
+N	parking ticket	multa de estacionamiento	f
+N	speeding ticket	multa por exceso de velocidad	f
 N	traffic jam	embotellamiento	m
 N	seat belt	cinturón de seguridad	m
 N	seatbelt	cinturón de seguridad	m
@@ -4964,7 +4965,7 @@ N	storm	tormenta	f
 N	thunderstorm	tormenta eléctrica	f
 N	rain	lluvia	f u
 N	snow	nieve	f u
-N	snowstorm	tormenta de nieve	f
+N	snowstorm	nevada	f
 N	wind	viento	m
 N	cloud	nube	f
 N	sunset	atardecer	m
@@ -4976,7 +4977,7 @@ N	umbrella	paraguas	m
 N	soccer	fútbol	m u
 N	soccer game	partido de fútbol	m
 N	football game	partido de fútbol americano	m
-N	basketball game	partido de básquetbol	m
+N	basketball game	partido de baloncesto	m
 N	baseball game	partido de béisbol	m
 N	goal	gol	m
 N	bowling	boliche	m u
@@ -5084,7 +5085,7 @@ N	ambulance	ambulancia	f
 N	emergency room	sala de emergencias	f
 N	waiting room	sala de espera	f
 N	blood test	análisis de sangre	m
-N	blood pressure	presión	f u
+N	blood pressure	presión arterial	f u
 N	heart attack	ataque al corazón	m
 A	relieved	aliviado	e
 A	overpriced	caro	
@@ -5844,3 +5845,670 @@ INTJ	is it just me	soy solo yo
 INTJ	what's new	qué hay de nuevo	
 INTJ	how much is it	cuánto cuesta	
 INTJ	how much is this	cuánto cuesta esto	
+V	clear cleared cleared	despejar	~
+V	cool cooled cooled	enfriar	r~
+V	ship shipped shipped	enviar	d+~
+V	overcharge overcharged overcharged	cobrar de más	
+V	dry dried dried	secar	~
+V	jam jammed jammed	trabar	r+~
+V	light lit lit	encender	~
+V	interview interviewed interviewed	entrevistar	~
+V	email emailed emailed	escribir	d~
+V	postpone postponed postponed	posponer	
+V	stress stressed stressed	estresar	~
+V	rise rose risen	subir	
+V	grind grinded grinded	rechinar	
+V	doze dozed dozed	dormitar	
+V	boo booed booed	abuchear	
+V	scrub scrubbed scrubbed	fregar	+
+V	polish polished polished	pulir	
+V	glue glued glued	pegar	~
+V	repaint repainted repainted	repintar	
+V	smash smashed smashed	destrozar	
+V	drip dripped dripped	gotear	+
+V	clog clogged clogged	tapar	r+
+V	unclog unclogged unclogged	destapar	+
+V	unplug unplugged unplugged	desenchufar	+
+V	erase erased erased	borrar	
+V	type typed typed	escribir	~
+V	swipe swiped swiped	deslizar	
+V	unblock unblocked unblocked	desbloquear	
+V	mute muted muted	silenciar	
+V	shuffle shuffled shuffled	barajar	
+V	dribble dribbled dribbled	driblar	
+V	nap napped napped	dormir una siesta	+~
+V	sprint sprinted sprinted	correr	~
+V	cough coughed coughed	toser	~
+V	swell swelled swollen	hinchar	r
+V	sting stung stung	picar	
+V	sprain sprained sprained	torcer	r
+V	vomit vomited vomited	vomitar	
+V	fracture fractured fractured	fracturar	r~
+V	honk honked honked	tocar la bocina	
+V	commute commuted commuted	viajar	~
+V	tutor tutored tutored	dar clases	d~
+V	grade graded graded	calificar	~
+V	drizzle drizzled drizzled	lloviznar	~
+V	hail hailed hailed	granizar	~
+V	growl growled growled	gruñir	
+V	purr purred purred	ronronear	
+V	lick licked licked	lamer	
+V	ache ached ached	doler	d~
+V	amuse amused amused	divertir	
+V	applaud applauded applauded	aplaudir	
+V	bathe bathed bathed	bañar	
+V	bloom bloomed bloomed	florecer	
+V	blush blushed blushed	sonrojar	r
+V	bribe bribed bribed	sobornar	~
+V	bruise bruised bruised	lastimar	r~
+V	carve carved carved	tallar	
+V	cash cashed cashed	cobrar	~
+V	challenge challenged challenged	desafiar	~
+V	choke choked choked	atragantar	r
+V	clap clapped clapped	aplaudir	+
+V	cling clung clung	aferrar	r
+V	comb combed combed	peinar	
+V	compliment complimented complimented	elogiar	~
+V	confess confessed confessed	confesar	
+V	confuse confused confused	confundir	
+V	congratulate congratulated congratulated	felicitar	
+V	correct corrected corrected	corregir	~
+V	crack cracked cracked	agrietar	r~
+V	cycle cycled cycled	andar en bicicleta	~
+V	disappoint disappointed disappointed	decepcionar	
+V	dislike disliked disliked	odiar	
+V	double doubled doubled	duplicar	r~
+V	embarrass embarrassed embarrassed	avergonzar	
+V	empty emptied emptied	vaciar	~
+V	evacuate evacuated evacuated	evacuar	
+V	excite excited excited	emocionar	
+V	face faced faced	enfrentar	~
+V	file filed filed	presentar	~
+V	film filmed filmed	filmar	~
+V	fire fired fired	despedir	~
+V	fish fished fished	pescar	~
+V	flash flashed flashed	destellar	~
+V	flunk flunked flunked	reprobar	
+V	flush flushed flushed	jalar la cadena	
+V	form formed formed	formar	~
+V	frame framed framed	enmarcar	~
+V	groan groaned groaned	gemir	~
+V	guide guided guided	guiar	~
+V	hatch hatched hatched	nacer	~
+V	hesitate hesitated hesitated	dudar	
+V	injure injured injured	lesionar	r
+V	juggle juggled juggled	hacer malabares	
+V	kidnap kidnapped kidnapped	secuestrar	+
+V	kneel knelt knelt	arrodillar	r
+V	limp limped limped	cojear	~
+V	loan loaned loaned	prestar	d~
+V	march marched marched	marchar	~
+V	moan moaned moaned	gemir	
+V	mourn mourned mourned	llorar	
+V	multiply multiplied multiplied	multiplicar	
+V	offend offended offended	ofender	
+V	overcook overcooked overcooked	cocinar demasiado	
+V	overhear overheard overheard	oír	
+V	overreact overreacted overreacted	exagerar	
+V	peek peeked peeked	mirar	
+V	pinch pinched pinched	pellizcar	~
+V	place placed placed	colocar	~
+V	poke poked poked	picar	
+V	race raced raced	competir	~
+V	refill refilled refilled	rellenar	~
+V	remodel remodeled remodeled	remodelar	
+V	report reported reported	reportar	~
+V	reuse reused reused	reutilizar	
+V	scold scolded scolded	regañar	
+V	scrape scraped scraped	raspar	
+V	shiver shivered shivered	temblar	
+V	shovel shoveled shoveled	palear	~
+V	shower showered showered	duchar	r~
+V	slap slapped slapped	abofetear	+
+V	sip sipped sipped	sorber	+
+V	soak soaked soaked	remojar	
+V	starve starved starved	morir de hambre	r
+V	stitch stitched stitched	coser	~
+V	stumble stumbled stumbled	tropezar	r
+V	subtract subtracted subtracted	restar	
+V	surprise surprised surprised	sorprender	~
+V	test tested tested	probar	~
+V	thaw thawed thawed	descongelar	r
+V	tickle tickled tickled	hacer cosquillas	d
+V	tie tied tied	atar	~
+V	tour toured toured	recorrer	~
+V	track tracked tracked	rastrear	~
+V	undress undressed undressed	desvestir	r
+V	untie untied untied	desatar	
+V	unwrap unwrapped unwrapped	abrir	+
+V	upset upset upset	molestar	~
+V	vanish vanished vanished	desaparecer	
+V	wander wandered wandered	vagar	
+V	welcome welcomed welcomed	recibir	~
+V	whine whined whined	quejar	r
+V	wink winked winked	guiñar el ojo	d
+V	relocate relocated relocated	mudar	r
+V	reheat reheated reheated	recalentar	
+V	defrost defrosted defrosted	descongelar	
+V	marinate marinated marinated	marinar	
+V	simmer simmered simmered	hervir a fuego lento	
+V	rake raked raked	rastrillar	~
+V	sled sledded sledded	andar en trineo	+~
+V	tailgate tailgated tailgated	seguir muy de cerca	
+V	swerve swerved swerved	desviar	r
+V	skid skidded skidded	patinar	+
+V	migrate migrated migrated	migrar	
+V	reelect reelected reelected	reelegir	
+V	legalize legalized legalized	legalizar	
+V	proofread proofread proofread	corregir	
+V	misplace misplaced misplaced	perder	
+V	misunderstand misunderstood misunderstood	entender mal	
+V	rearrange rearranged rearranged	reorganizar	
+V	redecorate redecorated redecorated	redecorar	
+V	renovate renovated renovated	renovar	
+V	procrastinate procrastinated procrastinated	dejar todo para después	
+V	hydrate hydrated hydrated	hidratar	r
+V	stub stubbed stubbed	golpear	r+~
+V	shatter shattered shattered	hacer pedazos	r
+V	foul fouled fouled	cometer falta	~
+V	tidy tidied tidied	ordenar	~
+V	nibble nibbled nibbled	mordisquear	
+V	fasten fastened fastened	abrochar	
+V	dim dimmed dimmed	atenuar	+~
+V	chat chatted chatted	charlar	+
+V	shrug shrugged shrugged	encoger de hombros	r+
+V	tuck tucked tucked	arropar	
+V	outgrow outgrew outgrown	dejar atrás	
+N	goalie	portero	m h j
+N	halftime	medio tiempo	m
+N	finals	exámenes finales	m p
+N	racket	raqueta	f
+N	paddle	remo	m
+N	jersey	camiseta	f
+N	cleats	tacos	m p
+N	treadmill	caminadora	f
+N	dumbbell	mancuerna	f
+N	squat	sentadilla	f
+N	pushup	lagartija	f
+N	pilates	pilates	m u
+N	snowboard	tabla de snowboard	f
+N	volleyball	voleibol	m u
+N	softball	softbol	m u
+N	lacrosse	lacrosse	m u
+N	rugby	rugby	m u
+N	karate	karate	m u
+N	quilt	edredón	m
+N	comforter	edredón	m
+N	dresser	cómoda	f
+N	nightstand	mesita de noche	f
+N	hamper	cesto de la ropa	m
+N	faucet	grifo	m
+N	plunger	destapacaños	m
+N	wrench	llave inglesa	f
+N	pliers	alicates	m p
+N	thermostat	termostato	m
+N	furnace	calentador	m
+N	fireplace	chimenea	f
+N	chimney	chimenea	f
+N	porch	porche	m
+N	patio	patio	m
+N	deck of cards	baraja	f
+N	mower	cortadora de césped	f
+N	lawn mower	cortadora de césped	f
+N	rake	rastrillo	m
+N	shovel	pala	f
+N	sprinkler	aspersor	m
+N	gutter	canaleta	f
+N	shingle	teja	f
+N	staircase	escalera	f
+N	burner	hornilla	f
+N	skillet	sartén	f
+N	spatula	espátula	f
+N	ladle	cucharón	m
+N	tongs	pinzas	f p
+N	grater	rallador	m
+N	peeler	pelador	m
+N	colander	colador	m
+N	coupon	cupón	m
+N	checkout	caja	f
+N	deli	charcutería	f
+N	croissant	cruasán	m
+N	granola	granola	f u
+N	omelet	omelet	m
+N	clam	almeja	f
+N	oyster	ostra	f
+N	veal	ternera	f u
+N	nachos	nachos	m p
+N	quesadilla	quesadilla	f
+N	salsa	salsa	f u
+N	guacamole	guacamole	m u
+N	chili	chili	m u
+N	broth	caldo	m u
+N	gravy	salsa	f u
+N	pickle	pepinillo	m
+N	basil	albahaca	f u
+N	oregano	orégano	m u
+N	parsley	perejil	m u
+N	cilantro	cilantro	m u
+N	berry	baya	f
+N	blackberry	mora	f
+N	squash	calabaza	f
+N	eggplant	berenjena	f
+N	cauliflower	coliflor	f
+N	kale	col rizada	f u
+N	lentil	lenteja	f
+N	beet	remolacha	f
+N	radish	rábano	m
+N	asparagus	espárragos	m p
+N	artichoke	alcachofa	f
+N	tofu	tofu	m u
+N	margarine	margarina	f u
+N	milkshake	batido	m
+N	smoothie	batido	m
+N	espresso	espresso	m
+N	latte	latte	m
+N	cappuccino	capuchino	m
+N	decaf	descafeinado	m
+N	tequila	tequila	m
+N	champagne	champaña	f u
+N	cupcake	cupcake	m
+N	pudding	pudín	m
+N	walnut	nuez	f
+N	cashew	anacardo	m
+N	migraine	migraña	f
+N	nausea	náuseas	f p
+N	swelling	hinchazón	f
+N	blister	ampolla	f
+N	stitch	punto	m
+N	bandaid	curita	f
+N	ointment	pomada	f
+N	thermometer	termómetro	m
+N	pharmacist	farmacéutico	m h j
+N	dosage	dosis	f
+N	asthma	asma	m u
+N	surgeon	cirujano	m h j
+N	paramedic	paramédico	m h j
+N	cavity	caries	f
+N	braces	frenos	m p
+N	floss	hilo dental	m u
+N	gums	encías	f p
+N	molar	muela	f
+N	newborn	recién nacido	m h
+N	pacifier	chupón	m
+N	mileage	kilometraje	m u
+N	windshield wiper	limpiaparabrisas	m
+N	headlight	faro	m
+N	bumper	parachoques	m
+N	dashboard	tablero	m
+N	detour	desvío	m
+N	roundabout	rotonda	f
+N	pothole	bache	m
+N	commuter	pasajero	m h
+N	commute	viaje al trabajo	m
+N	fender	guardabarros	m
+N	uber	Uber	m
+N	runway	pista	f
+N	carry-on	equipaje de mano	m
+N	turbulence	turbulencia	f u
+N	attendant	asistente	m h j
+N	flight attendant	asistente de vuelo	m h j
+N	itinerary	itinerario	m
+N	motel	motel	m
+N	midterm	examen parcial	m
+N	semester	semestre	m t
+N	syllabus	programa	m
+N	tutor	tutor	m h j
+N	diploma	diploma	m
+N	preschool	preescolar	m
+N	chalkboard	pizarra	f
+N	whiteboard	pizarra	f
+N	binder	carpeta	f
+N	eraser	borrador	m
+N	ruler	regla	f
+N	crayon	crayón	m
+N	textbook	libro de texto	m
+N	algebra	álgebra	f u
+N	geometry	geometría	f u
+N	geography	geografía	f u
+N	internship	pasantía	f
+N	layoff	despido	m
+N	payroll	nómina	f
+N	spreadsheet	hoja de cálculo	f
+N	invoice	factura	f
+N	cubicle	cubículo	m
+N	copier	copiadora	f
+N	bargain	ganga	f
+N	savings	ahorros	m p
+N	savings account	cuenta de ahorros	f
+N	checking account	cuenta corriente	f
+N	teller	cajero	m h j
+N	interest rate	tasa de interés	f
+N	insurance rate	tarifa del seguro	f
+N	fee	cuota	f
+N	late fee	recargo	m
+N	mitten	mitón	m
+N	flip-flops	chancletas	f p
+N	tuxedo	esmoquin	m
+N	cologne	colonia	f
+N	deodorant	desodorante	m
+N	barber	barbero	m h j
+N	mustache	bigote	m
+N	wig	peluca	f
+N	manicure	manicura	f
+N	piercing	piercing	m
+N	breeze	brisa	f
+N	hail	granizo	m u
+N	sleet	aguanieve	f u
+N	snowfall	nevada	f
+N	blizzard	tormenta de nieve	f
+N	humidity	humedad	f u
+N	drizzle	llovizna	f
+N	hurricane	huracán	m
+N	tornado	tornado	m
+N	tornado warning	alerta de tornado	f
+N	heatwave	ola de calor	f
+N	jealousy	celos	m p
+N	fiancee	prometida	f h
+N	fiance	prometido	m h
+N	bridesmaid	dama de honor	f h
+N	widow	viuda	f h
+N	widower	viudo	m h
+N	orphan	huérfano	m h
+N	buddy	amigo	m h
+N	bunny	conejito	m
+N	lizard	lagartija	f
+N	coyote	coyote	m
+N	skunk	zorrillo	m
+N	wasp	avispa	f
+N	beetle	escarabajo	m
+N	worm	gusano	m
+N	paw	pata	f
+N	gallon	galón	m
+N	trumpet	trompeta	f
+N	driving test	examen de manejo	m
+N	power button	botón de encendido	m
+N	gym class	clase de gimnasia	f
+N	group project	proyecto de grupo	m
+N	food price	precio de la comida	m
+N	gas price	precio de la gasolina	m
+N	back door	puerta trasera	f
+N	back yard	patio trasero	m
+N	front door	puerta principal	f
+N	front desk	recepción	f
+N	back seat	asiento trasero	m
+N	front seat	asiento delantero	m
+N	cell service	señal	f u
+N	power outage	apagón	m
+N	load of laundry	carga de ropa	f
+N	picnic	picnic	m
+N	vacation request	solicitud de vacaciones	f
+N	vacation day	día de vacaciones	m
+N	sick day	día por enfermedad	m
+N	side of the family	lado de la familia	m
+N	dentist appointment	cita con el dentista	f
+N	doctor's appointment	cita con el médico	f
+N	doctor appointment	cita con el médico	f
+N	game night	noche de juegos	f
+N	field trip	excursión	f
+N	spelling bee	concurso de ortografía	m
+N	report card	boleta de calificaciones	f
+N	parent-teacher conference	reunión de padres y maestros	f
+N	credit score	puntaje de crédito	m
+N	birthday cake	pastel de cumpleaños	m
+N	birthday present	regalo de cumpleaños	m
+N	birthday gift	regalo de cumpleaños	m
+N	orange juice	jugo de naranja	m
+N	apple juice	jugo de manzana	m
+N	apple pie	pastel de manzana	m
+N	scrambled eggs	huevos revueltos	m p
+N	fried egg	huevo frito	m
+N	first aid	primeros auxilios	m p
+N	side effect	efecto secundario	m
+N	dead battery	batería muerta	f
+N	running shoes	zapatos para correr	m p
+N	laundry room	cuarto de lavado	m
+N	screen time	tiempo de pantalla	m u
+N	home screen	pantalla de inicio	f
+N	spam folder	carpeta de spam	f
+N	software update	actualización de software	f
+N	wildfire	incendio forestal	m
+N	forest fire	incendio forestal	m
+N	house fire	incendio	m
+N	power line	cable de luz	m
+N	death toll	número de muertos	m
+N	school board	junta escolar	f
+N	city council	concejo municipal	m
+N	supreme court	Corte Suprema	f
+N	white house	Casa Blanca	f
+N	climate change	cambio climático	m u
+N	minimum wage	salario mínimo	m
+N	gun control	control de armas	m u
+N	health care	atención médica	f u
+N	gas leak	fuga de gas	f
+N	rush hour	hora pico	f
+N	speed limit	límite de velocidad	m
+N	window seat	asiento de ventana	m
+N	aisle seat	asiento de pasillo	m
+N	soccer practice	entrenamiento de fútbol	m
+N	basketball team	equipo de baloncesto	m
+N	soccer team	equipo de fútbol	m
+N	football team	equipo de fútbol americano	m
+N	home run	jonrón	m
+N	free throw	tiro libre	m
+N	penalty kick	penal	m
+N	gold medal	medalla de oro	f
+N	world cup	Copa del Mundo	f
+N	locker room	vestuario	m
+N	wi-fi	wifi	m u
+N	wi-fi password	contraseña del wifi	f
+N	wifi password	contraseña del wifi	f
+N	holiday	día festivo	m
+A	chipped	astillado	e
+A	bland	soso	
+A	moldy	mohoso	
+A	undercooked	crudo	e
+A	overcooked	recocido	e
+A	crispy	crujiente	
+A	crunchy	crujiente	
+A	chewy	duro	
+A	creamy	cremoso	
+A	juicy	jugoso	
+A	greasy	grasoso	
+A	congested	congestionado	e
+A	nauseous	mareado	e
+A	itchy	irritado	e
+A	vaccinated	vacunado	e
+A	bargain	barato	
+A	baggy	holgado	
+A	wrinkled	arrugado	e
+A	overcast	nublado	e
+A	breezy	ventoso	
+A	muggy	bochornoso	
+A	cranky	gruñón	
+A	terrified	aterrorizado	e
+A	frightened	asustado	e
+A	ashamed	avergonzado	e
+A	heartbroken	destrozado	e
+A	homesick	nostálgico	e
+A	devastated	destrozado	e
+A	irritated	irritado	e
+A	amazed	asombrado	e
+A	forgetful	olvidadizo	
+A	talkative	hablador	
+A	worn out	agotado	e
+A	light blue	azul_claro	
+A	dark blue	azul_oscuro	
+A	light green	verde_claro	
+A	dark green	verde_oscuro	
+A	light brown	café_claro	
+A	dark brown	café_oscuro	
+A	brand-new	nuevo	
+A	half-price	a_mitad_de_precio	e
+A	out of stock	agotado	e
+A	overdue	vencido	e
+A	laid-back	relajado	
+A	down-to-earth	sencillo	
+A	good-looking	guapo	
+A	well-behaved	bien_educado	
+A	sugar-free	sin_azúcar	
+A	missing	desaparecido	e
+A	named after	llamado	
+ADV	all at once	de golpe	
+ADV	like crazy	como loco	
+ADV	all of a sudden	de repente	
+ADV	back then	en ese entonces	
+ADV	out here	aquí afuera	
+ADV	up here	aquí arriba	
+ADV	down here	aquí abajo	
+ADV	from here	desde aquí	
+ADV	from there	desde allí	
+ADV	on our own	solos	
+ADV	at lunch	en el almuerzo	
+ADV	at dinner	en la cena	
+ADV	at breakfast	en el desayuno	
+ADV	on hold	en espera	
+ADV	just in time	justo a tiempo	
+ADV	right away	enseguida	
+ADV	way too	demasiado	
+ADV	nowhere to be found	por ningún lado	
+ADV	too much	demasiado	
+ADV	most days	casi todos los días	
+ADV	day after day	día tras día	
+ADV	side by side	lado a lado	
+ADV	step by step	paso a paso	
+ADV	at the last second	en el último segundo	
+ADV	from now on	de ahora en adelante	
+ADV	sooner or later	tarde o temprano	
+ADV	so far	hasta ahora	
+ADV	for now	por ahora	
+ADV	one day	un día	
+ADV	on weekends	los fines de semana	
+ADV	on weekdays	entre semana	
+ADV	to the gym	al gimnasio	
+ADV	a little	un poco	
+CONJ	the first time	la primera vez que	
+CONJ	the last time	la última vez que	
+CONJ	the next time	la próxima vez que	
+CONJ	just in case	por si acaso	
+INTJ	can't make it	no puedo ir	
+INTJ	what if	y si	
+INTJ	be careful	ten cuidado	
+INTJ	be patient	ten paciencia	
+INTJ	be nice	sé amable	
+INTJ	be good	pórtate bien	
+V	calm calmed calmed	calmar	~
+V	cheer cheered cheered	animar	~
+V	slow slowed slowed	frenar	~
+V	speed sped sped	acelerar	~
+V	head headed headed	ir	~
+V	line lined lined	alinear	~
+V	warm warmed warmed	calentar	~
+V	hook hooked hooked	enganchar	~
+V	freak freaked freaked	asustar	~
+V	back backed backed	respaldar	~
+V	dig dug dug	cavar	+
+N	holiday season	temporada navideña	f
+N	live music	música en vivo	f u
+N	live show	show en vivo	m
+N	live concert	concierto en vivo	m
+A	organized	organizado	
+A	experienced	experimentado	
+A	disorganized	desorganizado	
+A	worth	_	e
+LOC	closer to	más cerca de	
+LOC	far away	lejos	
+LOC	far away from	lejos de	
+LOC	in shape	en forma	
+LOC	out of shape	fuera de forma	
+LOC	on my lap	en mis piernas	
+LOC	on her lap	en sus piernas	
+LOC	on his lap	en sus piernas	
+LOC	outside of	afuera de	
+LOC	up the stairs	por las escaleras	
+LOC	down the stairs	por las escaleras	
+LOC	up the hill	cuesta arriba	
+LOC	down the hill	cuesta abajo	
+LOC	half asleep	medio dormido	
+LOC	in good shape	en buena forma	
+ADV	on the weekend	el fin de semana	
+ADV	all winter	todo el invierno	
+ADV	all month	todo el mes	
+N	ache	dolor	m
+N	bite	mordida	f
+N	burn	quemadura	f
+N	camp	campamento	m
+N	care	cuidado	m u
+N	cause	causa	f
+N	charge	cargo	m
+N	climb	subida	f
+N	cloth	tela	f
+N	contact	contacto	m
+N	copy	copia	f
+N	cost	costo	m
+N	count	conteo	m
+N	cover	cubierta	f
+N	damage	daño	m
+N	decline	descenso	m
+N	design	diseño	m
+N	disguise	disfraz	m
+N	download	descarga	f
+N	escape	escape	m
+N	exchange	intercambio	m
+N	hike	caminata	f
+N	hold	control	m
+N	interest	interés	m
+N	kick	patada	f
+N	knock	golpe	m
+N	land	tierra	f u
+N	lead	ventaja	f
+N	lift	aventón	m
+N	mark	marca	f
+N	measure	medida	f
+N	mention	mención	f
+N	mix	mezcla	f
+N	need	necesidad	f
+N	notice	aviso	m
+N	pack	paquete	m
+N	pass	pase	m
+N	pay	sueldo	m u
+N	practice	entrenamiento	m
+N	press	prensa	f u
+N	push	empujón	m
+N	regret	arrepentimiento	m
+N	repair	reparación	f
+N	respect	respeto	m u
+N	rise	aumento	m
+N	scan	escáner	m
+N	scare	susto	m
+N	set	juego	m
+N	share	parte	f
+N	shout	grito	m
+N	sip	sorbo	m
+N	ski	esquí	m
+N	slap	bofetada	f
+N	smoke	humo	m u
+N	spill	derrame	m
+N	stay	estancia	f
+N	study	estudio	m
+N	support	apoyo	m u
+N	treat	golosina	f
+N	trust	confianza	f u
+N	vote	voto	m
+N	wait	espera	f
+N	yell	grito	m
+N	meaning	significado	m
+N	training	entrenamiento	m
+N	opening	apertura	f
+N	flooding	inundaciones	f p
+N	housing	vivienda	f u
+N	lighting	iluminación	f u
+N	landing	aterrizaje	m
+N	closet	clóset	m
+N	car key	llave del carro	f
+N	house key	llave de la casa	f
+N	phone battery	batería del teléfono	f
+N	phone charger	cargador del teléfono	m
+N	phone case	funda de teléfono	f
+N	car door	puerta del carro	f
+N	kitchen table	mesa de la cocina	f
+N	kitchen counter	mostrador de la cocina	m

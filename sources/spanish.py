@@ -13,7 +13,7 @@ IRR = {
  'estar': dict(pres=W('estoy estás está estamos están'), strong='estuv', imp='está', sub2='estés'),
  'haber': dict(pres=W('he has ha hemos han'), strong='hub', fut='habr'),
  'tener': dict(yo='tengo', ch='ie', strong='tuv', fut='tendr', imp='ten'), 'venir': dict(yo='vengo', ch='ie', strong='vin', fut='vendr', imp='ven', ger='viniendo'),
- 'poner': dict(yo='pongo', strong='pus', fut='pondr', imp='pon', pp='puesto'), 'salir': dict(yo='salgo', fut='saldr', imp='sal'),
+ 'valer': dict(yo='valgo', fut='valdr'), 'poner': dict(yo='pongo', strong='pus', fut='pondr', imp='pon', pp='puesto'), 'salir': dict(yo='salgo', fut='saldr', imp='sal'),
  'hacer': dict(yo='hago', strong='hic', fut='har', imp='haz', pp='hecho'), 'decir': dict(yo='digo', ch='i', strong='dij', fut='dir', imp='di', pp='dicho'),
  'poder': dict(ch='ue', strong='pud', fut='podr', ger='pudiendo'), 'querer': dict(ch='ie', strong='quis', fut='querr'), 'saber': dict(yo='sé', strong='sup', fut='sabr', sub2='sepas'),
  'dar': dict(yo='doy', pret=W('di diste dio dimos dieron'), sub2='des'), 'ver': dict(yo='veo', pret=W('vi viste vio vimos vieron'), impf=W('veía veías veía veíamos veían'), pp='visto', sub2='veas'),

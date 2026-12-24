@@ -80,7 +80,7 @@ fall asleep ; dormir! ;
 look forward to ; esperar con ganas ;
 look good ; ver bien! ;
 look great ; ver muy bien! ;
-look up ; buscar ;
+look up * ; buscar ;
 look around ; mirar ;
 look into ; investigar ;
 sound like ; sonar ; =como
@@ -93,15 +93,15 @@ think so ; creer ; =que_sí
 think about it ; pensar ; =en_eso
 apply to ; postular! ; a
 ask out * ; invitar ; =a_salir
-calm down ; calmar! ;
-cheer up ; animar! ;
+calm down * ; calmar! ;
+cheer up * ; animar! ;
 slow down ; ir más despacio ;
 speed up ; acelerar ;
 shut up ; callar! ;
 stay up ; quedar despierto! ;
 stay up late ; dormir tarde! ;
 sleep in ; dormir hasta tarde ;
-stay in ; quedar en casa! ;
+stay in ; quedar! ; t:encasax
 go out with ; salir ; con
 date ; salir ; con
 go on ; seguir ;
@@ -121,9 +121,9 @@ blow up ; explotar ;
 break down ; descomponer! ;
 cut down on ; reducir ;
 drop off * ; dejar ;
-drop by ; pasar ;
-stop by ; pasar ;
-come by ; pasar ;
+drop by ; pasar ; t:porx
+stop by ; pasar ; t:porx
+come by ; pasar ; t:porx
 head out ; salir ;
 head to ; ir ; a
 head home ; ir a casa! ;
@@ -156,7 +156,7 @@ sort out ; resolver ;
 tear down ; derribar ;
 try out ; probar ;
 use up ; gastar ;
-warm up ; calentar ;
+warm up * ; calentar ;
 wave at ; saludar ;
 write down ; anotar ;
 write back * ; responder@ ;
@@ -231,7 +231,7 @@ give me a hand ; ayudar ; o:me
 give you a hand ; ayudar ; o:you
 give me a call ; llamar ; o:me
 give you a call ; llamar ; o:you
-fit in ; encajar ;
+fit in ; caber ; t:enx
 freak out ; asustar! ;
 fall apart ; deshacer! ;
 fall behind ; atrasar! ;
@@ -261,3 +261,148 @@ manage to ; lograr ; to
 look good on ; quedar bien@ ; a
 look great on ; quedar muy bien@ ; a
 look nice on ; quedar bien@ ; a
+start over ; empezar de nuevo ;
+swing by ; pasar ; t:porx
+pick out * ; escoger ;
+drive past ; pasar ;
+walk past ; pasar ; t:porx
+run into trouble ; tener problemas ;
+cut back on ; reducir ;
+cut back ; reducir ;
+let up ; aflojar ;
+dry up ; secar! ;
+pop up ; aparecer ;
+doze off ; dormir! ;
+cut out ; cortar! ;
+back up * ; respaldar ;
+come in last ; quedar en último lugar ;
+come in first ; quedar en primer lugar ;
+come in second ; quedar en segundo lugar ;
+grab a bite ; comer algo ;
+grab lunch ; almorzar ;
+grab dinner ; cenar ;
+grab breakfast ; desayunar ;
+grab a drink ; tomar algo ;
+grab a coffee ; tomar un café ;
+grab coffee ; tomar un café ;
+get coffee ; tomar un café ;
+do great ; salir muy bien ;
+stress out * ; estresar ;
+lose weight ; bajar de peso ;
+gain weight ; subir de peso ;
+put on weight ; subir de peso ;
+lay off * ; despedir ;
+shut down * ; cerrar ;
+make it to ; llegar ; a
+pay attention to ; prestar atención ; a
+pay attention ; prestar atención ;
+go for a walk ; salir a caminar ;
+go for a run ; salir a correr ;
+go for a swim ; ir a nadar ;
+go for a drive ; dar un paseo en carro ;
+take a walk ; dar un paseo ;
+go camping ; ir de campamento ;
+go fishing ; ir de pesca ;
+go hiking ; ir de excursión ;
+get a haircut ; cortar el pelo! ;
+do my best ; hacer lo mejor posible ;
+do your best ; hacer lo mejor posible ;
+do his best ; hacer lo mejor posible ;
+do her best ; hacer lo mejor posible ;
+do our best ; hacer lo mejor posible ;
+take it easy ; tomar con calma ; o:it
+get to know ; conocer ;
+turn in ; entregar ;
+tear up * ; romper ;
+burn down ; quemar! ;
+keep an eye on ; vigilar ;
+keep quiet ; guardar silencio ;
+keep calm ; mantener la calma ;
+stay calm ; mantener la calma ;
+keep it down ; bajar la voz ;
+keep your voice down ; bajar la voz ;
+keep going ; seguir ;
+move away ; mudar! ;
+walk out ; salir ;
+walk in ; entrar ;
+walk away ; ir! ;
+drive away ; ir! ;
+look just like ; parecer! ; a
+look exactly like ; parecer! ; a
+take after ; parecer! ; a
+yell at ; gritar@ ;
+make up for ; compensar ;
+fall for ; enamorar! ; de
+get fired up ; emocionar! ;
+hold on to ; agarrar! ; de
+sign in ; iniciar sesión ;
+pass by ; pasar ; t:porx
+rush to ; ir corriendo ; a
+stand in line ; hacer fila ;
+take turns ; turnar! ;
+take notes ; tomar apuntes ;
+take a test ; hacer un examen ;
+take a picture ; tomar una foto ;
+take a photo ; tomar una foto ;
+take pictures ; tomar fotos ;
+take photos ; tomar fotos ;
+take a trip ; hacer un viaje ;
+give a speech ; dar un discurso ;
+give birth ; dar a luz ;
+give me a break ; dejar en paz ; o:me
+get in trouble ; meter en problemas! ;
+get into trouble ; meter en problemas! ;
+get on my nerves ; poner nervioso@ ; o:me
+get in the way ; estorbar ;
+get cold ; enfriar! ;
+get dark ; oscurecer ;
+get late ; hacer tarde! ;
+get old ; envejecer ;
+get ready for ; preparar! ; para
+get ready to ; preparar! ; para
+get ready ; preparar! ;
+get some fresh air ; tomar aire fresco ;
+get stung ; picar ;
+go bad ; echar a perder! ;
+go blind ; quedar ciego! ;
+go crazy ; volver loco! ;
+go broke ; quedar sin dinero! ;
+go viral ; hacer viral! ;
+go up to ; acercar! ; a
+hang around ; quedar! ;
+have a baby ; tener un bebé ;
+have a crush on ; estar enamorado ; de
+have a party ; hacer una fiesta ;
+have a cold ; tener gripe ;
+have a seat ; sentar! ;
+have an argument ; discutir ;
+have feelings for ; sentir algo ; por
+have in common ; tener en común ;
+make a list ; hacer una lista ;
+make a wish ; pedir un deseo ;
+make a living ; ganar la vida! ;
+make noise ; hacer ruido ;
+make up ; reconciliar! ;
+make it on time ; llegar a tiempo ;
+mind my own business ; meter en lo mío! ;
+save up for ; ahorrar ; para
+save up ; ahorrar ;
+stick with ; seguir ; con
+talk about ; hablar ; de
+talk back to ; contestar mal@ ;
+tell the truth ; decir la verdad ;
+tell a lie ; decir una mentira ;
+think twice ; pensar dos veces ;
+trip over ; tropezar! ; con
+turn down the volume ; bajar el volumen ;
+wear out ; gastar! ;
+work overtime ; trabajar horas extras ;
+work from home ; trabajar desde casa ;
+work late ; trabajar hasta tarde ;
+mark down * ; rebajar ;
+cool off ; refrescar! ;
+cool down ; enfriar! ;
+throw a party ; hacer una fiesta ;
+put in ; instalar ;
+propose to ; proponer matrimonio@ ;
+bark at ; ladrar@ ;

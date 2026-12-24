@@ -7,6 +7,17 @@ from fontTools import subset
 from fontTools.varLib.instancer import instantiateVariableFont
 from fontTools.feaLib.builder import addOpenTypeFeaturesFromString
 from engine import Engine, Names
+from fontTools.otlLib.builder import AnySubstBuilder
+def can_add(self, mapping):
+    "fontTools rescans a lookup's whole mapping for every line added to it. This looks only at the lines that are new since the last call."
+    if mapping is None: return True
+    n, multi, liga = getattr(self, 'seen_', (0, False, False)); items = reversed(self.mapping.items())
+    for _ in range(len(self.mapping) - n):
+        k, v = next(items)
+        if k[0] != self.SUBTABLE_BREAK_: multi, liga = multi or len(v) > 1, liga or len(k) > 1
+    self.seen_ = (len(self.mapping), multi, liga)
+    return not (multi and any(len(k) > 1 for k in mapping)) and not (liga and any(len(v) > 1 for v in mapping.values()))
+AnySubstBuilder.can_add_mapping = can_add
 import spanish as es, lexicon as lx
 E = Engine(); T = E.tok; S = E.SET; TEXT = Names()                                  # TEXT: what a token finally prints
 def lit(name, text): T(name); TEXT[name] = text; return name
@@ -48,17 +59,20 @@ for en, v in lx.table(lx.ADJS):
 for k, w in {'good': 'buen', 'bad': 'mal', 'great': 'gran', 'first': 'primer', 'third': 'tercer'}.items(): lit(f'a:{k}:short', ' ' + w)
 VERBS = {}; VF = collections.defaultdict(list)                                    # VF: base -> its English forms
 def add_verb(key, sp, flags=''):
-    VERBS[key] = sp; T(key); sets['V'].append(key); [sets['V_'+c].append(key) for c in flags if c != '+']
+    VERBS[key] = sp; T(key); sets['V'].append(key); [sets['V_'+c].append(key) for c in flags if c not in '+~']
     if key[0] == 'h' and sp.split()[0] in lx.REFLEX: sets['V_r'].append(key) if key not in sets['V_r'] else None
 def third(b): return b[:-1] + 'ies' if re.search('[^aeiou]y$', b) else b + 'es' if re.search('(s|x|ch|sh|z|o)$', b) else b + 's'
-def ing(b, dbl): return b[:-2] + 'ying' if b.endswith('ie') else b[:-1] + 'ing' if b.endswith('e') and not b.endswith('ee') else b + (b[-1] if dbl else '') + 'ing'
+def ing(b, dbl):
+    dbl = dbl and b[-1] not in 'wxy'
+    return b[:-2] + 'ying' if b.endswith('ie') else b[:-1] + 'ing' if b.endswith('e') and not b.endswith('ee') else b + (b[-1] if dbl else '') + 'ing'
 for l in lx.table(lx.VERBS):
-    base, past, pp = l[0].split(); fl = l[1].split(); flags = ''.join(x for x in fl if len(x) == 1 and x != 'y'); sp = ' '.join(x for x in fl if len(x) > 1); key = 'v:' + base; sp, _, tail = sp.partition(' '); add_verb(key, sp, flags); tail = [lit('+:' + tail, ' ' + tail)] if tail else []
+    base, past, pp = l[0].split(); fl = l[1].split(); flags = ''.join(c for x in fl if len(x) == 1 or re.fullmatch('[a-z]?[+~]+', x) for c in x if c != 'y'); sp = ' '.join(x for x in fl if len(x) > 1 and not re.fullmatch('[a-z]?[+~]+', x)); key = 'v:' + base; sp, _, tail = sp.partition(' '); add_verb(key, sp, flags); tail = [lit('+:' + tail, ' ' + tail)] if tail else []
     if past == 'x' or '-' in base: continue
     if base in ('do', 'have'): continue
     dbl = '+' in flags or base in ('get', 'put', 'cut', 'run', 'swim', 'sit', 'stop', 'win', 'plan', 'begin', 'forget')
     VF[base] = [(base, 'B', 'P'), (third(base), '3', '3'), (ing(base, dbl), 'G', '-')] + [(past, 'D', 'X')] * (past != base) + [(pp, 'N', '-')] * (pp not in (base, past))
-    for w, a, b in VF[base]: form(w, 'V', *verb_cluster(key, a, b), *tail)
+    for w, a, b in VF[base]:
+        if '~' not in flags or a not in 'B3': form(w, 'V', *verb_cluster(key, a, b), *tail)      # ~ marks a verb whose plain form is nearly always a noun or an adjective
 for v in lx.HIDDEN + 'bajar subir oler colgar cuidar tirar limpiar parar preguntar preocupar hacer pagar pensar mirar esperar pedir salir apurar llegar soñar'.split() + ['comer fuera']: add_verb('h:' + v, v)
 add_verb('h:contar', 'contar', 'd'); add_verb('h:saber', 'saber'); add_verb('v:be', 'ser'); add_verb('h:tener', 'tener'); add_verb('h:hay', 'haber'); add_verb('h:llamar', 'llamar')
 hv = 'v:have'; form('have', 'V', *verb_cluster(hv, 'B', 'P')); form('has', 'V', *verb_cluster(hv, '3', '3')); form('had', 'V', *verb_cluster(hv, 'D', 'X')); form('having', 'V', *verb_cluster(hv, 'G', '-'))
@@ -130,7 +144,7 @@ for w, p in {"don't": ['m:do'], "doesn't": ['m:does'], "didn't": ['m:did'], "won
 # verb and particle: look for, get up. SPLIT holds the pairs that take an object in between: turn the light off
 SPLIT = {}
 for part in lx.PARTICLES.split(';'):
-    w = part.split(); verb0, particle, sp, res = w[0], ' '.join(w[1:-2]), w[-2], w[-1]; key = 'h:' + sp
+    w = part.split(); verb0, particle, sp, res = w[0], ' '.join(w[1:-2]), w[-2], w[-1]; key = 'h:' + sp + '=' * (verb0 in ('put', 'set')); sets['PUT='] += [key] * (key[-1] == '=' and key not in sets['PUT='])
     if key not in VERBS: add_verb(key, sp)
     if verb0 not in VF: print('no verb', verb0); continue
     for f, a, b in VF[verb0]:
@@ -176,16 +190,18 @@ P('years old', noun_cluster('n:year:p')); P('year old', noun_cluster('n:year'))
 P('shopping', verb_cluster('v:buy', 'G', '-'))
 
 for w in ('see', 'have', 'be', 'am'): FORMS[w + '!'] = FORMS[w]
+lit('t:porx', ' por'); lit('t:enx', ' en'); lit('t:encasax', ' en casa')
 # ---- phrases.txt: run out of, let me know, change your mind
 S_OF = {'have': [('have', 'B', 'P'), ('has', '3', '3'), ('had', 'D', 'X'), ('having', 'G', '-')], 'do': [('do', 'B', 'P'), ('does', '3', '3'), ('did', 'D', 'X'), ('doing', 'G', '-'), ('done', 'N', '-')]}
 for l in open(os.path.join(ROOT, 'sources', 'phrases.txt'), encoding='utf-8'):
     if l[0] == '#' or not l.strip(): continue
     en, sp, rest = (x.strip() for x in l.split(';')); split = en.endswith('*'); en = en.rstrip('* '); w0, _, tail = en.partition(' ')
     if sp == 'x': continue
-    mark = sp[-1] if sp[-1] in '!@' else ''; v, _, more = sp.rstrip('!@').partition(' '); key = 'h:' + v + mark; more = [lit('+:' + more, ' ' + more)] if more else []
-    if key not in VERBS: add_verb(key, v, {'!': 'r', '@': 'd'}.get(mark, ''))
+    mark = sp[-1] if sp[-1] in '!@' else ''; v, _, more = sp.rstrip('!@').partition(' '); key = 'h:' + v + mark + '=' * (w0 in ('put', 'shut', 'cut', 'set', 'let', 'hit', 'quit', 'spread', 'hurt')); more = [lit('+:' + more, ' ' + more)] if more else []
+    if key not in VERBS: add_verb(key, v, {'!': 'r', '@': 'd'}.get(mark, '')); sets['PUT='] += [key] * key.endswith('=')
     toks = more + [t if t[0] != '=' else lit('+:' + t[1:], ' ' + t[1:].replace('_', ' ')) for t in (t if t[0] == '=' or ':' in t or t in ('neg', 'to') else lit('t:' + t, ' ' + t) for t in rest.split())]
     sets['LIT'] += [t for t in toks if t.startswith('t:')]
+    if not (S_OF.get(w0) or VF.get(w0)): print('no verb for the phrase', en)
     for f, a, b in S_OF.get(w0) or VF[w0]:
         if tail: FORMS.pop(f'{f} {tail}', None); contract(f'{f} {tail}', verb_cluster(key, a, b), *toks)
         else: FORMS[f] = [x for x in FORMS[f] if x[0] != 'V']; form(f, 'V', *verb_cluster(key, a, b), *toks)
@@ -229,7 +245,33 @@ for f, a, b in VF['relax']: FORMS[f] = [x for x in FORMS[f] if x[0] != 'V']; for
 for w in ("happy thanksgiving",): form(w, 'INTJ', lit('INTJ:' + w, ' feliz Día de Acción de Gracias')); sets['INTJ'].append('INTJ:' + w)
 sets['V_d'] += [x for x in ('v:lie', 'v:happen', 'v:read', 'v:belong', 'v:sing', 'v:sell', 'v:present') if x in VERBS and x not in sets['V_d']]
 if 'h:renunciar' not in VERBS: add_verb('h:renunciar', 'renunciar')
-FORMS.pop('what happened')
+FORMS.pop('what happened'); FORMS.pop('you know what', None)
+# May the month, and June 3rd
+form('may', 'NAME', lit('NAME:may', ' mayo')); sets['NAME'].append('NAME:may'); lit('t:eld', ' el'); sets['LIT'].append('t:eld')
+for i in range(1, 32):
+    w = f"{i}{'th' if 10 < i < 14 else {1: 'st', 2: 'nd', 3: 'rd'}.get(i % 10, 'th')}"; t = lit('NUM:' + w, ' 1º' if False else ' ' + str(i)); sets['NUM'].append(t); sets['ORD'].append(t); form(w, 'NUM', t)
+sets['MONTH'] = ['NAME:' + m for m in 'january february march april may june july august september october november december'.split()]
+# all of us, both of them, most of my friends
+sets['TP'], sets['TS'], sets['TN'] = ['t:todos'], [], []
+for k, w, t in (('TP', 'both of them', 'los dos'), ('TN', 'both of us', 'los dos'), ('TN', 'the two of us', 'nosotros dos'), ('TN', 'all of us', 'todos nosotros'), ('TN', 'most of us', 'la mayoría de nosotros'), ('TN', 'some of us', 'algunos de nosotros'), ('TS', 'one of us', 'uno de nosotros'), ('TS', 'none of us', 'ninguno de nosotros'), ('TS', 'one of them', 'uno de ellos'), ('TS', 'none of them', 'ninguno de ellos'), ('TS', 'neither of us', 'ninguno de los dos'), ('TS', 'neither of them', 'ninguno de los dos'), ('TS', 'neither one', 'ninguno de los dos'), ('TP', 'all of them', 'todos'), ('TP', 'most of them', 'la mayoría de ellos'), ('TP', 'some of them', 'algunos de ellos'), ('TP', 'some people', 'algunas personas'), ('TP', 'most people', 'la mayoría de la gente'), ('TP', 'everybody else', 'todos los demás'), ('TP', 'everyone else', 'todos los demás'), ('TS', 'someone else', 'alguien más'), ('TS', 'somebody else', 'alguien más'), ('TS', 'nobody else', 'nadie más'), ('TS', 'no one else', 'nadie más'), ('TS', 'anyone else', 'alguien más'), ('TS', 'anybody else', 'alguien más')):
+    FORMS.pop(w, None); a = 't:' + w; lit(a, ' ' + t); sets[k].append(a); sets['LIT'].append(a); form(w, 'F', 'pa0', a)
+for w, t in {'most of': 'la mayoría de', 'some of': 'algunos de', 'one of': 'uno de', 'none of': 'ninguno de', 'half of': 'la mitad de', 'half': 'la mitad de', 'each of': 'cada uno de', 'many of': 'muchos de', 'a lot of': 'muchos de', 'the rest of': 'el resto de', 'a few of': 'algunos de', 'any of': 'alguno de'}.items():
+    a = lit('t:' + w, ' ' + t); sets['LIT'].append(a)
+    for d in 'my your his her our their these those the'.split():
+        if f'{w} {d}' not in FORMS: form(f'{w} {d}', 'F', 'pa0', a, *([x for x in FORMS[d][0][1] if x != 'pa0'] if d != 'her' else ['d:his']))
+for w in 'my your his her our their the these those'.split():
+    for q in ('both of', 'both'): form(f'{q} {w}', 'F', 'pa0', 'd:his' if w == 'her' else FORMS[w][0][1][-1], 'NUM:two')
+    if f'all of {w}' not in FORMS and w != 'the': form(f'all of {w}', 'F', 'pa0', 'd:allp', 'd:his' if w == 'her' else FORMS[w][0][1][-1])
+form('all of the', 'D', 'pa0', 'd:all')
+for w in ("can't", 'cannot', "couldn't", 'cant'): contract(w + ' make it', FORMS["couldn't" if w[0:3] == 'cou' else "can't"][0][1], verb_cluster('v:go', 'inf', '-'))
+form('sales', 'N', *noun_cluster(lit('n:sales', ' ventas'))); FORMS['sales'] = FORMS['sales'][-1:]; [sets[q].append('n:sales') for q in ('N', 'Nfp', 'Nx')]
+for a, w, c in (('n:goalg', 'gol', 'ms'), ('n:goalg:p', 'goles', 'mp'), ('n:gasg', 'gas', 'ms'), ('n:campfire', 'fuego', 'ms'), ('n:seasony', 'estación', 'fs')):
+    if a not in sets['N']: lit(a, ' ' + w); [sets[q].append(a) for q in ('N', 'N' + c, 'Nx')]
+for a, w in {'t:siento': 'siento', 't:esta': 'esta', 't:conquien': 'con quien', 't:lapena': 'la pena'}.items(): lit(a, ' ' + w); sets['LIT'].append(a)
+for w, sp, fl in (('caber', 'caber', ''), ('ver!', 'ver', 'r'), ('ir!', 'ir', 'r'), ('unir!', 'unir', 'r'), ('parecer!', 'parecer', 'r'), ('criar', 'criar', ''), ('valer', 'valer', ''), ('mandar@', 'mandar', 'd'), ('reunir!', 'reunir', 'r'), ('dejar', 'dejar', ''), ('subir', 'subir', ''), ('quedar!', 'quedar', 'r'), ('torcer!', 'torcer', 'r'), ('hacerfrio', 'hacer frío', '')):
+    if 'h:' + w not in VERBS: add_verb('h:' + w, sp, fl)
+for w in "battery garage roof tooth neighborhood city country company team project report plan song book story restaurant hotel beach park sky sun moon wind snow rain door window key wallet laptop computer screen printer website package mail order menu bill price gym pool bank airport road bridge engine tire garden lawn sink oven fridge washer dryer milk bread pizza soup steak chicken rice cake wine beer knee head stomach throat heart arm foot hand hair skin leg shirt dress jacket coat exam homework semester".split():
+    if w + "'s" not in FORMS and w in FORMS and FORMS[w][0][0] == 'N': contract(w + "'s", FORMS[w][0][1], be('is'))
 # casual spellings: gonna, wanna, gotta, dont, im
 contract('gonna', verb_cluster('v:go', 'G', '-'), 'to'); contract('wanna', verb_cluster('v:want', 'B', 'P'), 'to')
 for w in ('gotta', 'got to', 'have got to', "'ve got to"): contract(w, verb_cluster(hv, 'B', 'P'), 'c:que')
@@ -244,7 +286,7 @@ for f in list(FORMS):
 S.update(sets); S['P'] = ['p:'+x for x in PER + ['P', 'X', '3', '-']]; S['Pu'] = ['p:P', 'p:X', 'p:3']; S['O'] = ['o:me', 'o:you', 'o:him', 'o:her', 'o:it', 'o:us', 'o:them', 'o:guys']; S['SUB'] = ['s:I', 's:you', 's:he', 's:she', 's:it', 's:we', 's:they', 's:guys']; S['M'] = ['m:used', 'm:do', 'm:does', 'm:did', 'm:will', 'm:would']; S['DO'] = S['M'][1:4]
 S['MODV'] = ['h:poder', 'h:deber', 'h:preferir']; S['F'] = ['f:'+x for x in FIN + NONF + ['B', '3', 'D', 'G', 'N', 'W']]; S['FF'] = ['f:'+x for x in FIN if x != 'imp']; S['AND'] = ['CONJ:and', 'CONJ:or']; S['RAW'] = ['W:'+f for f in RAW]; S['UNK'] = ['unk', 'unkc']; S['PQ'] = ['p:'+x for x in PER + ['P', 'X', '3']]
 S['RX'] = [x for x in TEXT if x.startswith('r:')]
-S['MAIN'] = [t for k in 'V N A D WH ADV LOC PREP CONJ INTJ NUM NAME G LIT O SUB M UNK START STOP'.split() for t in S[k]] + 'to neg poss that her you it guys there oclock c:que com cln h:hay'.split()
+S['MAIN'] = [t for k in 'V N A D WH ADV LOC PREP CONJ INTJ NUM NAME G LIT O SUB M UNK START STOP'.split() for t in S[k]] + 'to neg poss that her you it guys there oclock c:que com cln h:hay q:cuanto t:porx t:enx t:encasax'.split()
 for k in S: S[k] = [t.replace(' ', '_') for t in S[k]]
 import rules
 def base_font():
