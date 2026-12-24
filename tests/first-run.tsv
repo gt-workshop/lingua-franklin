@@ -1,0 +1,161 @@
+id	english	font	grade	note	reference
+h001	I live near the old train station.	Vivo cerca de la estación de tren vieja.	right		Vivo cerca de la antigua estación de tren. | Vivo cerca de la vieja estación de tren.
+h002	My brother works at a hospital.	Mi hermano trabaja en un hospital.	right		Mi hermano trabaja en un hospital.
+h003	We eat breakfast at seven.	Desayunamos a las siete.	right		Desayunamos a las siete. | Nosotros desayunamos a las siete.
+h004	The children are playing in the park.	Los niños están jugando en el parque.	right		Los niños están jugando en el parque. | Los niños juegan en el parque.
+h005	She drinks coffee every morning.	Ella bebe café todas las mañanas.	right		Ella toma café todas las mañanas. | Toma café todas las mañanas. | Ella bebe café todas las mañanas.
+h006	It is raining again.	Está lloviendo otra vez.	right		Está lloviendo otra vez. | Está lloviendo de nuevo. | Otra vez está lloviendo.
+h007	You speak English very well.	Hablas inglés muy bien.	right		Hablas inglés muy bien. | Hablas muy bien inglés. | Tú hablas inglés muy bien.
+h008	My parents are at home right now.	Mis padres están en casa ahora mismo.	right		Mis padres están en casa ahora mismo. | Mis papás están en casa en este momento. | Mis padres están en casa en este momento.
+h009	The store opens at nine o'clock.	La tienda abre a las nueve.	right		La tienda abre a las nueve. | La tienda abre a las nueve en punto.
+h010	I am waiting for my friend outside.	Estoy esperando a mi amigo afuera.	right		Estoy esperando a mi amigo afuera. | Estoy esperando a mi amiga afuera.
+h011	There is a cat on the roof.	Hay un gato en el techo.	right		Hay un gato en el techo. | Hay un gato en el tejado. | Hay un gato sobre el techo.
+h012	Carlos plays the guitar on weekends.	Carlos toca la guitarra los fines de semana.	right		Carlos toca la guitarra los fines de semana.
+h013	They are watching a movie.	Ellos están viendo una película.	right		Están viendo una película. | Ellos están viendo una película. | Están mirando una película.
+h014	He knows my sister from school.	Él conoce a mi hermana de escuela.	understandable	Missing article: "de la escuela"	Él conoce a mi hermana de la escuela. | Conoce a mi hermana de la escuela.
+h015	Dinner is almost ready.	La cena está casi lista.	right		La cena está casi lista. | La cena ya casi está lista.
+h016	I have two dogs and a bird.	Tengo dos perros y un pájaro.	right		Tengo dos perros y un pájaro.
+h017	I forgot to buy bread.	Olvidé comprar pan.	right		Olvidé comprar pan. | Se me olvidó comprar pan. | Me olvidé de comprar pan.
+h018	We went to the beach last summer.	Fuimos a la playa el verano pasado.	right		Fuimos a la playa el verano pasado. | El verano pasado fuimos a la playa.
+h019	She called me three times.	Ella me llamó tres veces.	right		Me llamó tres veces. | Ella me llamó tres veces.
+h020	The bus arrived late.	El autobús llegó tarde.	right		El autobús llegó tarde. | El bus llegó tarde.
+h021	My grandmother made soup for everyone.	Mi abuela hizo sopa para todos.	right		Mi abuela hizo sopa para todos. | Mi abuela preparó sopa para todos.
+h022	They bought a new car.	Ellos compraron un carro nuevo.	right		Compraron un carro nuevo. | Compraron un auto nuevo. | Ellos compraron un coche nuevo.
+h023	I was sleeping when you knocked.	Estaba durmiendo cuando tocaste.	right		Estaba durmiendo cuando tocaste la puerta. | Yo estaba durmiendo cuando tocaste la puerta. | Estaba durmiendo cuando tocaste.
+h024	He broke his arm playing soccer.	Él se rompió el brazo jugar al fútbol.	understandable	Infinitive "jugar" should be gerund "jugando"	Se rompió el brazo jugando fútbol. | Él se rompió el brazo jugando al fútbol. | Se quebró el brazo jugando fútbol.
+h025	You left your jacket here.	Dejaste tu chaqueta aquí.	right		Dejaste tu chaqueta aquí. | Dejaste aquí tu chaqueta. | Dejaste tu chamarra aquí.
+h026	It snowed all night.	Nevó toda la noche.	right		Nevó toda la noche.
+h027	When I was little, I had a horse.	Cuando era pequeño, tuve un caballo.	right		Cuando era pequeño, tenía un caballo. | Cuando era pequeña, tenía un caballo. | Cuando era niño, tenía un caballo.
+h028	Maria wrote a letter to her uncle.	Maria escribió una carta a su tío.	right		María le escribió una carta a su tío. | María escribió una carta a su tío.
+h029	We have already eaten.	Ya hemos comido.	right		Ya comimos. | Ya hemos comido. | Nosotros ya comimos.
+h030	The teacher explained the lesson twice.	El maestro explicó la lección dos veces.	right		La maestra explicó la lección dos veces. | El maestro explicó la lección dos veces. | El profesor explicó la lección dos veces.
+h031	Someone stole my bicycle this morning.	Alguien robó mi bicicleta esta mañana.	right		Alguien me robó la bicicleta esta mañana. | Alguien robó mi bicicleta esta mañana. | Esta mañana me robaron la bicicleta.
+h032	I read that book last year.	Leí ese libro el año pasado.	right		Leí ese libro el año pasado. | El año pasado leí ese libro.
+h033	I will call you tomorrow.	Te llamaré mañana.	right		Te llamaré mañana. | Te voy a llamar mañana. | Mañana te llamo.
+h034	We are going to visit my aunt on Sunday.	Vamos a visitar a mi tía el domingo.	right		Vamos a visitar a mi tía el domingo. | El domingo vamos a visitar a mi tía.
+h035	She is going to be a doctor.	Ella va a ser médica.	right		Ella va a ser doctora. | Va a ser doctora. | Ella va a ser médica.
+h036	The plane will leave in twenty minutes.	El avión saldrá en veinte minutos.	right		El avión saldrá en veinte minutos. | El avión va a salir en veinte minutos. | El avión sale en veinte minutos.
+h037	They will be here soon.	Ellos estarán aquí pronto.	right		Estarán aquí pronto. | Van a estar aquí pronto. | Ellos estarán aquí pronto.
+h038	It will be hot this weekend.	Hará calor este fin de semana.	right		Hará calor este fin de semana. | Va a hacer calor este fin de semana. | Este fin de semana va a hacer calor.
+h039	I'm going to learn to drive.	Voy a aprender a conducir.	right		Voy a aprender a manejar. | Voy a aprender a conducir.
+h040	He will help us with the boxes.	Él nos ayudará con las cajas.	right		Él nos ayudará con las cajas. | Nos ayudará con las cajas. | Él nos va a ayudar con las cajas.
+h041	You will understand when you are older.	Entenderás cuando seas mayor.	right		Lo entenderás cuando seas mayor. | Entenderás cuando seas mayor. | Vas a entender cuando seas mayor.
+h042	My cousin is getting married in June.	Mi primo se está casando en junio.	understandable	Progressive cannot express a future plan; should be "se casa"	Mi primo se casa en junio. | Mi prima se casa en junio. | Mi primo se va a casar en junio.
+h043	We'll wait for you at the corner.	Te esperaremos en la esquina.	right		Te esperaremos en la esquina. | Te esperamos en la esquina. | Te vamos a esperar en la esquina.
+h044	The party will start at eight.	La fiesta empezará a las ocho.	right		La fiesta empezará a las ocho. | La fiesta va a empezar a las ocho. | La fiesta comenzará a las ocho.
+h045	I will bring the dessert.	Traeré el postre.	right		Yo llevo el postre. | Llevaré el postre. | Voy a traer el postre.
+h046	Someday I will live by the sea.	Algún día viviré por el mar.	understandable	Wrong preposition: "por el mar" should be "junto al mar"	Algún día viviré junto al mar. | Algún día voy a vivir junto al mar. | Algún día viviré cerca del mar.
+h047	David will arrive on Tuesday night.	David llegará el martes por la noche.	right		David llegará el martes por la noche. | David va a llegar el martes en la noche. | David llega el martes por la noche.
+h048	This medicine will make you feel better.	Esta medicina te hará sentirse mejor.	understandable	Reflexive mismatch: "te hará sentirse" should be "sentir" or "sentirte"	Esta medicina te hará sentir mejor. | Esta medicina te va a hacer sentir mejor. | Con esta medicina te sentirás mejor.
+h049	Do you have any brothers or sisters?	¿Tienes hermanos o hermanas?	right		¿Tienes hermanos? | ¿Tienes hermanos o hermanas?
+h050	Can you help me, please?	¿Puedes ayudarme, por favor?	right		¿Me puedes ayudar, por favor? | ¿Puedes ayudarme, por favor? | ¿Me ayudas, por favor?
+h051	Is your mother a teacher?	¿Es tu madre un maestro?	understandable	Wrong gender and unneeded article: "un maestro" for mother	¿Tu mamá es maestra? | ¿Tu madre es maestra? | ¿Tu madre es profesora?
+h052	Did you see the news last night?	¿Viste las noticias anoche?	right		¿Viste las noticias anoche? | ¿Anoche viste las noticias?
+h053	Are you coming with us?	¿Vienes con nosotros?	right		¿Vienes con nosotros? | ¿Vas a venir con nosotros?
+h054	Does this bus go downtown?	¿Este autobús va al centro?	right		¿Este autobús va al centro? | ¿Este bus va al centro?
+h055	Have you ever been to Mexico?	¿Has alguna vez estado en México?	understandable	Broken word order: "Has alguna vez estado"	¿Has estado alguna vez en México? | ¿Alguna vez has estado en México? | ¿Has ido alguna vez a México?
+h056	Is it far from here?	¿Está lejos de aquí?	right		¿Está lejos de aquí? | ¿Queda lejos de aquí?
+h057	Do they know the answer?	¿Ellos saben la respuesta?	right		¿Saben la respuesta? | ¿Ellos saben la respuesta?
+h058	Can I sit here?	¿Puedo sentarme aquí?	right		¿Puedo sentarme aquí? | ¿Me puedo sentar aquí?
+h059	Will you be home tonight?	¿Serás a casa esta noche?	wrong	"Serás a casa" is garbled; wrong verb and preposition for being home	¿Vas a estar en casa esta noche? | ¿Estarás en casa esta noche?
+h060	Did he say anything about me?	¿Él dijo algo sobre mí?	right		¿Dijo algo de mí? | ¿Dijo algo sobre mí? | ¿Él dijo algo de mí?
+h061	Are the windows closed?	¿Están las ventanas cerradas?	right		¿Están cerradas las ventanas? | ¿Las ventanas están cerradas?
+h062	Would you like something to drink?	¿Te gustaría algo para beber?	right		¿Quieres algo de tomar? | ¿Te gustaría tomar algo? | ¿Quieres algo de beber?
+h063	Is there a problem?	¿Hay un problema?	right		¿Hay algún problema? | ¿Hay un problema?
+h064	Should I take an umbrella?	¿Debería tomar un paraguas?	understandable	Literal "tomar"; carrying an umbrella is "llevar"	¿Debería llevar un paraguas? | ¿Debo llevar un paraguas? | ¿Debería llevar paraguas?
+h065	Where is the bathroom?	¿Dónde está el baño?	right		¿Dónde está el baño? | ¿Dónde queda el baño?
+h066	What time is it?	¿Qué hora es?	right		¿Qué hora es? | ¿Qué horas son?
+h067	How old is your son?	¿Cuántos años tiene tu hijo?	right		¿Cuántos años tiene tu hijo? | ¿Qué edad tiene tu hijo?
+h068	Why are you crying?	¿Por qué estás llorando?	right		¿Por qué estás llorando? | ¿Por qué lloras?
+h069	Who took this picture?	¿Quién tomó esta foto?	right		¿Quién tomó esta foto?
+h070	When does school start?	¿Cuándo empieza escuela?	understandable	Missing article: "la escuela"	¿Cuándo empiezan las clases? | ¿Cuándo comienzan las clases? | ¿Cuándo empieza la escuela?
+h071	How do you spell your name?	¿Cómo deletreas tu nombre?	right		¿Cómo se escribe tu nombre? | ¿Cómo se deletrea tu nombre?
+h072	What did you do last weekend?	¿Qué hiciste el fin de semana pasado?	right		¿Qué hiciste el fin de semana pasado? | ¿Qué hiciste el fin de semana?
+h073	Which one do you prefer?	¿Cuál prefieres?	right		¿Cuál prefieres?
+h074	How many people are coming?	¿Cuánta gente viene?	right		¿Cuántas personas vienen? | ¿Cuánta gente viene? | ¿Cuántas personas van a venir?
+h075	Where did you learn Spanish?	¿Dónde aprendiste español?	right		¿Dónde aprendiste español? | ¿Dónde aprendiste a hablar español?
+h076	What does this word mean?	¿Qué significa esta palabra?	right		¿Qué significa esta palabra? | ¿Qué quiere decir esta palabra?
+h077	Who are you talking to?	¿Quién estás hablando con?	understandable	Stranded preposition; should be "¿Con quién estás hablando?"	¿Con quién estás hablando? | ¿Con quién hablas?
+h078	What is the weather like today?	¿Qué tiempo hace hoy?	right		¿Cómo está el clima hoy? | ¿Qué tiempo hace hoy? | ¿Cómo está el tiempo hoy?
+h079	How was your trip?	¿Cómo estuvo tu viaje?	right		¿Cómo estuvo tu viaje? | ¿Cómo te fue en el viaje? | ¿Qué tal tu viaje?
+h080	Whose shoes are these?	¿De quién zapatos son esto?	understandable	English word order and wrong agreement: "De quién zapatos son esto"	¿De quién son estos zapatos?
+h081	Close the door, please.	Cierra la puerta, por favor.	right		Cierra la puerta, por favor.
+h082	Don't touch that!	¡No toques eso!	right		¡No toques eso!
+h083	Come here for a second.	Ven aquí por un segundo.	right		Ven aquí un segundo. | Ven acá un segundo. | Ven aquí un momento.
+h084	Turn left at the traffic light.	Dobla a la izquierda en el semáforo.	right		Dobla a la izquierda en el semáforo. | Gira a la izquierda en el semáforo. | Da vuelta a la izquierda en el semáforo.
+h085	Send me the address.	Envíame la dirección.	right		Mándame la dirección. | Envíame la dirección.
+h086	Let's eat outside.	Vamos a comer afuera.	right		Comamos afuera. | Vamos a comer afuera.
+h087	Wash your hands before dinner.	Lávate las manos antes de la cena.	right		Lávate las manos antes de cenar. | Lávate las manos antes de la cena.
+h088	Give this to your dad.	Da esto a tu papá.	right		Dale esto a tu papá. | Dale esto a tu padre.
+h089	Be careful with the stairs.	Ten cuidado con las escaleras.	right		Ten cuidado con las escaleras. | Cuidado con las escaleras.
+h090	Put the milk in the fridge.	Pon la leche en el refrigerador.	right		Pon la leche en el refrigerador. | Pon la leche en la nevera. | Mete la leche en el refrigerador.
+h091	Wait for me at the entrance.	Espérame en la entrada.	right		Espérame en la entrada.
+h092	Tell Ana I said hello.	Dile a Ana dije hola.	understandable	Missing "que", literal calque of "said hello"	Salúdame a Ana. | Dile a Ana que le mando saludos. | Saluda a Ana de mi parte.
+h093	Try the chicken, it's delicious.	Prueba el pollo, está delicioso.	right		Prueba el pollo, está delicioso. | Prueba el pollo, está riquísimo.
+h094	Turn off the lights before you leave.	Apaga las luces antes de que salgas.	right		Apaga las luces antes de salir. | Apaga las luces antes de irte.
+h095	Speak more slowly, please.	Habla más despacio, por favor.	right		Habla más despacio, por favor. | Habla más lento, por favor.
+h096	Write your name on this paper.	Escribe tu nombre en este papel.	right		Escribe tu nombre en este papel. | Escribe tu nombre en esta hoja.
+h097	I don't understand the question.	No entiendo la pregunta.	right		No entiendo la pregunta. | No comprendo la pregunta.
+h098	Sofia never answers her phone.	Sofia nunca responde su teléfono.	right		Sofía nunca contesta el teléfono. | Sofía nunca contesta su teléfono.
+h099	We don't have enough time.	No tenemos suficiente tiempo.	right		No tenemos suficiente tiempo. | No tenemos tiempo suficiente.
+h100	Nobody told me about the meeting.	Nadie me dijo sobre la reunión.	understandable	"Dijo sobre" lacks an object; needs "dijo nada de" or "habló de"	Nadie me avisó de la reunión. | Nadie me dijo nada de la reunión. | Nadie me habló de la reunión.
+h101	He isn't working today.	Él no está trabajando hoy.	right		Él no trabaja hoy. | Hoy no trabaja. | Él no está trabajando hoy.
+h102	There is nothing in the box.	No hay nada en la caja.	right		No hay nada en la caja.
+h103	I can't find my glasses.	No puedo encontrar mis lentes.	right		No encuentro mis lentes. | No puedo encontrar mis lentes. | No encuentro mis anteojos.
+h104	They didn't come to class yesterday.	Ellos no vinieron a clase ayer.	right		No vinieron a clase ayer. | Ellos no vinieron a clase ayer. | Ayer no vinieron a clase.
+h105	My phone doesn't work anymore.	Mi teléfono no funciona más.	right		Mi teléfono ya no funciona. | Mi celular ya no funciona.
+h106	You shouldn't eat so much sugar.	No deberías comer tanto azúcar.	right		No deberías comer tanta azúcar. | No debes comer tanta azúcar.
+h107	I haven't finished my homework yet.	No he terminado mi tarea todavía.	right		Todavía no he terminado mi tarea. | Aún no he terminado mi tarea. | Todavía no termino la tarea.
+h108	Nothing happened after that.	Nada pasó después de eso.	right		No pasó nada después de eso. | Después de eso no pasó nada. | Nada pasó después de eso.
+h109	This isn't my suitcase.	Esta no es mi maleta.	right		Esta no es mi maleta.
+h110	We won't be late.	No llegaremos tarde.	right		No vamos a llegar tarde. | No llegaremos tarde.
+h111	I have never eaten octopus.	Nunca he comido octopus.	wrong	Key word "octopus" left in English	Nunca he comido pulpo.
+h112	My father doesn't smoke or drink.	Mi padre no fuma o bebe.	understandable	"No fuma o bebe" should be "no fuma ni bebe"	Mi papá no fuma ni toma. | Mi padre no fuma ni bebe. | Mi padre no fuma ni toma.
+h113	The house has a red door.	La casa tiene una puerta roja.	right		La casa tiene una puerta roja. | La casa tiene la puerta roja.
+h114	My sister's hair is long and curly.	El pelo de mi hermana es largo y rizado.	right		Mi hermana tiene el pelo largo y rizado. | El pelo de mi hermana es largo y rizado. | El cabello de mi hermana es largo y rizado.
+h115	It's a small but comfortable room.	Es una pequeño pero habitación cómoda.	understandable	Broken word order and wrong agreement: "una pequeño pero habitación"	Es un cuarto pequeño pero cómodo. | Es una habitación pequeña pero cómoda.
+h116	Their garden is full of flowers.	Su jardín está lleno de flores.	right		Su jardín está lleno de flores. | El jardín de ellos está lleno de flores.
+h117	The water is too cold.	El agua está demasiado fría.	right		El agua está demasiado fría.
+h118	Our neighbors are friendly and quiet.	Nuestros vecinos son amables y tranquilos.	right		Nuestros vecinos son amables y tranquilos. | Nuestros vecinos son amigables y tranquilos.
+h119	This is the best restaurant in town.	Este es el mejor restaurante de pueblo.	wrong	"Restaurante de pueblo" means small-town restaurant, not best in town	Este es el mejor restaurante de la ciudad. | Este es el mejor restaurante del pueblo.
+h120	His new boss is very strict.	Su jefe nuevo es muy estricto.	right		Su nuevo jefe es muy estricto. | Su nueva jefa es muy estricta. | Su jefe nuevo es muy estricto.
+h121	The blue shirt is cheaper than the green one.	La camisa azul es más barata que el verde un.	understandable	Stray "un" and wrong gender; should be "la verde"	La camisa azul es más barata que la verde.
+h122	Laura's apartment is on the third floor.	El apartamento de Laura está en el tercer piso.	right		El apartamento de Laura está en el tercer piso. | El departamento de Laura está en el tercer piso.
+h123	You have beautiful eyes.	Tienes ojos hermosos.	right		Tienes unos ojos hermosos. | Tienes ojos hermosos. | Tienes unos ojos muy bonitos.
+h124	The streets are narrow and dark.	Las calles son estrechas y oscuras.	right		Las calles son estrechas y oscuras. | Las calles son angostas y oscuras.
+h125	My grandfather is eighty years old.	Mi abuelo es eighty años.	wrong	Key number "eighty" left in English, wrong verb "es"	Mi abuelo tiene ochenta años.
+h126	That was a very long movie.	Esa fue una película muy largo.	understandable	Wrong agreement: "película muy largo" should be "larga"	Esa fue una película muy larga. | Fue una película muy larga.
+h127	The soup tastes a little salty.	La sopa prueba un poco salada.	wrong	Wrong verb: "prueba" means tries or tests, not tastes	La sopa está un poco salada. | La sopa sabe un poco salada.
+h128	Your kitchen is as big as mine.	Tu cocina es tan grande como el mío.	understandable	Wrong gender: "el mío" should be "la mía"	Tu cocina es tan grande como la mía.
+h129	I like dancing with my friends.	Me gusta bailar con mis amigos.	right		Me gusta bailar con mis amigos. | Me gusta bailar con mis amigas.
+h130	She is afraid of spiders.	Ella tiene miedo a arañas.	understandable	Missing article: "miedo a las arañas"	Les tiene miedo a las arañas. | Ella les tiene miedo a las arañas. | Le dan miedo las arañas.
+h131	I miss you so much.	Te extraño tanto.	right		Te extraño mucho. | Te extraño muchísimo. | Te extraño tanto.
+h132	We are very tired today.	Estamos muy cansados hoy.	right		Estamos muy cansados hoy. | Hoy estamos muy cansados. | Hoy estamos muy cansadas.
+h133	My son loves strawberry ice cream.	A mi hijo le encanta el helado de fresa.	right		A mi hijo le encanta el helado de fresa. | A mi hijo le encanta el helado de frutilla.
+h134	Are you angry with me?	¿Estás enojado conmigo?	right		¿Estás enojado conmigo? | ¿Estás enojada conmigo? | ¿Estás molesto conmigo?
+h135	He hates getting up early.	Él odia levantarse temprano.	right		Odia levantarse temprano. | Él odia levantarse temprano. | Detesta levantarse temprano.
+h136	I'm happy to see you.	Estoy feliz de verte.	right		Me alegra verte. | Me alegro de verte. | Estoy feliz de verte.
+h137	They were worried about the exam.	Ellos estaban preocupados por el examen.	right		Estaban preocupados por el examen. | Ellos estaban preocupados por el examen. | Estaban preocupadas por el examen.
+h138	My feet hurt.	Los pies me duelen.	right		Me duelen los pies.
+h139	What kind of music do you like?	¿Qué música te gusta?	right		¿Qué tipo de música te gusta? | ¿Qué clase de música te gusta?
+h140	I feel much better now.	Me siento mucho mejor ahora.	right		Ahora me siento mucho mejor. | Me siento mucho mejor ahora. | Ya me siento mucho mejor.
+h141	Pedro is in love with his neighbor.	Pedro está enamorado de su vecino.	right		Pedro está enamorado de su vecina. | Pedro está enamorado de su vecino.
+h142	Don't be sad, everything will be fine.	No estés triste, todo estarás bien.	understandable	Wrong verb person: "todo estarás" should be "estará"	No estés triste, todo va a estar bien. | No estés triste, todo estará bien. | No estés triste, todo va a salir bien.
+h143	We really enjoyed the concert.	Realmente disfrutamos el concierto.	right		Disfrutamos mucho el concierto. | Nos gustó mucho el concierto. | Disfrutamos mucho del concierto.
+h144	I'm hungry and a little bored.	Tengo hambre y un poco aburrido.	understandable	Missing verb "estoy" before "un poco aburrido"	Tengo hambre y estoy un poco aburrido. | Tengo hambre y estoy un poco aburrida.
+h145	How much does this hat cost?	¿Cuánto cuesta este sombrero?	right		¿Cuánto cuesta este sombrero? | ¿Cuánto vale este sombrero?
+h146	I'd like a table for two.	Me gustaría una mesa para dos.	right		Quisiera una mesa para dos. | Me gustaría una mesa para dos.
+h147	Where can I buy a ticket?	¿Dónde puedo comprar un boleto?	right		¿Dónde puedo comprar un boleto? | ¿Dónde puedo comprar un pasaje? | ¿Dónde puedo comprar una entrada?
+h148	We have a reservation under the name Gómez.	Tenemos una reservación debajo del nombre Gó mez.	understandable	Literal "debajo del nombre" and name split as "Gó mez"	Tenemos una reservación a nombre de Gómez. | Tenemos una reserva a nombre de Gómez.
+h149	Can I pay with a credit card?	¿Puedo pagar con una tarjeta de crédito?	right		¿Puedo pagar con tarjeta de crédito? | ¿Se puede pagar con tarjeta de crédito?
+h150	The check, please.	La cuenta, por favor.	right		La cuenta, por favor.
+h151	My flight to Lima was canceled.	Mi vuelo a Lima era cancelado.	understandable	Wrong tense: "era cancelado" should be "fue cancelado"	Cancelaron mi vuelo a Lima. | Mi vuelo a Lima fue cancelado. | Se canceló mi vuelo a Lima.
+h152	Do you have this in a larger size?	¿Tienes esto en una talla más grande?	right		¿Tienes esto en una talla más grande? | ¿Lo tienes en una talla más grande? | ¿Tienes este en una talla más grande?
+h153	I'm just looking, thank you.	Estoy solo mirando, gracias.	right		Solo estoy mirando, gracias. | Solo estoy viendo, gracias.
+h154	We need a taxi to the airport.	Necesitamos un taxi al aeropuerto.	right		Necesitamos un taxi al aeropuerto. | Necesitamos un taxi para ir al aeropuerto. | Necesitamos un taxi para el aeropuerto.
+h155	The hotel includes breakfast and parking.	El hotel incluye el desayuno y estacionar.	understandable	Infinitive "estacionar" used for the noun "estacionamiento"	El hotel incluye desayuno y estacionamiento. | El hotel incluye el desayuno y el estacionamiento.
+h156	I lost my passport on the subway.	Perdí mi pasaporte en el metro.	right		Perdí mi pasaporte en el metro. | Perdí el pasaporte en el metro.
+h157	She spent all her money on souvenirs.	Ella gastó todo el su dinero en recuerdos.	understandable	Extra article: "todo el su dinero"	Gastó todo su dinero en recuerdos. | Ella gastó todo su dinero en recuerdos. | Se gastó todo el dinero en recuerdos.
+h158	Excuse me, which way is the museum?	Disculpa, ¿qué camino es el museo?	understandable	Literal "qué camino es"; should be "por dónde queda"	Disculpa, ¿por dónde queda el museo? | Disculpa, ¿por dónde está el museo? | Perdón, ¿por dónde queda el museo?
+h159	These shoes are too tight for me.	Estos zapatos son demasiado apretados para mí.	right		Estos zapatos me quedan demasiado apretados. | Estos zapatos me quedan muy apretados. | Estos zapatos me aprietan demasiado.
+h160	Keep the change.	Quédate con el cambio.	right		Quédate con el cambio. | Quédate con el vuelto.

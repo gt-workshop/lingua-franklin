@@ -19,6 +19,9 @@ class Font:
                 return True
             b.set_message_func(msg)
         hb.shape(s.font, b, {}); return ''.join(s.ch.get(s.order[i.codepoint], '') for i in b.glyph_infos)
+def tuning():
+    import glob
+    return [l for f in sorted(glob.glob(R + '/tests/tuning*.tsv')) for l in open(f, encoding='utf-8')]
 if __name__ == '__main__':
     F = Font(); a = [x for x in sys.argv[1:] if x not in ('-t', '-tt')]
     if a[0].endswith('.tsv'):

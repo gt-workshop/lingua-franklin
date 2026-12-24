@@ -188,6 +188,8 @@ def base_font():
     font.save(p); return TTFont(p)
 def main():
     font = base_font()
+    for t in font['cmap'].tables:
+        if t.isUnicode(): t.cmap[0x202F], t.cmap[0x2011] = t.cmap[32], t.cmap[45]      # WebKit redraws a typed space at full width and lays lines out a word at a time; a page can send these unbreakable forms instead
     cm = font.getBestCmap(); real = lambda ch: cm[ord(ch)]
     rules.letters(E, real, LET, DIG, RAW); rules.expand(E, FORMS, RAW, SPLIT); rules.grammar(E, TEXT, VERBS, lit); rules.write(E, TEXT, VERBS, real)
     order = font.getGlyphOrder(); new = list(E.glyph.values()) + ['gap']; from fontTools.ttLib.tables._g_l_y_f import Glyph
