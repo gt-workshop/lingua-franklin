@@ -204,6 +204,7 @@ for l in open(os.path.join(ROOT, 'sources', 'phrases.txt'), encoding='utf-8'):
     toks = more + [t if t[0] != '=' else lit('+:' + t[1:], ' ' + t[1:].replace('_', ' ')) for t in (t if t[0] == '=' or ':' in t or t in ('neg', 'to') else lit('t:' + t, ' ' + t) for t in rest.split())]
     sets['LIT'] += [t for t in toks if t.startswith('t:')]
     if not (S_OF.get(w0) or VF.get(w0)): print('no verb for the phrase', en)
+    if w0 in ('run', 'come', 'become'): sets['RUNV'].append(key)
     for f, a, b in S_OF.get(w0) or VF[w0]:
         if tail: FORMS.pop(f'{f} {tail}', None); contract(f'{f} {tail}', verb_cluster(key, a, b), *toks)
         else: FORMS[f] = [x for x in FORMS[f] if x[0] != 'V']; form(f, 'V', *verb_cluster(key, a, b), *toks)
@@ -256,7 +257,7 @@ for o, c in zip(ORDW, CARD):
 sets['MONTH'] = ['NAME:' + m for m in 'january february march april may june july august september october november december'.split()]
 # all of us, both of them, most of my friends
 sets['TP'], sets['TS'], sets['TN'] = ['t:todos'], [], []
-for k, w, t in (('TP', 'both of them', 'los dos'), ('TN', 'both of us', 'los dos'), ('TN', 'the two of us', 'nosotros dos'), ('TN', 'all of us', 'todos nosotros'), ('TN', 'most of us', 'la mayoría de nosotros'), ('TN', 'some of us', 'algunos de nosotros'), ('TS', 'one of us', 'uno de nosotros'), ('TS', 'none of us', 'ninguno de nosotros'), ('TS', 'one of them', 'uno de ellos'), ('TS', 'none of them', 'ninguno de ellos'), ('TS', 'neither of us', 'ninguno de los dos'), ('TS', 'neither of them', 'ninguno de los dos'), ('TS', 'neither one', 'ninguno de los dos'), ('TP', 'all of them', 'todos'), ('TP', 'most of them', 'la mayoría de ellos'), ('TP', 'some of them', 'algunos de ellos'), ('TP', 'some people', 'algunas personas'), ('TP', 'most people', 'la mayoría de la gente'), ('TP', 'everybody else', 'todos los demás'), ('TP', 'everyone else', 'todos los demás'), ('TS', 'someone else', 'alguien más'), ('TS', 'somebody else', 'alguien más'), ('TS', 'nobody else', 'nadie más'), ('TS', 'no one else', 'nadie más'), ('TS', 'anyone else', 'alguien más'), ('TS', 'anybody else', 'alguien más')):
+for k, w, t in (('TP', 'both of them', 'los dos'), ('TN', 'both of us', 'los dos'), ('TN', 'the two of us', 'nosotros dos'), ('TN', 'all of us', 'todos nosotros'), ('TN', 'most of us', 'la mayoría de nosotros'), ('TN', 'some of us', 'algunos de nosotros'), ('TS', 'one of us', 'uno de nosotros'), ('TS', 'none of us', 'ninguno de nosotros'), ('TS', 'one of them', 'uno de ellos'), ('TS', 'none of them', 'ninguno de ellos'), ('TS', 'neither of us', 'ninguno de los dos'), ('TS', 'neither of them', 'ninguno de los dos'), ('TS', 'neither one', 'ninguno de los dos'), ('TP', 'all of them', 'todos'), ('TP', 'most of them', 'la mayoría de ellos'), ('TP', 'some of them', 'algunos de ellos'), ('TP', 'some people', 'algunas personas'), ('TS', 'most people', 'la mayoría de la gente'), ('TP', 'everybody else', 'todos los demás'), ('TP', 'everyone else', 'todos los demás'), ('TS', 'someone else', 'alguien más'), ('TS', 'somebody else', 'alguien más'), ('TS', 'nobody else', 'nadie más'), ('TS', 'no one else', 'nadie más'), ('TS', 'anyone else', 'alguien más'), ('TS', 'anybody else', 'alguien más')):
     FORMS.pop(w, None); a = 't:' + w; lit(a, ' ' + t); sets[k].append(a); sets['LIT'].append(a); form(w, 'F', 'pa0', a)
 for w, t in {'most of': 'la mayoría de', 'some of': 'algunos de', 'one of': 'uno de', 'none of': 'ninguno de', 'half of': 'la mitad de', 'half': 'la mitad de', 'each of': 'cada uno de', 'many of': 'muchos de', 'a lot of': 'muchos de', 'the rest of': 'el resto de', 'a few of': 'algunos de', 'any of': 'alguno de'}.items():
     a = lit('t:' + w, ' ' + t); sets['LIT'].append(a)
@@ -276,6 +277,7 @@ for w, sp, fl in (('caber', 'caber', ''), ('sentir', 'sentir', '+'), ('pasear', 
 # casual spellings: gonna, wanna, gotta, dont, im
 contract('gonna', verb_cluster('v:go', 'G', '-'), 'to'); contract('wanna', verb_cluster('v:want', 'B', 'P'), 'to')
 form('got!', 'V', *verb_cluster('v:get', 'D', 'X'))
+lit('n:petfish', ' pez'); [sets[q].append('n:petfish') for q in ('N', 'Nms', 'Nx')]
 for w, a, c in (('feel_that!', 'B', 'P'), ('feels_that!', '3', '3'), ('felt_that!', 'D', 'X')): form(w, 'V', *verb_cluster('h:sentir', a, c), 'c:que')
 FORMS['second!'] = [('A', next(v for k, v in FORMS['second'] if k == 'A'))] if any(k == 'A' for k, v in FORMS['second']) else FORMS['third']
 form('much!', 'ADV', lit('ADV:much!', ' mucho')); sets['ADV'].append('ADV:much!')

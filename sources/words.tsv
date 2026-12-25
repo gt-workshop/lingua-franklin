@@ -1359,7 +1359,7 @@ ADV	otherwise	de lo contrario
 V	tend tended tended	tender	m w
 ADV	therefore	por lo tanto	
 N	progress	progreso	m u
-N	server	servidor	m
+N	server	mesero	m h
 N	haven	refugio	m
 N	surface	superficie	f
 N	spirit	espíritu	m
@@ -1494,7 +1494,7 @@ N	universe	universo	m
 N	portion	porción	f
 N	mail	correo	m u
 V	mail mailed mailed	enviar	d
-N	shot	tiro	m
+N	shot	inyección	f
 N	communication	comunicación	f
 N	evolution	evolución	f u
 N	era	era	f
@@ -4598,7 +4598,7 @@ N	hate	odio	m u
 N	worry	preocupación	f
 N	use	uso	m
 N	turn	turno	m
-N	move	movimiento	m
+N	move	mudanza	f
 N	jump	salto	m
 N	throw	lanzamiento	m
 N	catch	trampa	f
@@ -7177,3 +7177,41 @@ A	thursday's	del_jueves
 A	friday's	del_viernes	
 A	saturday's	del_sábado	
 A	sunday's	del_domingo	
+N	supper	cena	f
+N	flu shot	vacuna contra la gripe	f
+N	subway stop	parada de metro	f
+N	surprise party	fiesta sorpresa	f
+N	swim team	equipo de natación	m
+N	connecting flight	vuelo de conexión	m
+N	first aid kit	botiquín	m
+N	sitter	niñera	f h
+N	shift supervisor	supervisor de turno	m h
+N	check engine light	luz del motor	f
+N	back window	ventana trasera	f
+N	front window	ventana delantera	f
+N	extra charge	cargo extra	m
+N	straw hat	sombrero de paja	m
+CONJ	ever since	desde que	
+ADV	by hand	a mano	
+ADV	straight to voicemail	directo al buzón de voz	
+ADV	a day ahead	con un día de anticipación	
+A	bright red	de_rojo_brillante	
+A	dark red	de_rojo_oscuro	
+A	light red	de_rojo_claro	
+A	bright blue	de_azul_brillante	
+A	dark blue	de_azul_oscuro	
+A	light blue	de_azul_claro	
+A	bright green	de_verde_brillante	
+A	dark green	de_verde_oscuro	
+A	light green	de_verde_claro	
+A	bright yellow	de_amarillo_brillante	
+A	dark yellow	de_amarillo_oscuro	
+A	light yellow	de_amarillo_claro	
+A	bright pink	de_rosa_brillante	
+A	dark pink	de_rosa_oscuro	
+A	light pink	de_rosa_claro	
+A	bright orange	de_anaranjado_brillante	
+A	dark orange	de_anaranjado_oscuro	
+A	light orange	de_anaranjado_claro	
+A	upstairs!	de_arriba	
+A	downstairs!	de_abajo	

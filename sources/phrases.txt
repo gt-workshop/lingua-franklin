@@ -510,3 +510,11 @@ blow out * ; apagar ;
 run errands ; hacer mandados ;
 take attendance ; pasar lista ;
 get in line ; hacer fila ;
+agree to ; aceptar ; to
+rent for ; alquilar! ; por
+chew up * ; masticar ;
+clear up ; desaparecer ;
+come back on ; volver ;
+go straight ; seguir derecho ;
+become friends ; hacer amigos! ;
+become friends with ; hacer amigo! ; de
