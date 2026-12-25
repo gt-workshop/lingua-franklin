@@ -7,7 +7,7 @@ go up ; subir ;
 go down ; bajar ;
 come up with ; inventar ;
 come up ; surgir ;
-figure out ; resolver ;
+figure out * ; resolver ;
 hang out with ; pasar el rato ; con
 hang out ; pasar el rato ;
 give in ; ceder ;
@@ -200,7 +200,7 @@ feel bad ; sentir mal! ;
 feel good ; sentir bien! ;
 feel better ; sentir mejor! ;
 feel sick ; sentir mal! ;
-do the dishes ; lavar los platos ;
+do the dishes ; lavar los platos# ;
 do the laundry ; lavar la ropa ;
 do laundry ; lavar la ropa ;
 do well ; salir bien ;
@@ -406,3 +406,75 @@ throw a party ; hacer una fiesta ;
 put in ; instalar ;
 propose to ; proponer matrimonio@ ;
 bark at ; ladrar@ ;
+leave for work ; salir ; =para_el_trabajo
+leave for school ; salir ; =para_la_escuela
+let out * ; sacar ;
+dry out ; secar! ;
+go over to ; ir ; PREP:to
+come over to ; venir ; PREP:to
+walk over to ; caminar ; PREP:to
+drive over to ; manejar ; PREP:to
+lock up ; cerrar con llave ;
+ring the doorbell ; tocar el timbre ;
+ring the bell ; tocar el timbre ;
+have over * ; invitar ;
+hear from ; saber ; de
+hear about ; saber ; de
+let it slip ; revelar ; o:it
+mean it ; hablar en serio ;
+tear out * ; arrancar ;
+look over * ; revisar ;
+have a chance to ; tener la oportunidad ; =de to
+get a chance to ; tener la oportunidad ; =de to
+catch a cold ; resfriar! ;
+throw away * ; tirar ;
+work out ; hacer ejercicio ;
+blow over * ; derribar ;
+name after ; nombrar ; =por
+give away * ; regalar ;
+plan on ; planear ;
+fill out * ; llenar ;
+hand in * ; entregar ;
+hand out * ; repartir ;
+run low on ; quedar! ; =con_poco
+put away * ; guardar ;
+take apart * ; desarmar ;
+bring back * ; devolver ;
+clean up * ; limpiar ;
+clean out * ; limpiar ;
+call off * ; cancelar ;
+call in sick ; reportar enfermo! ;
+count on ; contar ; con
+keep up with ; seguir el ritmo ; de
+miss out on ; perder! ;
+step on ; pisar ;
+give us a ride ; llevar ; o:us
+give them a ride ; llevar ; o:them
+give him a hand ; ayudar ; o:him
+give her a hand ; ayudar ; o:her
+give us a hand ; ayudar ; o:us
+give them a hand ; ayudar ; o:them
+give him a call ; llamar ; o:him
+give her a call ; llamar ; o:her
+give us a call ; llamar ; o:us
+give them a call ; llamar ; o:them
+go for a ride ; dar un paseo ;
+make an appointment ; hacer una cita ;
+make dinner ; preparar la cena ;
+make breakfast ; preparar el desayuno ;
+make lunch ; preparar el almuerzo ;
+make the bed ; tender la cama ;
+do homework ; hacer la tarea ;
+hold the door ; detener la puerta ;
+roll out * ; extender ;
+get a haircut ; cortar el pelo! ;
+get my hair cut ; cortar el pelo! ;
+get your hair cut ; cortar el pelo! ;
+get his hair cut ; cortar el pelo! ;
+get her hair cut ; cortar el pelo! ;
+take that long ; tardar tanto ;
+take so long ; tardar tanto ;
+take too long ; tardar demasiado ;
+take long ; tardar mucho ;
+take a while ; tardar un rato ;
+take forever ; tardar una eternidad ;

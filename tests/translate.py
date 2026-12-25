@@ -24,7 +24,7 @@ def tuning():
     return [l for f in sorted(glob.glob(R + '/tests/tuning*.tsv')) for l in open(f, encoding='utf-8')]
 if __name__ == '__main__':
     F = Font(); a = [x for x in sys.argv[1:] if x not in ('-t', '-tt')]
-    if a[0].endswith('.tsv'):
+    if a[0].endswith(('.tsv', '.txt')):
         for l in open(a[0], encoding='utf-8'):
             en = l.rstrip('\n').split('\t')[0]
             if en: print(en, '→', F.text(en))

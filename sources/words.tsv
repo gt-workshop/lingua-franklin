@@ -5394,7 +5394,6 @@ ADV	until dark	hasta el anochecer
 ADV	long	mucho tiempo	
 ADV	longer	más tiempo	
 ADV	any longer	más tiempo	
-ADV	that long	tanto tiempo	
 ADV	that much	tanto	
 ADV	this much	tanto	
 ADV	way too much	demasiado	
@@ -5533,7 +5532,6 @@ ADV	to be fair	a decir verdad
 ADV	for example	por ejemplo	
 ADV	in fact	de hecho	
 ADV	no wonder	con razón	
-ADV	after that	después de eso	
 ADV	before that	antes de eso	
 ADV	besides	además	
 ADV	also	también	
@@ -5595,7 +5593,7 @@ LOC	at our place	en nuestra casa
 LOC	at my house	en mi casa	
 LOC	at your house	en tu casa	
 LOC	at the office	en la oficina	
-LOC	at lunch	almorzando	
+LOC	at lunch	en el almuerzo	
 LOC	at the door	en la puerta	
 LOC	at the table	en la mesa	
 LOC	at the dinner table	en la mesa	
@@ -6461,7 +6459,7 @@ N	kick	patada	f
 N	knock	golpe	m
 N	land	tierra	f u
 N	lead	ventaja	f
-N	lift	aventón	m
+N	lift	ascensor	m
 N	mark	marca	f
 N	measure	medida	f
 N	mention	mención	f
@@ -6512,3 +6510,219 @@ N	phone case	funda de teléfono	f
 N	car door	puerta del carro	f
 N	kitchen table	mesa de la cocina	f
 N	kitchen counter	mostrador de la cocina	m
+N	flat	apartamento	m
+N	lorry	camión	m
+N	pavement	acera	f
+N	trousers	pantalones	m p
+N	sweets	dulces	m p
+N	biscuit	galleta	f
+N	colour	color	m
+N	neighbour	vecino	m h j
+N	neighbourhood	barrio	m
+N	autumn	otoño	m u
+N	rubbish	basura	f u
+N	cinema	cine	m
+N	petrol	gasolina	f u
+N	car park	estacionamiento	m
+N	jumper	suéter	m
+N	nappy	pañal	m
+N	postcode	código postal	m
+N	aubergine	berenjena	f
+N	courgette	calabacín	m
+N	centre	centro	m
+N	theatre	teatro	m
+N	metre	metro	m
+N	litre	litro	m
+N	pyjamas	pijama	m
+N	tyre	llanta	f
+N	programme	programa	m
+N	aeroplane	avión	m
+N	motorway	autopista	f
+N	crisps	papitas	f p
+N	plaster	curita	f
+N	torch	linterna	f
+A	grey	gris	
+A	favourite	favorito	
+A	cosy	acogedor	
+V	realise realised realised	notar	c
+V	recognise recognised recognised	reconocer	
+V	organise organised organised	organizar	
+V	apologise apologised apologised	disculpar	r
+A	tonight's	de_esta_noche	
+A	today's	de_hoy	
+A	yesterday's	de_ayer	
+A	tomorrow's	de_mañana	
+A	last night's	de_anoche	
+A	this morning's	de_esta_mañana	
+A	this week's	de_esta_semana	
+A	last week's	de_la_semana_pasada	
+A	next week's	de_la_próxima_semana	
+A	this year's	de_este_año	
+A	last year's	del_año_pasado	
+N	streetlight	farola	f
+N	street light	farola	f
+N	firework	fuego artificial	m
+N	fireworks	fuegos artificiales	m p
+N	farmers market	mercado de agricultores	m
+N	farmer's market	mercado de agricultores	m
+N	hardware store	ferretería	f
+N	pet store	tienda de mascotas	f
+N	thrift store	tienda de segunda mano	f
+N	paper towel	toalla de papel	f
+N	bell pepper	pimiento	m
+N	peppers	pimientos	m p
+N	hot pepper	chile	m
+N	time off	días libres	m p
+N	days off	días libres	m p
+N	water pipe	tubería	f
+N	band practice	ensayo de la banda	m
+N	baby shower	baby shower	m
+N	parking space	lugar para estacionar	m
+N	parking garage	estacionamiento	m
+N	smoke detector	detector de humo	m
+N	smoke alarm	detector de humo	m
+N	dish soap	jabón para platos	m
+N	trash bag	bolsa de basura	f
+N	garbage can	bote de basura	m
+N	recycling bin	contenedor de reciclaje	m
+N	doorknob	perilla	f
+N	lightbulb	foco	m
+N	extension cord	extensión	f
+N	car seat	asiento para el carro	m
+N	diaper bag	pañalera	f
+N	playground	parque infantil	m
+N	swim lesson	clase de natación	f
+N	piano lesson	clase de piano	f
+N	permission slip	permiso	m
+N	school bus	autobús escolar	m
+N	lunchbox	lonchera	f
+N	lunch box	lonchera	f
+N	spelling test	examen de ortografía	m
+N	science project	proyecto de ciencias	m
+N	science fair	feria de ciencias	f
+N	book report	informe de lectura	m
+N	substitute teacher	maestro suplente	m h j
+N	stitches	puntos	m p
+N	crutches	muletas	f p
+N	cough syrup	jarabe para la tos	m
+N	eye doctor	oculista	m h j
+N	mail carrier	cartero	m h j
+N	mailman	cartero	m h j
+N	landscaper	jardinero	m h j
+N	handyman	técnico	m h j
+N	roofer	techador	m h j
+N	realtor	agente de bienes raíces	m h j
+N	co-worker	colega	m h
+N	great-grandmother	bisabuela	f h
+N	great-grandfather	bisabuelo	m h
+N	sweatshirt	sudadera	f
+N	sweatpants	pantalones deportivos	m p
+N	rain boots	botas de lluvia	f p
+N	bug spray	repelente	m u
+N	casserole	guiso	m
+N	mashed potatoes	puré de papas	m u
+N	baked potato	papa asada	f
+N	sweet potato	camote	m
+N	green beans	ejotes	m p
+N	fried rice	arroz frito	m u
+N	maple syrup	jarabe de arce	m u
+N	whipped cream	crema batida	f u
+N	oven mitt	guante de cocina	m
+N	cutting board	tabla de cortar	f
+N	measuring cup	taza medidora	f
+N	paper plate	plato de papel	m
+N	shopping list	lista de compras	f
+N	grocery list	lista del supermercado	f
+N	to-do list	lista de tareas	f
+N	down payment	enganche	m
+N	security deposit	depósito	m
+N	tax return	declaración de impuestos	f
+N	pay raise	aumento de sueldo	m
+N	job offer	oferta de trabajo	f
+N	cover letter	carta de presentación	f
+N	staff meeting	reunión de personal	f
+N	team meeting	reunión de equipo	f
+N	conference call	llamada de conferencia	f
+N	night shift	turno de noche	m
+N	business trip	viaje de negocios	m
+N	work trip	viaje de trabajo	m
+N	spare tire	llanta de repuesto	f
+N	jumper cables	cables para la batería	m p
+N	shortcut	atajo	m
+N	weather forecast	pronóstico del tiempo	m
+N	book club	club de lectura	m
+N	library card	tarjeta de la biblioteca	f
+N	yard sale	venta de garaje	f
+N	garage sale	venta de garaje	f
+N	garage door	puerta del garaje	f
+N	front yard	jardín delantero	m
+N	backyard	patio trasero	m
+N	guest room	cuarto de invitados	m
+N	first half	primera mitad	f
+N	second half	segunda mitad	f
+N	final score	marcador final	m
+N	overdue book	libro atrasado	m
+N	backache	dolor de espalda	m
+N	earache	dolor de oído	m
+N	runny nose	nariz congestionada	f
+N	upstairs neighbor	vecino de arriba	m h
+N	downstairs neighbor	vecino de abajo	m h
+N	ride home	transporte a casa	m u
+A	soaking wet	empapado	e
+A	booked	reservado	e
+A	out of order	descompuesto	e
+A	clogged	tapado	e
+A	flooded	inundado	e
+A	jet-lagged	cansado por el viaje	e
+A	carsick	mareado	e
+A	grounded	castigado	e
+A	wide awake	completamente despierto	e
+A	half asleep	medio dormido	e
+A	laid off	despedido	e
+A	self-employed	autónomo	
+A	part-time	de_medio_tiempo	
+A	full-time	de_tiempo_completo	
+A	last-minute	de_último_momento	
+A	sunburned	quemado por el sol	e
+V	crave craved craved	anhelar	
+V	squeak squeaked squeaked	rechinar	
+V	overflow overflowed overflowed	desbordar	r
+ADV	once a year	una vez al año	
+ADV	before anyone else	antes que nadie	
+ADV	before anyone else does	antes que nadie	
+ADV	before everyone else	antes que todos	
+ADV	when you get a minute	cuando tengas un minuto	
+ADV	when you get a chance	cuando puedas	
+ADV	when you have a minute	cuando tengas un minuto	
+ADV	when you have a chance	cuando puedas	
+ADV	if you get a chance	si puedes	
+ADV	the middle of the night	plena noche	
+ADV	over the holidays	durante las fiestas	
+ADV	by the time i got there	para cuando llegué	
+ADV	on the way to school	de camino a la escuela	
+ADV	first thing tomorrow	mañana a primera hora	
+ADV	for the last time	por última vez	
+ADV	for a change	para variar	
+ADV	just now	ahora mismo	
+ADV	in no time	en un instante	
+ADV	back up	de nuevo	
+ADV	so long	tanto tiempo	
+LOC	standing up	de pie	
+LOC	next door	al lado	
+LOC	across the street	al otro lado de la calle	
+LOC	across the street from	enfrente de	
+LOC	in the back	atrás	
+LOC	in the front	adelante	
+CONJ	once	una vez que	
+CONJ	until	hasta que	
+N	cheque	cheque	m
+PREP	outside	fuera de	
+PREP	inside	dentro de	
+PREP	across from	enfrente de	
+PREP	down	por	
+PREP	past	pasando	
+ADV	over for dinner	a cenar	
+ADV	over for lunch	a almorzar	
+A	on!	encendido	e
+A	off!	apagado	e
+N	ride!	aventón	m

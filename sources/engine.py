@@ -37,7 +37,7 @@ class Engine:
     def mapping(e, pairs):
         key = tuple(sorted((k, tuple(v)) for k, v in pairs.items()))
         if key not in e.maps:
-            e.maps[key] = n = f'm{len(e.maps)}'; e.order.append(('lookup ' + n + ' useExtension {\n' + ''.join(f'  sub {a} by {" ".join(b)};\n' for a, b in pairs.items()) + '} ' + n + ';'))
+            e.maps[key] = n = f'm{len(e.maps)}'; e.order.append(('lookup ' + n + ' useExtension {\n' + ''.join('  subtable;\n' * (i % 4000 == 3999) + f'  sub {a} by {" ".join(b)};\n' for i, (a, b) in enumerate(pairs.items())) + '} ' + n + ';'))   # one subtable holds 64 KB
         return e.maps[key]
     def raw(e, body, flag=''):
         "Add a lookup. A long word list is cut into several, because one subtable holds at most 64 KB."
