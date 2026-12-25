@@ -1,7 +1,7 @@
 // browsers.cjs: every tuning sentence, measured in Chromium and WebKit against HarfBuzz. Needs playwright-core.
 // Sentences go in with the unbreakable space and hyphen, as on the page: WebKit redraws ordinary spaces at full width and measures a line one word at a time.
 const pw = require('playwright-core'), fs = require('fs'), path = require('path'), root = path.join(__dirname, '..');
-const J = JSON.parse(fs.readFileSync(root + '/proofs/widths.json')), font = fs.readFileSync(root + '/site/LinguaFranklin.woff2').toString('base64');
+const J = JSON.parse(fs.readFileSync(root + '/proofs/widths.json')), font = fs.readFileSync(root + '/fonts/LinguaFranklin.woff2').toString('base64');
 const page = `<!doctype html><meta charset=utf-8><style>@font-face{font-family:L;src:url(data:font/woff2;base64,${font})}body{font:100px L;white-space:nowrap}span{position:absolute}</style><body>`;
 Promise.all(['chromium', 'webkit'].map(async n => {
   const b = await pw[n].launch();

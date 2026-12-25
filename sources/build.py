@@ -309,8 +309,8 @@ S['MAIN'] = [t for k in 'V N A D WH ADV LOC PREP CONJ INTJ NUM NAME G LIT O SUB 
 for k in S: S[k] = [t.replace(' ', '_') for t in S[k]]
 import rules
 def base_font():
-    "Katagami Sans at one weight, Latin only. Kept in proofs/ so a rebuild skips this step."
-    os.makedirs(f'{ROOT}/proofs', exist_ok=True); p = f'{ROOT}/proofs/base.ttf'
+    "Katagami Sans at one weight, Latin only. The letters are kept beside this file. Without them, they are cut again from a Katagami checkout."
+    p = f'{ROOT}/sources/KatagamiSans500.ttf'
     if os.path.exists(p): return TTFont(p)
     font = instantiateVariableFont(TTFont(os.path.expanduser('~/repos/Katagami/fonts/sans/KatagamiSans[wght].ttf')), {'wght': 500})
     o = subset.Options(); o.layout_features = ['kern']; o.name_IDs = ['*']; o.notdef_outline = True; sb = subset.Subsetter(o); sb.populate(unicodes=[*range(32, 127), *map(ord, 'áéíóúñüÁÉÍÓÚÑÜ¿¡’‘“”–…€')]); sb.subset(font)
