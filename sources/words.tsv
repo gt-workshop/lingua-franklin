@@ -5842,7 +5842,6 @@ INTJ	is this seat taken	está ocupado este asiento
 INTJ	is it just me	soy solo yo	
 INTJ	what's new	qué hay de nuevo	
 INTJ	how much is it	cuánto cuesta	
-INTJ	how much is this	cuánto cuesta esto	
 V	clear cleared cleared	despejar	~
 V	cool cooled cooled	enfriar	r~
 V	ship shipped shipped	enviar	d+~
@@ -6706,7 +6705,6 @@ ADV	for a change	para variar
 ADV	just now	ahora mismo	
 ADV	in no time	en un instante	
 ADV	back up	de nuevo	
-ADV	so long	tanto tiempo	
 LOC	standing up	de pie	
 LOC	next door	al lado	
 LOC	across the street	al otro lado de la calle	
@@ -6726,3 +6724,456 @@ ADV	over for lunch	a almorzar
 A	on!	encendido	e
 A	off!	apagado	e
 N	ride!	aventón	m
+ADV	so long	tanto tiempo	
+ADV	on monday mornings	los lunes por la mañana	
+ADV	monday mornings	los lunes por la mañana	
+ADV	on monday afternoons	los lunes por la tarde	
+ADV	monday afternoons	los lunes por la tarde	
+ADV	on monday evenings	los lunes por la noche	
+ADV	monday evenings	los lunes por la noche	
+ADV	on monday nights	los lunes por la noche	
+ADV	monday nights	los lunes por la noche	
+ADV	on tuesday mornings	los martes por la mañana	
+ADV	tuesday mornings	los martes por la mañana	
+ADV	on tuesday afternoons	los martes por la tarde	
+ADV	tuesday afternoons	los martes por la tarde	
+ADV	on tuesday evenings	los martes por la noche	
+ADV	tuesday evenings	los martes por la noche	
+ADV	on tuesday nights	los martes por la noche	
+ADV	tuesday nights	los martes por la noche	
+ADV	on wednesday mornings	los miércoles por la mañana	
+ADV	wednesday mornings	los miércoles por la mañana	
+ADV	on wednesday afternoons	los miércoles por la tarde	
+ADV	wednesday afternoons	los miércoles por la tarde	
+ADV	on wednesday evenings	los miércoles por la noche	
+ADV	wednesday evenings	los miércoles por la noche	
+ADV	on wednesday nights	los miércoles por la noche	
+ADV	wednesday nights	los miércoles por la noche	
+ADV	on thursday mornings	los jueves por la mañana	
+ADV	thursday mornings	los jueves por la mañana	
+ADV	on thursday afternoons	los jueves por la tarde	
+ADV	thursday afternoons	los jueves por la tarde	
+ADV	on thursday evenings	los jueves por la noche	
+ADV	thursday evenings	los jueves por la noche	
+ADV	on thursday nights	los jueves por la noche	
+ADV	thursday nights	los jueves por la noche	
+ADV	on friday mornings	los viernes por la mañana	
+ADV	friday mornings	los viernes por la mañana	
+ADV	on friday afternoons	los viernes por la tarde	
+ADV	friday afternoons	los viernes por la tarde	
+ADV	on friday evenings	los viernes por la noche	
+ADV	friday evenings	los viernes por la noche	
+ADV	on friday nights	los viernes por la noche	
+ADV	friday nights	los viernes por la noche	
+ADV	on saturday mornings	los sábados por la mañana	
+ADV	saturday mornings	los sábados por la mañana	
+ADV	on saturday afternoons	los sábados por la tarde	
+ADV	saturday afternoons	los sábados por la tarde	
+ADV	on saturday evenings	los sábados por la noche	
+ADV	saturday evenings	los sábados por la noche	
+ADV	on saturday nights	los sábados por la noche	
+ADV	saturday nights	los sábados por la noche	
+ADV	on sunday mornings	los domingos por la mañana	
+ADV	sunday mornings	los domingos por la mañana	
+ADV	on sunday afternoons	los domingos por la tarde	
+ADV	sunday afternoons	los domingos por la tarde	
+ADV	on sunday evenings	los domingos por la noche	
+ADV	sunday evenings	los domingos por la noche	
+ADV	on sunday nights	los domingos por la noche	
+ADV	sunday nights	los domingos por la noche	
+ADV	a mile back	hace una milla	
+ADV	after dark	después del anochecer	
+ADV	before dark	antes del anochecer	
+LOC	at the bottom	en la parte de abajo	
+LOC	at the top	en la parte de arriba	
+N	restroom	baño	m
+N	x-ray	radiografía	f
+N	register	caja	f
+N	cash register	caja registradora	f
+N	late checkout	salida tarde	f
+N	checkout time	hora de salida	f
+A	jammed	atascado	e
+N	stuffed animal	peluche	m
+N	stuffed rabbit	conejo de peluche	m
+N	stuffed bear	oso de peluche	m
+N	stuffed dog	perro de peluche	m
+N	stuffed bunny	conejo de peluche	m
+N	teddy bear	oso de peluche	m
+N	math class	clase de matemáticas	f
+N	science class	clase de ciencias	f
+N	history class	clase de historia	f
+N	english class	clase de inglés	f
+N	spanish class	clase de español	f
+N	art class	clase de arte	f
+N	music class	clase de música	f
+N	biology class	clase de biología	f
+N	chemistry class	clase de química	f
+N	dance class	clase de baile	f
+N	cooking class	clase de cocina	f
+V	beep beeped beeped	pitar	
+V	rake raked raked	rastrillar	
+V	shovel shoveled shoveled	palear	
+V	rsvp rsvped rsvped	confirmar	
+V	brake braked braked	frenar	
+V	overheat overheated overheated	sobrecalentar	
+V	staple stapled stapled	grapar	
+V	cram crammed crammed	estudiar	
+A	cleanest	más limpio	
+A	dirtier	más sucio	
+A	dirtiest	más sucio	
+A	quietest	más tranquilo	
+A	loudest	más ruidoso	
+A	noisier	más ruidoso	
+A	noisiest	más ruidoso	
+A	softer	más suave	
+A	softest	más suave	
+A	tighter	más apretado	
+A	tightest	más apretado	
+A	looser	más suelto	
+A	loosest	más suelto	
+A	tinier	más pequeño	
+A	tiniest	más pequeño	
+A	sharper	más afilado	
+A	sharpest	más afilado	
+A	sweeter	más dulce	
+A	sweetest	más dulce	
+A	sourer	más agrio	
+A	sourest	más agrio	
+A	saltier	más salado	
+A	saltiest	más salado	
+A	spicier	más picante	
+A	spiciest	más picante	
+A	fresher	más fresco	
+A	freshest	más fresco	
+A	drier	más seco	
+A	driest	más seco	
+A	wetter	más mojado	
+A	wettest	más mojado	
+A	warmest	más cálido	
+A	coolest	más fresco	
+A	darker	más oscuro	
+A	darkest	más oscuro	
+A	brighter	más brillante	
+A	brightest	más brillante	
+A	lightest	más ligero	
+A	heaviest	más pesado	
+A	strongest	más fuerte	
+A	weaker	más débil	
+A	weakest	más débil	
+A	quicker	más rápido	
+A	quickest	más rápido	
+A	slowest	más lento	
+A	safest	más seguro	
+A	kinder	más amable	
+A	kindest	más amable	
+A	ruder	más grosero	
+A	rudest	más grosero	
+A	smartest	más inteligente	
+A	richest	más rico	
+A	poorer	más pobre	
+A	poorest	más pobre	
+A	deeper	más profundo	
+A	deepest	más profundo	
+A	wider	más ancho	
+A	widest	más ancho	
+A	narrower	más estrecho	
+A	narrowest	más estrecho	
+A	thicker	más grueso	
+A	thickest	más grueso	
+A	thinner	más delgado	
+A	thinnest	más delgado	
+A	lowest	más bajo	
+A	higher	más alto	
+A	simpler	más sencillo	
+A	simplest	más sencillo	
+A	busiest	más ocupado	
+A	happiest	más feliz	
+A	sadder	más triste	
+A	saddest	más triste	
+A	sicker	más enfermo	
+A	sickest	más enfermo	
+A	angrier	más enojado	
+A	angriest	más enojado	
+A	crazier	más loco	
+A	craziest	más loco	
+A	sillier	más tonto	
+A	silliest	más tonto	
+A	weirder	más raro	
+A	weirdest	más raro	
+A	cutest	más lindo	
+A	uglier	más feo	
+A	ugliest	más feo	
+A	funnier	más gracioso	
+A	luckier	más afortunado	
+A	luckiest	más afortunado	
+A	lonelier	más solitario	
+A	loneliest	más solitario	
+A	friendlier	más amable	
+A	friendliest	más amable	
+A	shier	más tímido	
+A	shiest	más tímido	
+A	braver	más valiente	
+A	bravest	más valiente	
+A	calmer	más tranquilo	
+A	calmest	más tranquilo	
+A	nearer	más cercano	
+A	farer	más lejano	
+A	farest	más lejano	
+A	shortest	más corto	
+A	healthiest	más saludable	
+A	hungrier	más hambriento	
+A	hungriest	más hambriento	
+A	sleepier	más soñoliento	
+A	sleepiest	más soñoliento	
+A	lazier	más perezoso	
+A	laziest	más perezoso	
+A	tastier	más rico	
+A	tastiest	más rico	
+A	fancier	más elegante	
+A	fanciest	más elegante	
+A	cozier	más acogedor	
+A	coziest	más acogedor	
+A	messier	más desordenado	
+A	messiest	más desordenado	
+A	rougher	más áspero	
+A	roughest	más áspero	
+A	smoother	más liso	
+A	smoothest	más liso	
+A	steeper	más empinado	
+A	steepest	más empinado	
+A	tougher	más difícil	
+A	toughest	más difícil	
+A	milder	más suave	
+A	mildest	más suave	
+A	fairer	más justo	
+A	fairest	más justo	
+A	meaner	más malo	
+A	meanest	más malo	
+A	fatter	más gordo	
+A	fattest	más gordo	
+A	skinnier	más flaco	
+A	skinniest	más flaco	
+A	trickier	más difícil	
+A	trickiest	más difícil	
+A	scarier	más aterrador	
+A	scariest	más aterrador	
+A	rarer	más raro	
+A	rarest	más raro	
+A	wilder	más salvaje	
+A	wildest	más salvaje	
+A	neater	más ordenado	
+A	neatest	más ordenado	
+A	chillier	más fresco	
+A	chilliest	más fresco	
+N	fern	helecho	m
+N	pottery	cerámica	f u
+N	rash	sarpullido	m
+N	shoebox	caja de zapatos	f
+N	diner	restaurante	m
+N	résumé	currículum	m
+N	library fine	multa de la biblioteca	f
+N	fishing pole	caña de pescar	f
+N	bank machine	cajero automático	m
+N	fitted sheet	sábana ajustable	f
+N	half an hour	media hora	f
+N	side dish	acompañamiento	m
+N	gas bill	cuenta del gas	f
+N	water bill	cuenta del agua	f
+N	electricity bill	cuenta de la luz	f
+N	fuse	fusible	m
+N	saw	sierra	f
+N	duct tape	cinta adhesiva	f
+N	pillowcase	funda de almohada	f
+N	bunk bed	litera	f
+N	baby bottle	biberón	m
+N	high chair	silla alta	f
+N	sandbox	arenero	m
+N	wrapping paper	papel de regalo	m
+N	ribbon	cinta	f
+N	sour cream	crema agria	f
+N	dishcloth	paño de cocina	m
+N	detergent	detergente	m
+N	bleach	cloro	m
+N	laundry basket	cesta de la ropa	f
+N	ironing board	tabla de planchar	f
+N	countertop	encimera	f
+N	shower curtain	cortina de la ducha	f
+N	mouthwash	enjuague bucal	m
+N	conditioner	acondicionador	m
+N	nail polish	esmalte de uñas	m
+N	goggles	gafas	f p
+N	fish tank	pecera	f
+N	goose	ganso	m
+N	chicken coop	gallinero	m
+N	fire truck	camión de bomberos	m
+N	police car	patrulla	f
+N	minivan	camioneta	f
+N	steering wheel	volante	m
+N	gas tank	tanque de gasolina	m
+N	license plate	placa	f
+N	stop sign	señal de alto	f
+N	baggage claim	reclamo de equipaje	m
+N	room service	servicio a la habitación	m
+N	escalator	escalera mecánica	f
+N	sprain	esguince	m
+N	filling	empaste	m
+N	cough drop	pastilla para la tos	f
+N	ice pack	bolsa de hielo	f
+N	heating pad	almohadilla térmica	f
+N	accountant	contador	m
+N	slide show	presentación	f
+N	screen protector	protector de pantalla	m
+N	price tag	etiqueta de precio	f
+N	shopping cart	carrito	m
+N	dressing room	probador	m
+N	checkout line	fila de la caja	f
+N	return policy	política de devolución	f
+N	snowman	muñeco de nieve	m
+N	garden hose	manguera	f
+N	vegetable garden	huerto	m
+N	flower pot	maceta	f
+N	picnic table	mesa de picnic	f
+N	hiking boot	bota de montaña	f
+N	life jacket	chaleco salvavidas	m
+N	swimming lesson	clase de natación	f
+N	dance recital	recital de baile	m
+N	thank-you note	nota de agradecimiento	f
+N	guest list	lista de invitados	f
+N	housewarming party	fiesta de inauguración	f
+N	potluck	comida compartida	f
+N	lunch break	hora del almuerzo	f
+N	coffee cup	taza de café	f
+N	water bottle	botella de agua	f
+N	bus driver	conductor de autobús	m
+N	bus pass	pase de autobús	m
+N	taxi driver	taxista	m
+N	alarm clock	despertador	m
+N	space heater	calentador	m
+N	ceiling fan	ventilador de techo	m
+N	crumb	migaja	f
+N	blinds	persianas	f p
+N	coffee table	mesa de centro	f
+N	picture frame	marco	m
+N	trash day	día de la basura	m
+N	bedtime	hora de dormir	f
+N	bedtime story	cuento para dormir	m
+N	spare key	llave de repuesto	f
+N	moving truck	camión de mudanza	m
+N	cardboard box	caja de cartón	f
+N	storage unit	bodega	f
+N	tooth fairy	ratoncito Pérez	m
+N	chore	quehacer	m
+N	allowance	mesada	f
+N	babysitting	cuidado de niños	m u
+N	math test	examen de matemáticas	m
+N	doctor's office	consultorio	m
+N	insurance card	tarjeta del seguro	f
+N	car payment	pago del carro	m
+N	car wash	lavado de carros	m
+N	car accident	accidente de carro	m
+N	gas pump	bomba de gasolina	f
+N	speed bump	tope	m
+N	movie ticket	boleto de cine	m
+N	box office	taquilla	f
+N	season ticket	abono	m
+N	front row	primera fila	f
+N	back row	última fila	f
+N	main street	calle principal	f
+N	dog park	parque para perros	m
+N	dog walker	paseador de perros	m
+A	locally grown	local	
+A	fitted	ajustado	
+A	burned	quemado	e
+A	expired	vencido	e
+A	leaky	con goteras	
+A	rusty	oxidado	e
+A	stained	manchado	e
+A	ripped	roto	e
+A	torn	roto	e
+A	scratched	rayado	e
+A	swollen	hinchado	e
+A	stuffy	cargado	
+A	contagious	contagioso	
+A	refundable	reembolsable	
+A	nonrefundable	no reembolsable	
+A	unavailable	no disponible	e
+A	two-story	de dos pisos	
+A	secondhand	de segunda mano	
+A	fat-free	sin grasa	
+A	dairy-free	sin lácteos	
+A	decaf	descafeinado	
+A	iced	con hielo	
+ADV	if i were you	yo que tú	
+ADV	back	de vuelta	
+ADV	every other week	cada dos semanas	
+ADV	twice a month	dos veces al mes	
+ADV	over the phone	por teléfono	
+ADV	on the phone	al teléfono	
+ADV	by mail	por correo	
+ADV	by email	por correo electrónico	
+ADV	on sale	en oferta	
+ADV	all the way	todo el camino	
+ADV	all evening	toda la noche	
+ADV	in half	por la mitad	
+ADV	door to door	de puerta en puerta	
+ADV	upside down	al revés	
+ADV	inside out	al revés	
+N	fines	multas	f p
+ADV	last january	en enero pasado	
+ADV	next january	el próximo enero	
+ADV	this january	este enero	
+ADV	last february	en febrero pasado	
+ADV	next february	el próximo febrero	
+ADV	this february	este febrero	
+ADV	last march	en marzo pasado	
+ADV	next march	el próximo marzo	
+ADV	this march	este marzo	
+ADV	last april	en abril pasado	
+ADV	next april	el próximo abril	
+ADV	this april	este abril	
+ADV	last may	en mayo pasado	
+ADV	next may	el próximo mayo	
+ADV	this may	este mayo	
+ADV	last june	en junio pasado	
+ADV	next june	el próximo junio	
+ADV	this june	este junio	
+ADV	last july	en julio pasado	
+ADV	next july	el próximo julio	
+ADV	this july	este julio	
+ADV	last august	en agosto pasado	
+ADV	next august	el próximo agosto	
+ADV	this august	este agosto	
+ADV	last september	en septiembre pasado	
+ADV	next september	el próximo septiembre	
+ADV	this september	este septiembre	
+ADV	last october	en octubre pasado	
+ADV	next october	el próximo octubre	
+ADV	this october	este octubre	
+ADV	last november	en noviembre pasado	
+ADV	next november	el próximo noviembre	
+ADV	this november	este noviembre	
+ADV	last december	en diciembre pasado	
+ADV	next december	el próximo diciembre	
+ADV	this december	este diciembre	
+ADV	last spring	la primavera pasada	
+ADV	next spring	la próxima primavera	
+ADV	this spring	esta primavera	
+ADV	last summer	el verano pasado	
+ADV	next summer	el próximo verano	
+ADV	this summer	este verano	
+ADV	last fall	el otoño pasado	
+ADV	next fall	el próximo otoño	
+ADV	this fall	este otoño	
+ADV	last winter	el invierno pasado	
+ADV	next winter	el próximo invierno	
+ADV	this winter	este invierno	
+A	this month's	de_este_mes	
+A	last month's	del_mes_pasado	
+A	next month's	del_próximo_mes	
+A	monday's	del_lunes	
+A	tuesday's	del_martes	
+A	wednesday's	del_miércoles	
+A	thursday's	del_jueves	
+A	friday's	del_viernes	
+A	saturday's	del_sábado	
+A	sunday's	del_domingo	

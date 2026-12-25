@@ -11,7 +11,7 @@ IRR = {
  'ser': dict(pres=W('soy eres es somos son'), pret=W('fui fuiste fue fuimos fueron'), impf=W('era eras era éramos eran'), ger='siendo', imp='sé', sub2='seas'),
  'ir': dict(pres=W('voy vas va vamos van'), pret=W('fui fuiste fue fuimos fueron'), impf=W('iba ibas iba íbamos iban'), ger='yendo', imp='ve', sub2='vayas'),
  'estar': dict(pres=W('estoy estás está estamos están'), strong='estuv', imp='está', sub2='estés'),
- 'haber': dict(pres=W('he has ha hemos han'), strong='hub', fut='habr'),
+ 'haber': dict(pres=W('he has ha hemos han'), strong='hub', fut='habr', sub2='hayas'),
  'tener': dict(yo='tengo', ch='ie', strong='tuv', fut='tendr', imp='ten'), 'venir': dict(yo='vengo', ch='ie', strong='vin', fut='vendr', imp='ven', ger='viniendo'),
  'valer': dict(yo='valgo', fut='valdr'), 'poner': dict(yo='pongo', strong='pus', fut='pondr', imp='pon', pp='puesto'), 'salir': dict(yo='salgo', fut='saldr', imp='sal'),
  'hacer': dict(yo='hago', strong='hic', fut='har', imp='haz', pp='hecho'), 'decir': dict(yo='digo', ch='i', strong='dij', fut='dir', imp='di', pp='dicho'),

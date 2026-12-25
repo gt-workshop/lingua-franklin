@@ -158,7 +158,6 @@ try out ; probar ;
 use up ; gastar ;
 warm up * ; calentar ;
 wave at ; saludar ;
-write down ; anotar ;
 write back * ; responder@ ;
 text back * ; responder@ ;
 wipe off ; limpiar ;
@@ -478,3 +477,36 @@ take too long ; tardar demasiado ;
 take long ; tardar mucho ;
 take a while ; tardar un rato ;
 take forever ; tardar una eternidad ;
+write down * ; anotar ;
+let know * ; avisar@ ;
+ring up * ; cobrar@ ;
+sleep over ; quedar a dormir! ;
+forget about ; olvidar! ; de
+go above ; pasar ; de
+work nights ; trabajar de noche ;
+work days ; trabajar de día ;
+shave off * ; afeitar! ;
+keep the change ; quedar con el cambio! ;
+get an a ; sacar una A ;
+turn it off and on ; apagar y encenderlo ; o:it
+turn it off and on again ; apagar y volver a encenderlo ; o:it
+catch the flu ; enfermar de gripe! ;
+get the flu ; enfermar de gripe! ;
+get a cold ; resfriar! ;
+get back on the road ; volver a la carretera ;
+cut off * ; cortar ;
+shut off * ; apagar ;
+turn out the light ; apagar la luz ;
+turn out the lights ; apagar las luces ;
+zip up * ; cerrar ;
+pull out of ; salir ; de
+get around to it ; encontrar el momento ;
+move back into ; volver ; a
+speak up ; hablar más alto ;
+heat up * ; calentar ;
+dry off * ; secar ;
+write up * ; redactar ;
+blow out * ; apagar ;
+run errands ; hacer mandados ;
+take attendance ; pasar lista ;
+get in line ; hacer fila ;
